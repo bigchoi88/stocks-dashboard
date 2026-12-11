@@ -13,7 +13,9 @@
 """
 
 import io
+import os
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
@@ -83,33 +85,89 @@ def short_volume(symbols, days=60, sleep=0.2):
 
 
 # ---------------------------------------------------------------- 공매도 잔고
-def finra_short_interest(symbol, n=24):
-    payload = {
-        "compareFilters": [{"compareType": "EQUAL", "fieldName": "symbolCode", "fieldValue": symbol}],
-        "sortFields": ["-settlementDate"],
-        "limit": n,
-    }
-    r = requests.post(SI_URL, json=payload, timeout=30,
-                      headers={**UA, "Accept": "application/json", "Content-Type": "application/json"})
+# FINRA Query API 는 2022년부터 인증(무료 Public 자격증명)이 필요합니다.
+# 환경변수 FINRA_CLIENT_ID / FINRA_CLIENT_SECRET 이 있으면 FINRA, 없으면 Yahoo 값(최근 2회)으로 대체.
+_TOKEN = None
+SI_DATASETS = ["consolidatedShortInterest", "EquityShortInterest"]
+
+
+def finra_token():
+    global _TOKEN
+    if _TOKEN:
+        return _TOKEN
+    cid, sec = os.environ.get("FINRA_CLIENT_ID", "").strip(), os.environ.get("FINRA_CLIENT_SECRET", "").strip()
+    if not cid or not sec:
+        return None
+    r = requests.post("https://ews.fip.finra.org/fip/rest/ews/oauth2/access_token?grant_type=client_credentials",
+                      auth=(cid, sec), timeout=30)
     r.raise_for_status()
-    return parse_short_interest(r.json())
+    _TOKEN = r.json()["access_token"]
+    return _TOKEN
+
+
+def finra_short_interest(symbol, n=24):
+    tok = finra_token()
+    if not tok:
+        raise RuntimeError("FINRA 자격증명 없음")
+    last_err = None
+    for ds in SI_DATASETS:
+        for field in ("symbolCode", "issueSymbolIdentifier"):
+            payload = {"compareFilters": [{"compareType": "EQUAL", "fieldName": field, "fieldValue": symbol}],
+                       "sortFields": ["-settlementDate"], "limit": n}
+            r = requests.post(f"https://api.finra.org/data/group/otcMarket/name/{ds}", json=payload, timeout=30,
+                              headers={**UA, "Accept": "application/json", "Content-Type": "application/json",
+                                       "Authorization": f"Bearer {tok}"})
+            if r.status_code == 200 and r.text.strip().startswith("["):
+                rows = parse_short_interest(r.json())
+                if rows:
+                    return rows
+            last_err = f"{ds}/{field}: {r.status_code}"
+    raise RuntimeError(f"FINRA 응답 없음 ({last_err})")
+
+
+def _pick(x, *cands):
+    for c in cands:
+        if c in x and x[c] not in (None, ""):
+            return x[c]
+    for k, v in x.items():  # 필드명이 바뀐 경우 대비 (부분 일치)
+        if any(c.lower() in k.lower() for c in cands) and v not in (None, ""):
+            return v
+    return None
 
 
 def parse_short_interest(records):
     out = []
     for x in records or []:
-        d = x.get("settlementDate")
-        cur = x.get("currentShortPositionQuantity")
+        d = _pick(x, "settlementDate")
+        cur = _pick(x, "currentShortPositionQuantity", "currentShortShareNumber", "currentShort")
         if not d or cur is None:
             continue
         out.append({
             "date": str(d)[:10],
             "short": float(cur),
-            "prev": _f(x.get("previousShortPositionQuantity")),
-            "adv": _f(x.get("averageDailyVolumeQuantity")),
-            "dtc": _f(x.get("daysToCoverQuantity")),
+            "prev": _f(_pick(x, "previousShortPositionQuantity", "previousShortShareNumber", "previousShort")),
+            "adv": _f(_pick(x, "averageDailyVolumeQuantity", "averageDailyVolume")),
+            "dtc": _f(_pick(x, "daysToCoverQuantity", "daysToCover")),
         })
     return sorted(out, key=lambda r: r["date"])
+
+
+def yahoo_short_interest(info):
+    """Yahoo 기본정보의 최근 2회 공매도 잔고 (FINRA 대체)"""
+    def d(ts):
+        try:
+            return datetime.fromtimestamp(int(ts), tz=timezone.utc).strftime("%Y-%m-%d")
+        except (TypeError, ValueError, OSError):
+            return None
+    cur, prev = info.get("sharesShort"), info.get("sharesShortPriorMonth")
+    out = []
+    if prev and d(info.get("sharesShortPreviousMonthDate")):
+        out.append({"date": d(info["sharesShortPreviousMonthDate"]), "short": float(prev), "prev": None,
+                    "adv": None, "dtc": None})
+    if cur and d(info.get("dateShortInterest")):
+        out.append({"date": d(info["dateShortInterest"]), "short": float(cur), "prev": _f(prev),
+                    "adv": None, "dtc": _f(info.get("shortRatio"))})
+    return out
 
 
 def _f(v):
@@ -135,12 +193,16 @@ def collect_short(symbols, infos, days=60, demo=False, sv=None):
     for s in symbols:
         info = infos.get(s, {}) or {}
         v = sv[sv["symbol"] == s].sort_values("date").tail(days)
+        src = "FINRA"
         try:
             si = finra_short_interest(s)
         except Exception as e:  # noqa: BLE001
-            print(f"[경고] {s} 공매도 잔고 조회 실패: {e}")
-            si = []
-        out["tickers"].append(pack(s, v, si, info))
+            si = yahoo_short_interest(info)
+            src = "Yahoo" if si else None
+            print(f"[안내] {s} 공매도 잔고: FINRA 사용 불가({e}) → {'Yahoo 대체' if si else '데이터 없음'}")
+        pk = pack(s, v, si, info)
+        pk["interest_source"] = src
+        out["tickers"].append(pk)
     return out
 
 

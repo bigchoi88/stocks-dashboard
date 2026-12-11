@@ -299,10 +299,10 @@
     },
     {
       "key": "KOSPI200",
-      "name": "코스피 200",
+      "name": "코스피 200 (KODEX 200)",
       "group": "주가지수",
       "source": "yahoo",
-      "symbol": "^KS200",
+      "symbol": "069500.KS",
       "kind": "price"
     },
     {

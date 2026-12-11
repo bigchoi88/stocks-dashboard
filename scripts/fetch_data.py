@@ -127,7 +127,7 @@ def demo_closes(cfg, macro_items):
         t = it["symbol"]
         base = {"^VIX": 16, "^VIX3M": 19, "^TNX": 4.2, "^TYX": 4.6, "^MOVE": 85, "JPY=X": 152,
                 "CL=F": 70, "GC=F": 2600, "BTC-USD": 95000, "ETH-USD": 3500, "^GSPC": 6000,
-                "^NDX": 21000, "NQ=F": 21050, "^SOX": 5200, "^KS200": 380, "DX-Y.NYB": 104}.get(t, 100)
+                "^NDX": 21000, "NQ=F": 21050, "^SOX": 5200, "069500.KS": 38000, "DX-Y.NYB": 104}.get(t, 100)
         out[t] = base * np.exp(np.cumsum(rng.normal(0, 0.008, len(idx))))
     return pd.DataFrame(out, index=idx)
 

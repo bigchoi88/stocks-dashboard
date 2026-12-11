@@ -69,8 +69,10 @@ def build_status(D, cfg):
         si = u["interest"][-1]["date"] if u["interest"] else None
         out.append(_st("공매도 일별 (FINRA)", "ok" if _fresh(vd, 5) else "warn",
                        "일별 공매도 거래 비율", vd))
-        out.append(_st("공매도 잔고 (FINRA)", "ok" if _fresh(si, 25) else "warn",
-                       "월 2회 공시", si))
+        src = u.get("interest_source")
+        out.append(_st(f"공매도 잔고 ({src or 'FINRA/Yahoo'})", "ok" if _fresh(si, 40) else "warn",
+                       "월 2회 공시" + (" · Yahoo 대체(최근 2회분만). FINRA 자격증명 등록 시 이력 확장" if src == "Yahoo" else
+                                       "" if si else " · 데이터 없음"), si))
 
     F = D.get("forecast")
     if F:

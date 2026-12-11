@@ -12,6 +12,7 @@ source 종류
 """
 
 import io
+import os
 import re
 import time
 from pathlib import Path
@@ -28,10 +29,27 @@ PCCE_CACHE = ROOT / "data" / "pcce.csv"
 
 # ---------------------------------------------------------------- FRED
 def fred_series(series_id, start="2023-01-01"):
+    """FRED 공식 API(무료 키, 환경변수 FRED_API_KEY) 우선, 키가 없으면 CSV 다운로드 시도"""
+    key = os.environ.get("FRED_API_KEY", "").strip()
+    if key:
+        r = requests.get("https://api.stlouisfed.org/fred/series/observations", timeout=30, params={
+            "series_id": series_id, "api_key": key, "file_type": "json", "observation_start": start})
+        if r.status_code != 200:
+            raise RuntimeError(f"FRED API {r.status_code}: {r.text[:150]}")
+        obs = r.json().get("observations", [])
+        s = pd.Series({pd.Timestamp(o["date"]): o["value"] for o in obs})
+        s = pd.to_numeric(s, errors="coerce").dropna()
+        if s.empty:
+            raise RuntimeError("FRED API 응답에 값이 없습니다")
+        return s
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start}"
     r = requests.get(url, headers=UA, timeout=30)
-    r.raise_for_status()
-    return parse_fred_csv(r.text)
+    if r.status_code != 200 or "<html" in r.text[:500].lower():
+        raise RuntimeError(f"FRED CSV 접근 실패({r.status_code}). GitHub Secrets에 FRED_API_KEY를 등록하세요")
+    s = parse_fred_csv(r.text)
+    if s.empty:
+        raise RuntimeError("FRED CSV에 값이 없습니다. FRED_API_KEY 등록을 권장합니다")
+    return s
 
 
 def parse_fred_csv(text):
