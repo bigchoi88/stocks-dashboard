@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 15:57 KST",
+ "generated_at": "2026-12-11 16:17 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -3139,12 +3139,12 @@
     104.74,
     104.65,
     105.67,
-    105.598
+    105.563
    ],
-   "last": 105.598,
+   "last": 105.563,
    "last_date": "2026-12-11",
-   "chg_1d": -0.072,
-   "chg_1d_pct": -0.07,
+   "chg_1d": -0.107,
+   "chg_1d_pct": -0.1,
    "corr60": 0.02
   },
   {
@@ -3336,12 +3336,12 @@
     160.332,
     160.734,
     161.094,
-    161.428
+    161.327
    ],
-   "last": 161.428,
+   "last": 161.327,
    "last_date": "2026-12-11",
-   "chg_1d": 0.334,
-   "chg_1d_pct": 0.21,
+   "chg_1d": 0.233,
+   "chg_1d_pct": 0.14,
    "corr60": 0.13
   },
   {
@@ -3533,12 +3533,12 @@
     3797.1001,
     3801.8,
     3745.8,
-    3678.7
+    3686.0
    ],
-   "last": 3678.7,
+   "last": 3686.0,
    "last_date": "2026-12-11",
-   "chg_1d": -67.1001,
-   "chg_1d_pct": -1.79,
+   "chg_1d": -59.8,
+   "chg_1d_pct": -1.6,
    "corr60": 0.29
   },
   {
@@ -3730,12 +3730,12 @@
     82.29,
     82.01,
     81.91,
-    79.28
+    79.02
    ],
-   "last": 79.28,
+   "last": 79.02,
    "last_date": "2026-12-11",
-   "chg_1d": -2.63,
-   "chg_1d_pct": -3.21,
+   "chg_1d": -2.89,
+   "chg_1d_pct": -3.53,
    "corr60": -0.12
   },
   {
@@ -3746,7 +3746,6 @@
    "symbol": "BTC-USD",
    "kind": "price",
    "dates": [
-    "2026-09-12",
     "2026-09-13",
     "2026-09-14",
     "2026-09-15",
@@ -3835,10 +3834,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
+    "2026-12-10",
     "2026-12-11"
    ],
    "values": [
-    77270.4688,
     76838.1562,
     78163.3828,
     75612.5078,
@@ -3927,13 +3926,14 @@
     47403.4336,
     47297.5195,
     50420.1289,
-    46874.3516
+    46876.6289,
+    46804.3594
    ],
-   "last": 46874.3516,
+   "last": 46804.3594,
    "last_date": "2026-12-11",
-   "chg_1d": -3545.7773,
-   "chg_1d_pct": -7.03,
-   "corr60": 0.27
+   "chg_1d": -72.2695,
+   "chg_1d_pct": -0.15,
+   "corr60": 0.26
   },
   {
    "key": "ETH",
@@ -3943,7 +3943,6 @@
    "symbol": "ETH-USD",
    "kind": "price",
    "dates": [
-    "2026-09-12",
     "2026-09-13",
     "2026-09-14",
     "2026-09-15",
@@ -4032,10 +4031,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
+    "2026-12-10",
     "2026-12-11"
    ],
    "values": [
-    2525.9446,
     2477.0208,
     2514.407,
     2399.0869,
@@ -4124,12 +4123,13 @@
     1442.1001,
     1428.8314,
     1509.6072,
-    1449.5601
+    1448.0616,
+    1446.8101
    ],
-   "last": 1449.5601,
+   "last": 1446.8101,
    "last_date": "2026-12-11",
-   "chg_1d": -60.0471,
-   "chg_1d_pct": -3.98,
+   "chg_1d": -1.2516,
+   "chg_1d_pct": -0.09,
    "corr60": 0.33
   },
   {
@@ -5060,9 +5060,7 @@
   "st_since": 7,
   "history_days": 1254,
   "bt_days": 60,
-  "notes": [
-   "방향 확률(LightGBM) 생략: scikit-learn is required for lightgbm.sklearn. You must install scikit-learn and restart your session to use this module."
-  ],
+  "notes": [],
   "ensemble": {
    "q_ret": [
     -7.57,
@@ -5078,6 +5076,52 @@
     "GJR-GARCH(1,1)-t",
     "Chronos-2"
    ]
+  },
+  "direction": {
+   "p_up": 56.6,
+   "metrics": {
+    "hit": 58.3,
+    "base_up": 53.3,
+    "naive_hit": 53.3,
+    "brier": 0.2468,
+    "brier_base": 0.2516,
+    "n": 60
+   },
+   "importance": [
+    {
+     "f": "VIX",
+     "v": 7.3
+    },
+    {
+     "f": "1일 수익률",
+     "v": 6.8
+    },
+    {
+     "f": "전환/기준선",
+     "v": 6.8
+    },
+    {
+     "f": "VIX 변화",
+     "v": 6.3
+    },
+    {
+     "f": "SOX 5일",
+     "v": 6.1
+    },
+    {
+     "f": "10년물 변화",
+     "v": 5.5
+    },
+    {
+     "f": "달러인덱스 1일",
+     "v": 5.5
+    },
+    {
+     "f": "ATR(%)",
+     "v": 5.3
+    }
+   ],
+   "model": "LightGBM (기술지표 + 거시지표 28개 특징)"
   },
   "backtest": {
    "dates": [
@@ -6005,7 +6049,7 @@
      11.62,
      null
     ],
-    "p_up": null,
+    "p_up": 56.6,
     "dir_hit": null
    }
   ]
@@ -6245,7 +6289,7 @@
      127.0,
      104.0,
      75.0,
-     null,
+     0.0,
      null
     ],
     "call_vol": [
@@ -6261,7 +6305,7 @@
      14.0,
      1.0,
      41.0,
-     null,
+     0.0,
      null
     ],
     "call_iv": [
@@ -6533,16 +6577,16 @@
      "published": "2026-12-08T05:05:00+00:00"
     },
     {
-     "title": "AI 설계 신약 해외선 임상3상…국내 제약사 ‘전주기 지원’ 필요성 제기",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DSFVJWFlXZGJqUkZJX2VIOW4wUE90Qk5WWjhGTWh2MGpwQ0tRcm9RazFfWU95bzlDS21mUWFORS1RdFY5RlZhZ2kzNDc0aVBkU09tT002TlQ5bW40TTRHcWVCakpuc19iUjB3dEhmWjY?oc=5",
-     "source": "https://www.medicalworldnews.co.kr/",
-     "published": "2026-12-09T01:04:30+00:00"
-    },
-    {
      "title": "\"AI 신약개발, 찾는 데서 '만드는 시대'로…글로벌 빅파마도 관심 커\"",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxZndtdWJPZ3hSQnVmRk8xMC1QcTc3LW5yQUlqeC1ON0FHaDc1c3FlSml6c0x2MXJNMVExYUlpWGJkMl9pRU83RWNTS2liOS1TN253YkM3WENZN1hENTk5V3Y4UURia3RUYUHSAW9BVV95cUxQTE1Nc0FKdHdHM2psaFZBY1RuRV9MMUJlY250MjF1a1RhYmZBWVRjbHR6VmtVelVkTno3SmduOXFCdm84dXBRa2d6ZzNZNDhZM0NvZXZ5WGxlbUd5N3doeUx4TWtsVUJ2WHVCVGpCZHc?oc=5",
      "source": "머니투데이",
      "published": "2026-12-07T06:08:07+00:00"
+    },
+    {
+     "title": "AI 설계 신약 해외선 임상3상…국내 제약사 ‘전주기 지원’ 필요성 제기",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DSFVJWFlXZGJqUkZJX2VIOW4wUE90Qk5WWjhGTWh2MGpwQ0tRcm9RazFfWU95bzlDS21mUWFORS1RdFY5RlZhZ2kzNDc0aVBkU09tT002TlQ5bW40TTRHcWVCakpuc19iUjB3dEhmWjY?oc=5",
+     "source": "https://www.medicalworldnews.co.kr/",
+     "published": "2026-12-09T01:04:30+00:00"
     },
     {
      "title": "알지노믹스, 아론티어와 AI 기반 RNA 치료제 개발 MOU",
@@ -6587,16 +6631,10 @@
      "published": "2026-12-10T23:28:38+00:00"
     },
     {
-     "title": "'K-문샷' AI 신약개발 본격 가동…사업 협의회 출범",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aWGsyVlBhRjJiRkJYM1BOaWFsSDl0X09jT3FBVnJlVFgtUVNnY1JNb0xJOFpWVERRRkdvbUxWMTlUZHY0ZlpIcjJpR3FlVHZFLXctVm9R?oc=5",
-     "source": "바이오북미디어",
-     "published": "2026-12-08T05:08:00+00:00"
-    },
-    {
-     "title": "K-문샷 AI 신약 미션 사업 협의회 출범…연구 역량 결집 본격화",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0SEdSQUotbXBFRF9lTHFLak90UEtKdGk4bGp5NkUzaERTb19JcTJUUmlRbnhqZWpidTUxb3FpX1RfOXZWMXRNZVlXQkdOZw?oc=5",
-     "source": "전자신문",
-     "published": "2026-12-08T05:24:01+00:00"
+     "title": "바이오 R&D 역량 결집…‘K-문샷’ AI 혁신신약 개발 가속",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oVlV4bmVlYy0tdzZ4c0cwYUZ5SmMzc21NRGs1VGhZNTIxa1F0WUs4QUdFXy12TEQ4LWxwamZWbUpITXd1RlMyMV9EMEdyUjlUbHcxLUxSSS04WWlkSWV0d09yWWJCSF96WkE40gFvQVVfeXFMUEVJTGlabzducFJmaURmaml4X1VYR1RpeG5JUFZoTnY0bkZ6cFd2bG81ajU0VVh5d09vUjNWY2FCTlU1cGRyNFFDVTFkSjh5WXFucU54YlF5MGxYNTlTLXo2T29uZHpLd0FOZjBTNmJn?oc=5",
+     "source": "한스경제",
+     "published": "2026-12-08T05:00:00+00:00"
     },
     {
      "title": "AI 신약개발 26개 사업 연계…내년 암 면역 AI·자율실험 거점 추진",
@@ -6605,16 +6643,28 @@
      "published": "2026-12-08T05:00:00+00:00"
     },
     {
-     "title": "[모닝 리포트] \"쓰리빌리언, 미국 시장 진출·AI 신약 개발로 성장동력 다변화\"",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xWFY5Ql9RMU94UnBOTmpNWDl4c0c2eWRfQXNSS3RGbHg2SWJBanRKM1lOcF9PMkE1WWpvdWppX19NN2hvNEFnd2VzNkpHVXpVNGFRclR0RlMyVHpk?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-10T23:32:00+00:00"
+     "title": "K-문샷 AI 신약 미션 사업 협의회 출범…연구 역량 결집 본격화",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0SEdSQUotbXBFRF9lTHFLak90UEtKdGk4bGp5NkUzaERTb19JcTJUUmlRbnhqZWpidTUxb3FpX1RfOXZWMXRNZVlXQkdOZw?oc=5",
+     "source": "전자신문",
+     "published": "2026-12-08T05:24:01+00:00"
+    },
+    {
+     "title": "'K-문샷' AI 신약개발 본격 가동…사업 협의회 출범",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aWGsyVlBhRjJiRkJYM1BOaWFsSDl0X09jT3FBVnJlVFgtUVNnY1JNb0xJOFpWVERRRkdvbUxWMTlUZHY0ZlpIcjJpR3FlVHZFLXctVm9R?oc=5",
+     "source": "바이오북미디어",
+     "published": "2026-12-08T05:08:00+00:00"
     },
     {
      "title": "AI가 신약을 설계해도…빅파마가 기초과학에 주목하는 이유",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05UHFVYkZoblVWN2w1YWlLSnBBSU1WQUYtbkp0UUtacFZBQTFzbEtpVEd3ZkFZNVhTT0F5bFF2dHdtSEV3ZVlMajhBX2g1Ni1NbnluQ1dFRkRrZXV4cFRSZU9oUUotU01UQUxn?oc=5",
      "source": "메디파나뉴스",
      "published": "2026-12-10T02:50:00+00:00"
+    },
+    {
+     "title": "오믹인사이트, AI·공간생물학 기술로 노화 신약개발 나선다",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUWhxLU9mYUJuUXk5QkRhRUN5WkxUalA2VUZkU3FvN082ZEhRMHdBc2VSRVdnTWJ3UGk1WmplWG9VOTNXVW1kaTVlQ1N4Ym9sWG4zM201cGNJUQ?oc=5",
+     "source": "한국경제",
+     "published": "2026-12-07T01:24:23+00:00"
     },
     {
      "title": "오믹인사이트 \"AI 신약개발, 승부처는 데이터…공간생물학으로 노화 신약 도전\"",
@@ -6633,12 +6683,6 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KRnp5aDd2ajMxT1NPY1VFUmFxNVVRaXJDajlENU91SzduNF9PUzZjdTgtOGxOVm9lbHlQeGtUX3l5RnNOZzF2cTZ4TWoyeXkwcTJySWtWVUxwOHVMNmhtTQ?oc=5",
      "source": "아시아경제",
      "published": "2026-12-08T23:30:17+00:00"
-    },
-    {
-     "title": "오믹인사이트, AI·공간생물학 기술로 노화 신약개발 나선다",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUWhxLU9mYUJuUXk5QkRhRUN5WkxUalA2VUZkU3FvN082ZEhRMHdBc2VSRVdnTWJ3UGk1WmplWG9VOTNXVW1kaTVlQ1N4Ym9sWG4zM201cGNJUQ?oc=5",
-     "source": "한국경제",
-     "published": "2026-12-07T01:24:23+00:00"
     }
    ]
   }
@@ -6956,8 +7000,8 @@
   },
   {
    "name": "예측 모델",
-   "level": "warn",
-   "detail": "범위: ATR 밴드 (±1 ATR), GJR-GARCH(1,1)-t, Chronos-2 · 방향 확률(LightGBM) 생략: scikit-learn is required for lightgbm.sklearn. You must install scikit-learn and restart your session to use this module.",
+   "level": "ok",
+   "detail": "범위: ATR 밴드 (±1 ATR), GJR-GARCH(1,1)-t, Chronos-2 · 방향 확률",
    "last": "2026-12-10"
   },
   {

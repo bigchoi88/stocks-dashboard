@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 15:56 KST",
+ "generated_at": "2026-12-11 16:17 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -4329,12 +4329,12 @@
     104.74,
     104.65,
     105.67,
-    105.598
+    105.563
    ],
-   "last": 105.598,
+   "last": 105.563,
    "last_date": "2026-12-11",
-   "chg_1d": -0.072,
-   "chg_1d_pct": -0.07,
+   "chg_1d": -0.107,
+   "chg_1d_pct": -0.1,
    "corr60": 0.33
   },
   {
@@ -4526,12 +4526,12 @@
     160.332,
     160.734,
     161.094,
-    161.428
+    161.327
    ],
-   "last": 161.428,
+   "last": 161.327,
    "last_date": "2026-12-11",
-   "chg_1d": 0.334,
-   "chg_1d_pct": 0.21,
+   "chg_1d": 0.233,
+   "chg_1d_pct": 0.14,
    "corr60": -0.03
   },
   {
@@ -4723,12 +4723,12 @@
     3797.1001,
     3801.8,
     3745.8,
-    3678.7
+    3686.0
    ],
-   "last": 3678.7,
+   "last": 3686.0,
    "last_date": "2026-12-11",
-   "chg_1d": -67.1001,
-   "chg_1d_pct": -1.79,
+   "chg_1d": -59.8,
+   "chg_1d_pct": -1.6,
    "corr60": 0.37
   },
   {
@@ -4920,12 +4920,12 @@
     82.29,
     82.01,
     81.91,
-    79.28
+    79.02
    ],
-   "last": 79.28,
+   "last": 79.02,
    "last_date": "2026-12-11",
-   "chg_1d": -2.63,
-   "chg_1d_pct": -3.21,
+   "chg_1d": -2.89,
+   "chg_1d_pct": -3.53,
    "corr60": -0.1
   },
   {
@@ -4936,7 +4936,6 @@
    "symbol": "BTC-USD",
    "kind": "price",
    "dates": [
-    "2026-09-12",
     "2026-09-13",
     "2026-09-14",
     "2026-09-15",
@@ -5025,10 +5024,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
+    "2026-12-10",
     "2026-12-11"
    ],
    "values": [
-    77270.4688,
     76838.1562,
     78163.3828,
     75612.5078,
@@ -5117,13 +5116,14 @@
     47403.4336,
     47297.5195,
     50420.1289,
-    46874.3516
+    46876.6289,
+    46804.3594
    ],
-   "last": 46874.3516,
+   "last": 46804.3594,
    "last_date": "2026-12-11",
-   "chg_1d": -3545.7773,
-   "chg_1d_pct": -7.03,
-   "corr60": 0.41
+   "chg_1d": -72.2695,
+   "chg_1d_pct": -0.15,
+   "corr60": 0.4
   },
   {
    "key": "ETH",
@@ -5133,7 +5133,6 @@
    "symbol": "ETH-USD",
    "kind": "price",
    "dates": [
-    "2026-09-12",
     "2026-09-13",
     "2026-09-14",
     "2026-09-15",
@@ -5222,10 +5221,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
+    "2026-12-10",
     "2026-12-11"
    ],
    "values": [
-    2525.9446,
     2477.0208,
     2514.407,
     2399.0869,
@@ -5314,12 +5313,13 @@
     1442.1001,
     1428.8314,
     1509.6072,
-    1449.5601
+    1448.0616,
+    1446.8101
    ],
-   "last": 1449.5601,
+   "last": 1446.8101,
    "last_date": "2026-12-11",
-   "chg_1d": -60.0471,
-   "chg_1d_pct": -3.98,
+   "chg_1d": -1.2516,
+   "chg_1d_pct": -0.09,
    "corr60": 0.47
   },
   {
@@ -6250,9 +6250,7 @@
   "st_since": 46,
   "history_days": 1254,
   "bt_days": 60,
-  "notes": [
-   "방향 확률(LightGBM) 생략: scikit-learn is required for lightgbm.sklearn. You must install scikit-learn and restart your session to use this module."
-  ],
+  "notes": [],
   "ensemble": {
    "q_ret": [
     -9.22,
@@ -6268,6 +6266,52 @@
     "GJR-GARCH(1,1)-t",
     "Chronos-2"
    ]
+  },
+  "direction": {
+   "p_up": 52.5,
+   "metrics": {
+    "hit": 50.0,
+    "base_up": 36.7,
+    "naive_hit": 63.3,
+    "brier": 0.2818,
+    "brier_base": 0.2453,
+    "n": 60
+   },
+   "importance": [
+    {
+     "f": "달러인덱스 1일",
+     "v": 11.0
+    },
+    {
+     "f": "20일 변동성",
+     "v": 6.8
+    },
+    {
+     "f": "VIX 변화",
+     "v": 6.1
+    },
+    {
+     "f": "MACD 히스토그램",
+     "v": 5.6
+    },
+    {
+     "f": "VIX/VIX3M",
+     "v": 5.3
+    },
+    {
+     "f": "VIX",
+     "v": 4.9
+    },
+    {
+     "f": "볼린저 밴드폭",
+     "v": 4.7
+    },
+    {
+     "f": "SOX 1일",
+     "v": 4.2
+    }
+   ],
+   "model": "LightGBM (기술지표 + 거시지표 28개 특징)"
   },
   "backtest": {
    "dates": [
@@ -7229,7 +7273,7 @@
      15.08,
      null
     ],
-    "p_up": null,
+    "p_up": 52.5,
     "dir_hit": null
    }
   ]
@@ -7660,69 +7704,125 @@
     "expiry": "2026-12-24",
     "strikes": [
      10.0,
+     10.5,
      11.0,
+     11.5,
      12.0,
+     12.5,
      13.0,
+     13.5,
      14.0,
+     14.5,
      15.0,
+     15.5,
      16.0,
-     17.0
+     16.5,
+     17.0,
+     17.5
     ],
     "call_oi": [
      161.0,
+     null,
      34.0,
+     null,
      1104.0,
+     0.0,
      585.0,
+     0.0,
      333.0,
+     0.0,
      957.0,
+     0.0,
      925.0,
-     2107.0
+     0.0,
+     2107.0,
+     0.0
     ],
     "put_oi": [
      2146.0,
+     0.0,
      2967.0,
+     0.0,
      2007.0,
+     0.0,
      1102.0,
+     0.0,
      660.0,
+     0.0,
      5369.0,
+     0.0,
      834.0,
-     530.0
+     0.0,
+     530.0,
+     0.0
     ],
     "call_vol": [
      7.0,
+     null,
      2.0,
+     null,
      1.0,
+     0.0,
      51.0,
+     0.0,
      299.0,
+     0.0,
      152.0,
+     0.0,
      114.0,
-     487.0
+     0.0,
+     487.0,
+     0.0
     ],
     "put_vol": [
      84.0,
+     0.0,
      67.0,
+     0.0,
      75.0,
+     0.0,
      281.0,
+     0.0,
      77.0,
+     0.0,
      33.0,
+     0.0,
      10.0,
-     21.0
+     0.0,
+     21.0,
+     0.0
     ],
     "call_iv": [
      null,
      null,
      null,
      null,
+     null,
+     null,
+     null,
+     null,
      3.1,
+     null,
      12.5,
+     null,
      25.0,
-     25.0
+     null,
+     25.0,
+     null
     ],
     "put_iv": [
      50.0,
+     null,
      25.0,
+     null,
      25.0,
+     null,
      6.3,
+     null,
+     null,
+     null,
+     null,
+     null,
      null,
      null,
      null,
@@ -7735,8 +7835,8 @@
     "pcr_oi": 1.02,
     "pcr_vol": 0.45,
     "max_pain": 17.0,
-    "atm_strike": 14.0,
-    "atm_iv": 3.1,
+    "atm_strike": 13.5,
+    "atm_iv": null,
     "label": "2026-12-24"
    },
    {
@@ -8008,6 +8108,12 @@
      "published": "2026-12-10T03:17:19+00:00"
     },
     {
+     "title": "아이렌($IREN), 9월 말 이후 주가 67.5% 하락",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55bDN0dDcxb3lZM3N6bUJ5WnRhSmlKWmQzdmtaUnNiZXdaYnBMZjVuenFiXzYwLVp4OWpMTVZXcktUQlVmVkVyRjVqNkF0bFVrOWpWcFh30gFbQVVfeXFMTXB3a2J2Mm0xTENQV21PNm4yUzhFcHNYOXlIazEwMGVuNVpTMjdXcXdud0U2M2Q3ZF94bnpyeXE2S3ViNVE1ZDJ3LU0tWDdHS1BDaU1SOUtTZDloQQ?oc=5",
+     "source": "토큰포스트",
+     "published": "2026-12-08T17:28:01+00:00"
+    },
+    {
      "title": "코어위브·네비우스 등 주가 하락…자본지출 전망 대폭 하향 |",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PUlo4eTBzRl9EMjJJaUI4SDVFS1Bta1ZkUUhHeWdNcGt6N1hyV3FWRjNKbG05amNmb3dCY1VPUWZBWXVSSklmWDJNOUUxV0lfQ0xFUzNBWkJMNFl3alBMdnVNNTE1V2lVMVUtMDVEUWRzTWw2?oc=5",
      "source": "연합인포맥스",
@@ -8060,18 +8166,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03aC1SclBNYTUzRjRIemc3QVR1bE5EVkxzUFJ0WVlDVEQ0dlpVcFJQSHQtNzF3SWZwMExXWjZmSzBoT0d1Tnc1VDZNbDQ1OUZFUWxEQTZn0gFWQVVfeXFMTTdoLVJyUE1hNTNGNEh6ZzdBVHVsTkRWTHNQUnRZWUNURDR2WlVwUlBIdC03MXdJZnAwTFdaNmZLMGhPR3VOdzVUNk1sNDU5RkVRbERBNmc?oc=5",
      "source": "토큰포스트",
      "published": "2026-12-10T09:19:27+00:00"
-    },
-    {
-     "title": "아이렌($IREN), 9월 말 이후 주가 67.5% 하락",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55bDN0dDcxb3lZM3N6bUJ5WnRhSmlKWmQzdmtaUnNiZXdaYnBMZjVuenFiXzYwLVp4OWpMTVZXcktUQlVmVkVyRjVqNkF0bFVrOWpWcFh30gFbQVVfeXFMTXB3a2J2Mm0xTENQV21PNm4yUzhFcHNYOXlIazEwMGVuNVpTMjdXcXdud0U2M2Q3ZF94bnpyeXE2S3ViNVE1ZDJ3LU0tWDdHS1BDaU1SOUtTZDloQQ?oc=5",
-     "source": "토큰포스트",
-     "published": "2026-12-08T17:28:01+00:00"
-    },
-    {
-     "title": "[수다] 이걸 봐라",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10VUhFSnFoTDNLSy1zXzlDX1pId0NXZ1lYdjdXOEUzWjJVMUZHb1pHMnN5ekVHY2NBbWxZVXZlcmFidXBDNUFuaXhhckZuREZ2N2FzaVRpV2RjUWlMYWtLazk4VlJnLWdKZFVJYQ?oc=5",
-     "source": "인벤",
-     "published": "2026-12-09T15:18:55+00:00"
     }
    ]
   },
@@ -8122,10 +8216,10 @@
      "published": "2026-12-07T11:00:00+00:00"
     },
     {
-     "title": "IREN Ltd.: A Cheaper Stock In A More Expensive Financing Environment, But I'm Waiting On The Sidelines",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOREpDU2FXYVd2YVF3TFN0QjBKMWxfNmxzcEhWdlJlVXNhcXJwMUtHWTU4eHlpX3hOR1JnVElVTW9kU2tJRTFJWE9NbU53OUZnMjFRUTljd3Q5MjJNNzZJbV8tcml3LWM2RW9DalRTak5xTEJPUVE0MkctU0NMQ3VDVTZCU196ajh2RWVuXzdDamw1TklZUkRFMGRJdDQwX0tqZHlEd1g5SktNc2lodTVZSlBGWDBCbDRBLVRnd0w0LXFkY1k?oc=5",
+     "title": "IREN receives Buy rating as its $4B ARR target remains within reach: Citi",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVpGbWFNVkJxUERJZXhRNjNZelhUd0FrbU1Wd0lLZWNmbVliQzZFZmlVbzRsZUNjZzNWYmhiTzNCRHZob3Vxc2g5b1VxeTEzdjU5T1NNaDJqOUtlcUJidVBjakliYXZGc3ctWTBycDQtQXBSTVBHbnc4clMwLVd0QmFoQTRERVF2ZVJ3YW1HN1QyZ2JDSlN0Yk5LNWVCeVBoVEZfSUZVb2ZhcXB0bmc?oc=5",
      "source": "Seeking Alpha",
-     "published": "2026-12-04T07:15:40+00:00"
+     "published": "2026-12-04T17:07:55+00:00"
     },
     {
      "title": "Why IREN Stock Fell Today",
@@ -8140,10 +8234,10 @@
      "published": "2026-12-07T01:02:00+00:00"
     },
     {
-     "title": "IREN receives Buy rating as its $4B ARR target remains within reach: Citi",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVpGbWFNVkJxUERJZXhRNjNZelhUd0FrbU1Wd0lLZWNmbVliQzZFZmlVbzRsZUNjZzNWYmhiTzNCRHZob3Vxc2g5b1VxeTEzdjU5T1NNaDJqOUtlcUJidVBjakliYXZGc3ctWTBycDQtQXBSTVBHbnc4clMwLVd0QmFoQTRERVF2ZVJ3YW1HN1QyZ2JDSlN0Yk5LNWVCeVBoVEZfSUZVb2ZhcXB0bmc?oc=5",
+     "title": "IREN: This Is A $9.99 Stock (NASDAQ:IREN)",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4b0hldGY2NnhzSlo3ZEpZaUpzYnN3aUhXZGRDRlRTbUkzb2J3T3JUSHU2ZDd3M1haZUtqMW9Da2t3YkJ6cVozalNZVko2QlBKTGRTZEd5WVByX1hWU2xsMEEzRk1KU0pLLWt2ZmNlb1hCeGxP?oc=5",
      "source": "Seeking Alpha",
-     "published": "2026-12-04T17:07:55+00:00"
+     "published": "2026-12-08T16:30:00+00:00"
     },
     {
      "title": "IREN Ltd Options Spot-On: On December 8th, 138.61K Contracts Were Traded, With 4.25 Million Open Interest",
@@ -8158,10 +8252,10 @@
      "published": "2026-12-05T13:00:47+00:00"
     },
     {
-     "title": "IREN: This Is A $9.99 Stock (NASDAQ:IREN)",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4b0hldGY2NnhzSlo3ZEpZaUpzYnN3aUhXZGRDRlRTbUkzb2J3T3JUSHU2ZDd3M1haZUtqMW9Da2t3YkJ6cVozalNZVko2QlBKTGRTZEd5WVByX1hWU2xsMEEzRk1KU0pLLWt2ZmNlb1hCeGxP?oc=5",
+     "title": "Capital, Not GPUs, Is The Scarcest Asset In AI: IREN Can't Match SpaceX (Downgrade) (IREN)",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGxjQ2VhSHRSYXF5eU4xSkxXQVpCak1rZGhmekdGZmdDM25NWEs3RFA2OWNqQUprT0tyWXg3c2NfRlIwWWItekN6bVMyZ2Z2bEp5cXFmOEVoV0EyLUtXaHJXbFlwN1lwaWxSeDFXTWhCNVZvWV9MR2V3NGVPZXk5eXlpZG52NktJamliQVRJWG16WWxpWkc4ajgyd09BNVd4SFozRENpZmxaQTBtSmxYd1VPMndXZllmbVE?oc=5",
      "source": "Seeking Alpha",
-     "published": "2026-12-08T16:30:00+00:00"
+     "published": "2026-12-08T16:38:54+00:00"
     },
     {
      "title": "Dear IREN Stock Fans, Citi Just Initiated Coverage With a Buy Rating",
@@ -8170,16 +8264,16 @@
      "published": "2026-12-08T19:19:46+00:00"
     },
     {
-     "title": "Capital, Not GPUs, Is The Scarcest Asset In AI: IREN Can't Match SpaceX (Downgrade) (IREN)",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGxjQ2VhSHRSYXF5eU4xSkxXQVpCak1rZGhmekdGZmdDM25NWEs3RFA2OWNqQUprT0tyWXg3c2NfRlIwWWItekN6bVMyZ2Z2bEp5cXFmOEVoV0EyLUtXaHJXbFlwN1lwaWxSeDFXTWhCNVZvWV9MR2V3NGVPZXk5eXlpZG52NktJamliQVRJWG16WWxpWkc4ajgyd09BNVd4SFozRENpZmxaQTBtSmxYd1VPMndXZllmbVE?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-08T16:38:54+00:00"
-    },
-    {
      "title": "Citi initiates IREN (IREN.US) with a \"Buy\" rating: The $4 billion ARR target remains achievable; target price set at $26.",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbFJFVVVpbFZBb0NNUk9Pbkg4MWpnaW1ITHdrdVdybUk5djNvVnNmUm45UXRmZDBNeWhwR0Z1NElFZ2c4cE5nWVRJY1RoM0pPRUJDdTZoaGlxcW11QzVZVW5DbUJLc3drUFVxcEg2aTJpMUpMcEJER2hNYzJ4cGl3QmJKZ2ZuWnA3Wk5WQjdBNlA3eTZVQ0RwUndR?oc=5",
      "source": "Moomoo",
      "published": "2026-12-09T07:21:33+00:00"
+    },
+    {
+     "title": "IREN Is Signaling The Top Of The AI Spend Cycle (NASDAQ:IREN)",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDZ6enJSWUhfc2lZNFVoMVN5SURGck5HbG1lbmJoVVNjbXZFdUo3Z2JJVzhVWUEzY2tXRkptUjJ1UTBZZUwxUGgtM0ttdkRDdnB5MjRzMEFoaWh0NHBMN0E4SHlLVUNQZ2JtQnJ1cHo4ZFZQemJ3YTVqX09RalJpeFZ4VUxHd2M3YlZxLV9xYk5Jdw?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-07T06:50:16+00:00"
     },
     {
      "title": "IREN's $20B AI Backlog Meets a $6B Funding Test: Can Growth Keep Pace?",
@@ -8194,10 +8288,10 @@
      "published": "2026-12-10T13:52:59+00:00"
     },
     {
-     "title": "IREN Is Signaling The Top Of The AI Spend Cycle (NASDAQ:IREN)",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDZ6enJSWUhfc2lZNFVoMVN5SURGck5HbG1lbmJoVVNjbXZFdUo3Z2JJVzhVWUEzY2tXRkptUjJ1UTBZZUwxUGgtM0ttdkRDdnB5MjRzMEFoaWh0NHBMN0E4SHlLVUNQZ2JtQnJ1cHo4ZFZQemJ3YTVqX09RalJpeFZ4VUxHd2M3YlZxLV9xYk5Jdw?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-07T06:50:16+00:00"
+     "title": "Hold IREN Between $11.50 and $17: Caught Between BlackRock’s Buying and Deep AI Data-Center Drawdowns",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZVk2aFJrLW96S3pGOHdMWkpqaDdWYmZ2a0ZhU1NSb1E1aFlrSDFPRzBBN05NRWJSMV9FLXpiVEQ3b1RwQXJXSlNvRGpBek5KZ1NTaGFWU25jNTV1dWZ1eW12VnREWDJmZFZiTGRKMi1semVTVDViTVFCNjNmRGRxbW15ZnRuV1NKanV3dnNBMEx6bi1FQ0M4M2dSRE04WFlXdDVWSVkzTjc2TzdxcWJlOWhZakVSWFduYkU3WmV1aFpxQmRldkFMVUxnb2s4T0pzUkVvY2RGcko?oc=5",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-07T15:45:00+00:00"
     }
    ]
   },
@@ -9400,14 +9494,14 @@
   },
   {
    "name": "예측 모델",
-   "level": "warn",
-   "detail": "범위: ATR 밴드 (±1 ATR), GJR-GARCH(1,1)-t, Chronos-2 · 방향 확률(LightGBM) 생략: scikit-learn is required for lightgbm.sklearn. You must install scikit-learn and restart your session to use this module.",
+   "level": "ok",
+   "detail": "범위: ATR 밴드 (±1 ATR), GJR-GARCH(1,1)-t, Chronos-2 · 방향 확률",
    "last": "2026-12-10"
   },
   {
    "name": "뉴스 (Google News)",
    "level": "ok",
-   "detail": "기본 키워드 3개 · 53건",
+   "detail": "기본 키워드 3개 · 52건",
    "last": null
   }
  ],
