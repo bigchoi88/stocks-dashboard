@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 16:51 KST",
+ "generated_at": "2026-12-11 17:04 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -4526,12 +4526,12 @@
     104.74,
     104.65,
     105.67,
-    105.374
+    105.244
    ],
-   "last": 105.374,
+   "last": 105.244,
    "last_date": "2026-12-11",
-   "chg_1d": -0.296,
-   "chg_1d_pct": -0.28,
+   "chg_1d": -0.426,
+   "chg_1d_pct": -0.4,
    "corr60": 0.33
   },
   {
@@ -4723,12 +4723,12 @@
     160.332,
     160.734,
     161.094,
-    161.17
+    161.221
    ],
-   "last": 161.17,
+   "last": 161.221,
    "last_date": "2026-12-11",
-   "chg_1d": 0.076,
-   "chg_1d_pct": 0.05,
+   "chg_1d": 0.127,
+   "chg_1d_pct": 0.08,
    "corr60": -0.03
   },
   {
@@ -4920,12 +4920,12 @@
     3797.1001,
     3801.8,
     3745.8,
-    3705.5
+    3716.8
    ],
-   "last": 3705.5,
+   "last": 3716.8,
    "last_date": "2026-12-11",
-   "chg_1d": -40.3,
-   "chg_1d_pct": -1.08,
+   "chg_1d": -29.0,
+   "chg_1d_pct": -0.77,
    "corr60": 0.37
   },
   {
@@ -5117,12 +5117,12 @@
     82.29,
     82.01,
     81.91,
-    78.77
+    78.62
    ],
-   "last": 78.77,
+   "last": 78.62,
    "last_date": "2026-12-11",
-   "chg_1d": -3.14,
-   "chg_1d_pct": -3.83,
+   "chg_1d": -3.29,
+   "chg_1d_pct": -4.02,
    "corr60": -0.1
   },
   {
@@ -5314,12 +5314,12 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    46290.0898
+    46335.6016
    ],
-   "last": 46290.0898,
+   "last": 46335.6016,
    "last_date": "2026-12-11",
-   "chg_1d": -586.5391,
-   "chg_1d_pct": -1.25,
+   "chg_1d": -541.0273,
+   "chg_1d_pct": -1.15,
    "corr60": 0.4
   },
   {
@@ -5511,12 +5511,12 @@
     1428.8314,
     1509.6072,
     1448.0616,
-    1430.64
+    1434.23
    ],
-   "last": 1430.64,
+   "last": 1434.23,
    "last_date": "2026-12-11",
-   "chg_1d": -17.4216,
-   "chg_1d_pct": -1.2,
+   "chg_1d": -13.8317,
+   "chg_1d_pct": -0.96,
    "corr60": 0.47
   },
   {
@@ -8363,134 +8363,19 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55bDN0dDcxb3lZM3N6bUJ5WnRhSmlKWmQzdmtaUnNiZXdaYnBMZjVuenFiXzYwLVp4OWpMTVZXcktUQlVmVkVyRjVqNkF0bFVrOWpWcFh30gFbQVVfeXFMTXB3a2J2Mm0xTENQV21PNm4yUzhFcHNYOXlIazEwMGVuNVpTMjdXcXdud0U2M2Q3ZF94bnpyeXE2S3ViNVE1ZDJ3LU0tWDdHS1BDaU1SOUtTZDloQQ?oc=5",
      "source": "토큰포스트",
      "published": "2026-12-08T17:28:01+00:00"
+    },
+    {
+     "title": "[수다] 이걸 봐라",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10VUhFSnFoTDNLSy1zXzlDX1pId0NXZ1lYdjdXOEUzWjJVMUZHb1pHMnN5ekVHY2NBbWxZVXZlcmFidXBDNUFuaXhhckZuREZ2N2FzaVRpV2RjUWlMYWtLazk4VlJnLWdKZFVJYQ?oc=5",
+     "source": "인벤",
+     "published": "2026-12-09T15:18:55+00:00"
     }
    ]
   },
   {
    "q": "IREN Limited",
    "lang": "en",
-   "items": [
-    {
-     "title": "IREN Limited (IREN) Stock Price, News, Quote & History",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50WnJ3ZExTUGdRUTFaYXFGcjdxNldRQlJuSkJMbFZZb0ctYTh2SEdVRm0xRjNNRGhGRFBHenFxUXJIWnJuRFhDaTUzX1djVGw2bGc?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-09T03:31:20+00:00"
-    },
-    {
-     "title": "IREN Limited: The $6 Billion Question Behind The 70% Crash",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWR6Z2RmVlZVS2d5V19ISWVyai1YcXRvXzUxQzZaM0tGSnB0eFc1SU5QSmpLX0ZpYmJrSXFMWnFoOGt5QWZzQnYwLWgxV1V5S2V6N3JiX056UUQ0b28wdnN2STU2SUpWUjVEN0ZJWDNhYnJmOXY5T3NzSk5SUEJnTlZ6b1FhUjRYSmJfc3FzcTVpdGdVcU1xTE1qa2g?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-08T09:59:50+00:00"
-    },
-    {
-     "title": "IREN Stock Plunges 67% QTD: Is It a Bargain Buy or a Value Trap?",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVURNWC01RmxXVU1pbE5oYUlDUE9mM3MzM29NQ3NnVDZQLWh6RzhhWUtnSDlwMmZfSVV5Q1NvQ2FpNjhoSzBOc2NDRkViNngyc1lFRmdIOFk3Rkgxd0FxMGQ4WTQ2cnpWWFRnZFduZk1sdE1xM3pZbGs1Sm14SlRIc1IxZWpXWDZkTjRaTmNIME5rWFNG?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-08T15:37:00+00:00"
-    },
-    {
-     "title": "IREN Limited Tokenized bStocks Price (IRENB/USD) Today | Live Price, Market Cap & Chart",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZTJOVU4zcU1ZVkhad0cwdy1YeC1tMk5lRlFQNEN4cXN6TE9iVlhJZ2swdXVIaGg0OWctUTIzOU1BX2hzWno5WjdWdWVjQllVZGZQR0NSck50cG02VFpWYmdVLXhGWU15WTA5OFphRzQ?oc=5",
-     "source": "Binance",
-     "published": "2026-12-09T04:26:00+00:00"
-    },
-    {
-     "title": "Trending Industry Today: IREN Ltd Leads Losses In Blockchain Stocks",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYTJCS1owcTIwclRNeUZZUWt0Q2s4aHlNNGNjNllDQW90RkdqOXQ1S3R6RDJncURvU1FiclJBNi12QmR6LWdjWm1uNHVtdzQ1Tk4xUkxFeEhaNlhVNU8tQ3RNMHA2eW53MkV2V3RiR2lfY0VzZEt1SzlMRnpvTEpBVmN0YWZrLVJ1YzlNZnhtWnRsQ2dmbk40N3ZIa2s2akEyaHZBdzY4SlV4YWRNUHA0?oc=5",
-     "source": "Moomoo",
-     "published": "2026-12-04T14:50:00+00:00"
-    },
-    {
-     "title": "IREN Just Plunged 10% as OpenAI's Revenue Report Hits AI Cloud Stocks. Here's What It Means for a 66-Year-Old With $100,000 in IREN",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQWpIWjRlZVJfUjhFTzkzQnB4WGlkSW5qTDczMkktVERqMFUzWElfdWVCTXZNd2JSUmdMUThnMmtqZkdRWDRSTzlkZi1FOE1MYUxNdzBpcjJVcjk4MVBsTUZZbXpyV205bXBiZzNLSlotb3l5a19xQ2RTTzhneElnbzBkczkwMy1INXUtN2h1S2pMbjlRS09hU2ZBU01GTnBveGtlNVlDYlJVblhTU2ctbTBrUjBJY0o3My1RamJTSEU0ZHBYRUNVX2tVelREYTZEUGJVeXFLMlk3Z0ZVeWpmQVdBcnJKOE1pd1ZOTi1nQ1phUlJ3djRvdktaeklLQQ?oc=5",
-     "source": "24/7 Wall St.",
-     "published": "2026-12-04T20:05:00+00:00"
-    },
-    {
-     "title": "Weekly Recap: Revenue goal delayed to January 2027 and EBITDA estimate cut",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZnlpWUR3czVsZVZvai1faDVLSmh0UElGS1VUUjlTNy1rZGJ6WFVCeUpDd2xURkhDS19jX1JnNVJsM2F0dlRPaVpVVGkzazBVaEVrcWNTVXRBRXJVQ2Z3RkgxVHdDQ1VMZ2JtSml2TjRDWU80bXlETzVRU2tLM2hva1FmUkZnMlVnLWlQWnFjQTM0VjNDXzlrTmx1WlRJNnRNdzZQb2RCaWY1QTFNdDNLNlF2QzRoY09uRnZWVTYzZVRaQjFzaGdDR2JiR0oxZWM3?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-07T11:00:00+00:00"
-    },
-    {
-     "title": "IREN receives Buy rating as its $4B ARR target remains within reach: Citi",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaVpGbWFNVkJxUERJZXhRNjNZelhUd0FrbU1Wd0lLZWNmbVliQzZFZmlVbzRsZUNjZzNWYmhiTzNCRHZob3Vxc2g5b1VxeTEzdjU5T1NNaDJqOUtlcUJidVBjakliYXZGc3ctWTBycDQtQXBSTVBHbnc4clMwLVd0QmFoQTRERVF2ZVJ3YW1HN1QyZ2JDSlN0Yk5LNWVCeVBoVEZfSUZVb2ZhcXB0bmc?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-04T17:07:55+00:00"
-    },
-    {
-     "title": "Why IREN Stock Fell Today",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JTU1VY2VEY18wUXd0T3RuVjFQMGd5bTBPdVFhNUdxS1ZEczNhY2F1WWs2TTEwQlZXcjR1VXhlSF9sd09qT2E5OXRJZmdYUk82RzUxejd5UGcwQ1g1ejFqc2hReG5SbW5GWHRySEZva1o2clVjSkFjMg?oc=5",
-     "source": "Moomoo",
-     "published": "2026-12-04T17:35:47+00:00"
-    },
-    {
-     "title": "VARA Kept Its IREN Bet. Can the Bitcoin Miner’s AI Cloud Pivot Pay Off?",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeVI4S0dCTFJoQms4emYyZ3B4S1FaVUl0d2ExSnpkaHVvZ0ZJNC14VXRCNU5OQUl2YXdrSXZiakpKRjc5NENydzhRdVlXLUFJaGw3TTFOV3VsNEVwU2JWYnV2cEVPS3NSRVp5dHpmbU1SOURBRC11b3NGSG80RGgzN2dsX2QxdzZtMGFoRW84YkVCVzFF?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-07T01:02:00+00:00"
-    },
-    {
-     "title": "IREN: This Is A $9.99 Stock (NASDAQ:IREN)",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4b0hldGY2NnhzSlo3ZEpZaUpzYnN3aUhXZGRDRlRTbUkzb2J3T3JUSHU2ZDd3M1haZUtqMW9Da2t3YkJ6cVozalNZVko2QlBKTGRTZEd5WVByX1hWU2xsMEEzRk1KU0pLLWt2ZmNlb1hCeGxP?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-08T16:30:00+00:00"
-    },
-    {
-     "title": "IREN Ltd Options Spot-On: On December 8th, 138.61K Contracts Were Traded, With 4.25 Million Open Interest",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSE9VQkdfNXhsaWVCZW5sNEYxM1hkblR4aXgxM1NxZnBGRnVQa29TQTdPc2YzRGozNXJZZ2lCcUJzOEt4d3dZSllJbm5LYnVqMld6d0xlUXFXcWxhRXBpWllsejA3Q1l1OVkyM0RKeXFEU3ZXNXgxWTNSTXhOTjlRVzBaTVVNelZMVF9aUFFYeVdaUGVJMm5V?oc=5",
-     "source": "Moomoo",
-     "published": "2026-12-08T21:30:02+00:00"
-    },
-    {
-     "title": "IREN’s AI Cloud Revenue Hit $200 Million as Its Next Milestone Slipped",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeko3dVVscU15NjNuUktOLXlCMU5ieHZCanZ0WTJmS1pzZTlscWVYMFUzbWsxOEx0MzdYbTBWbEZFbU14el95bUd2TFEwdE9YOUpHVmNhN0QzS0xZVmhPUUJDb1JlOERqZ3pkVlBfMkhXeVdKSF9TMG5IZlRETDVPU2o4SjVYU0NUY3FNVDZUTF9HOW8?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-05T13:00:47+00:00"
-    },
-    {
-     "title": "Capital, Not GPUs, Is The Scarcest Asset In AI: IREN Can't Match SpaceX (Downgrade) (IREN)",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGxjQ2VhSHRSYXF5eU4xSkxXQVpCak1rZGhmekdGZmdDM25NWEs3RFA2OWNqQUprT0tyWXg3c2NfRlIwWWItekN6bVMyZ2Z2bEp5cXFmOEVoV0EyLUtXaHJXbFlwN1lwaWxSeDFXTWhCNVZvWV9MR2V3NGVPZXk5eXlpZG52NktJamliQVRJWG16WWxpWkc4ajgyd09BNVd4SFozRENpZmxaQTBtSmxYd1VPMndXZllmbVE?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-08T16:38:54+00:00"
-    },
-    {
-     "title": "Dear IREN Stock Fans, Citi Just Initiated Coverage With a Buy Rating",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUXNkTXZPWktvWDZjc3RJTkU5dlRVd3A1Y0pHN05wYnZEMjRfelBNQzZpeHZtck9La2c0Ykt3STZXbUpkZTR2dXcwTjFlOEJTN3VMUDJuVGdPd0FhbmdzRE9Bal94WTd5SWk2YmMzNHpBc2R1S05tU3FReGVsd21RSGsyYTVlazNHLWxuNTMxU3hpd3c?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-08T19:19:46+00:00"
-    },
-    {
-     "title": "Citi initiates IREN (IREN.US) with a \"Buy\" rating: The $4 billion ARR target remains achievable; target price set at $26.",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbFJFVVVpbFZBb0NNUk9Pbkg4MWpnaW1ITHdrdVdybUk5djNvVnNmUm45UXRmZDBNeWhwR0Z1NElFZ2c4cE5nWVRJY1RoM0pPRUJDdTZoaGlxcW11QzVZVW5DbUJLc3drUFVxcEg2aTJpMUpMcEJER2hNYzJ4cGl3QmJKZ2ZuWnA3Wk5WQjdBNlA3eTZVQ0RwUndR?oc=5",
-     "source": "Moomoo",
-     "published": "2026-12-09T07:21:33+00:00"
-    },
-    {
-     "title": "IREN Is Signaling The Top Of The AI Spend Cycle (NASDAQ:IREN)",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDZ6enJSWUhfc2lZNFVoMVN5SURGck5HbG1lbmJoVVNjbXZFdUo3Z2JJVzhVWUEzY2tXRkptUjJ1UTBZZUwxUGgtM0ttdkRDdnB5MjRzMEFoaWh0NHBMN0E4SHlLVUNQZ2JtQnJ1cHo4ZFZQemJ3YTVqX09RalJpeFZ4VUxHd2M3YlZxLV9xYk5Jdw?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-07T06:50:16+00:00"
-    },
-    {
-     "title": "IREN's $20B AI Backlog Meets a $6B Funding Test: Can Growth Keep Pace?",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaG5WZ0JMaUVfalVkSTI5aEFROVVJOFotdlNWM3FWaTlmR2hvektBeGZUOWJsYmlqZDBjRDhudkEyRzNCYnNKaU5NSVFiekRwalN0cUhZQ3Zfc0hSSndLOW9xWktyNlFsWC1iZTFBMDZveEFUbVBfUEZDak5GbXNfRg?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-07T13:49:00+00:00"
-    },
-    {
-     "title": "CRWV, NBIS and IREN compared: scale, margins and risk across three AI infrastructure plays",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ04zdGxOVjktUGtEZnZHajVpUzlFbElLWGVRVGJJVmJlNkgxSWlEak83am5ubkJiUHRDT2NNMEJTeGx4YnIxVlZ4UUlhaThHeFZ1RVJJVG96Z3hJMFd2bUlPWlBvSTE0UHo5cGk0Z2ZGSGRkVHpZWURkRjExdWNoVXRLUkx1VklKMEVUU1dsS05uclBaQWkyTFNB?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-10T13:52:59+00:00"
-    },
-    {
-     "title": "Hold IREN Between $11.50 and $17: Caught Between BlackRock’s Buying and Deep AI Data-Center Drawdowns",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZVk2aFJrLW96S3pGOHdMWkpqaDdWYmZ2a0ZhU1NSb1E1aFlrSDFPRzBBN05NRWJSMV9FLXpiVEQ3b1RwQXJXSlNvRGpBek5KZ1NTaGFWU25jNTV1dWZ1eW12VnREWDJmZFZiTGRKMi1semVTVDViTVFCNjNmRGRxbW15ZnRuV1NKanV3dnNBMEx6bi1FQ0M4M2dSRE04WFlXdDVWSVkzTjc2TzdxcWJlOWhZakVSWFduYkU3WmV1aFpxQmRldkFMVUxnb2s4T0pzUkVvY2RGcko?oc=5",
-     "source": "24/7 Wall St.",
-     "published": "2026-12-07T15:45:00+00:00"
-    }
-   ]
+   "items": []
   },
   {
    "q": "비트코인 채굴 AI 데이터센터",
@@ -8509,28 +8394,16 @@
      "published": "2026-12-09T13:49:19+00:00"
     },
     {
-     "title": "Bitdeer, Barclays 기술 콘퍼런스서 AI 데이터센터 전환 전략 강조",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMTllmWGFGbndrSUl3NVZVazRIWXoxdU9JZFBmZFEwMmFVUDZJeWJwLWNnc0VqdUhydTFFOERmM2c5TnNiMHI4N3U1R29yRWY0bXhNdGt2eXFlY181QzE1TFhhUUNTS0lxTEEtOUduZw?oc=5",
-     "source": "Investing.com 한국어",
-     "published": "2026-12-09T18:09:00+00:00"
-    },
-    {
-     "title": "아이오닉 디지털, AI 데이터센터 자금 조달을 위해 보유 중인 비트코인 2,991개를 1억 7,500만 달러에 전량 매각",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbEhONlRua2xieDZCUHctMTNnVU52bTNUMkx4S1lyeDVuZUtQai1KYXR1UGEzVUxfZWtVYnkxYlVKSUNHNXlkLUJzRjlQMmpFSThTQXdNbGdpZTZiVFlxZGd6S012REpJcEp6eUhKSjBMX3lmZWdmQWpUWWExSk0zVjRqZkd1ZlNEbDUyUldXX0dBT1JlQTEtS1ZJMkNSb2FkZDIwT3g5aEJ6aFgyTERSTmQtRzFLYl9EdHd3OHVpSFBQcGFLUXJLNUlzeTg3NnpoZmtRdTJDVHZiZmFzS1l4VDBpbVBiOE5GdHVZRFJhUWt5ZFB4?oc=5",
-     "source": "Bitcoin News",
-     "published": "2026-12-09T04:56:44+00:00"
-    },
-    {
      "title": "의회, 비트코인 채굴업체와 데이터센터에 전력망 비용 자체 부담 법안을 Trump에게 송부",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SazhjTVlIdF9JSHpnMjR2RlBHNWE3VjRFRlU5amN2T3prM2t1RlVsRW9taG45cHlTYU96Ty1tOUZoNWxPdXJURnBpMUNZUHc3UjBQZUtRZURrd0tPMTVsaUJFVkN4RU1ZSDkzbWx2R0dGaTJmTW04QTRwRQ?oc=5",
      "source": "Cryptonews",
      "published": "2026-12-04T12:41:27+00:00"
     },
     {
-     "title": "아이오닉디지털, 비트코인 전량 매각...AI 데이터센터로 전환",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hZnV0ZG1DaVJsd2h4RUtxOV9ZYXZESnYyNWFQS3RkdVVfbXh3d1NOSU44WHNnV3BSWm5pSnRzaW9MV3N1SEpvZ29NaWZscXNhRTFLV1dNRDFUOG1XWXZldndhc21QdUZ5c29HQTNHWENWeW8?oc=5",
-     "source": "디지털투데이",
-     "published": "2026-12-08T12:21:51+00:00"
+     "title": "Bitdeer, Barclays 기술 콘퍼런스서 AI 데이터센터 전환 전략 강조",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMTllmWGFGbndrSUl3NVZVazRIWXoxdU9JZFBmZFEwMmFVUDZJeWJwLWNnc0VqdUhydTFFOERmM2c5TnNiMHI4N3U1R29yRWY0bXhNdGt2eXFlY181QzE1TFhhUUNTS0lxTEEtOUduZw?oc=5",
+     "source": "Investing.com 한국어",
+     "published": "2026-12-09T18:09:00+00:00"
     },
     {
      "title": "나스닥 상장 채굴기업의 결단! 비트코인 2,991개 전량 매각하고 AI 사업 전환",
@@ -8539,10 +8412,10 @@
      "published": "2026-12-08T10:57:00+00:00"
     },
     {
-     "title": "비트코인 가격 폭락…이번엔 다르다는데",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KVWgzWEJoeXRWcmVWQnlqVDRzTUV2SW1mSFNvanZQN0FZRFlVeldwZlU0d0dMT0loZzJjQzNqMjIzZWpJUW0xLVB2aXJlQjdzRjZabA?oc=5",
-     "source": "매일경제",
-     "published": "2026-12-11T06:02:23+00:00"
+     "title": "아이오닉디지털, 비트코인 전량 매각...AI 데이터센터로 전환",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hZnV0ZG1DaVJsd2h4RUtxOV9ZYXZESnYyNWFQS3RkdVVfbXh3d1NOSU44WHNnV3BSWm5pSnRzaW9MV3N1SEpvZ29NaWZscXNhRTFLV1dNRDFUOG1XWXZldndhc21QdUZ5c29HQTNHWENWeW8?oc=5",
+     "source": "디지털투데이",
+     "published": "2026-12-08T12:21:51+00:00"
     },
     {
      "title": "비트코인 채굴기업 아이오닉 디지털, 나스닥 직상장 신청",
@@ -8551,22 +8424,16 @@
      "published": "2026-12-07T01:26:48+00:00"
     },
     {
+     "title": "비트코인 가격 폭락…이번엔 다르다는데",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KVWgzWEJoeXRWcmVWQnlqVDRzTUV2SW1mSFNvanZQN0FZRFlVeldwZlU0d0dMT0loZzJjQzNqMjIzZWpJUW0xLVB2aXJlQjdzRjZabA?oc=5",
+     "source": "매일경제",
+     "published": "2026-12-11T06:02:23+00:00"
+    },
+    {
      "title": "코인베이스에 12억달러 거래 집중…국내 가상자산 관련주도 움직일 가능성",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yYzdPOWRRUTE5REEtX3djTzduNkZ3WVVBTGFVWTJxczdfZ0c0N2Zhc04xWlB4WmlnaTVBZ0hEYWszdFhic2taTjlsYXd6SURCSWxSRUM0TUVwcFJrcUpHUnZhVnZRNzhVdlJwT0lxZnJmZ2cwQngw0gF3QVVfeXFMTnJjN085ZFFRMTlEQS1fd2NPN242RndZVUFMYVVZMnFzN19nRzQ3ZmFzTjFaUHhaaWdpNUFnSERhazN0WGJza1pOOWxhd3pJREJJbFJFQzRNRXBwUmtxSkdSdmFWdlE3OFV2UnBPSXFmcmZnZzBCeDA?oc=5",
      "source": "핀포인트뉴스",
      "published": "2026-12-09T19:53:20+00:00"
-    },
-    {
-     "title": "美 채굴사 솔루나, 비트코인 채굴장 전력 AI로 돌린다…투자사 지분 정리",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sekZ5STAtM1FjNlV0UktiaHVtNXM5NGdaMklBWk04VGc5TlJyRF9kSVpfNmVRQ3J5c1BOR0hMbXAzNlNJV0YxdmQ2TW9yUkdlNXJjV0xIaFM4Zk3SAWBBVV95cUxPU3pWN0FiWkVYbDU5QnZENzFYd3Fwc2Z5bVZhTkNFa0lXM24yX2gwZDFnaFg0V3dZMzA3V0NWUmludGZWOHpTNVprbkNZZC1yMEZONW1RMDc3bmJReDFhdzc?oc=5",
-     "source": "토큰포스트",
-     "published": "2026-12-08T04:47:19+00:00"
-    },
-    {
-     "title": "아이오닉 디지털, 8만 3,600달러에 판 뒤 나머지 2,254개는 5만 달러대에 넘겼다",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TQzFRMXBET3pWU1l1dzNOSzFvQXVsVUNSR1QxaXZKRGJqcUxUelUwZzVCOHd6RlpYSVRVUHlEcllSTm9BSHJsVVJqVkh1cFVfanpEaXNB?oc=5",
-     "source": "위키트리",
-     "published": "2026-12-10T16:02:00+00:00"
     },
     {
      "title": "헛8(HUT) 관련 지갑서 비트코인 4,837개 이동…1,099개 팰컨X로",
@@ -8581,16 +8448,22 @@
      "published": "2026-12-09T09:26:56+00:00"
     },
     {
+     "title": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXpMUVVkR0tuazgwSnlVZkhvM3I1NEFNaFBuSHcyMmJpdldQMnlvWV9QbTNTMjAxY0ZfaHVxUUlLM0ZUYkViSENidUJLSGpjbGpYSVJMdW44UENUdUJZMmhNYWY0aDdKME45cWhNbmc5UEdqWlRYUG5rVVNuTU9Lc1RiWldfYmxBM2lFLTFRUjRRNmtpR0s0a1FzQmRYVTlj?oc=5",
+     "source": "TIKR.com",
+     "published": "2026-12-06T18:30:27+00:00"
+    },
+    {
      "title": "아이렌, AI 성장 잠재력 주목·자금 조달은 과제...'매수' 개시-씨티",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnl4aktsZ3JPUjF0eXpaajRNblVXaHlkdHAzSVVMc2RnVWY0QXo0THpLMzFqeFctbU5yN211ZmRsOXBzQmpZQzUyemRPc1JPRmVsZjRXVk9Pelc5MTl2cHBVNGlmY1FWTnJ3YlhURTh4OFphN3ZEU1RIWGpqUEtYWQ?oc=5",
      "source": "이데일리",
      "published": "2026-12-04T14:38:04+00:00"
     },
     {
-     "title": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXpMUVVkR0tuazgwSnlVZkhvM3I1NEFNaFBuSHcyMmJpdldQMnlvWV9QbTNTMjAxY0ZfaHVxUUlLM0ZUYkViSENidUJLSGpjbGpYSVJMdW44UENUdUJZMmhNYWY0aDdKME45cWhNbmc5UEdqWlRYUG5rVVNuTU9Lc1RiWldfYmxBM2lFLTFRUjRRNmtpR0s0a1FzQmRYVTlj?oc=5",
-     "source": "TIKR.com",
-     "published": "2026-12-06T18:30:27+00:00"
+     "title": "비트코인 폭락에…4개사, 대출 상환 위해 1100BTC 매각 또는 인도",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM1hwYkx4T3o3ZUd2b0hwQUY1NFlrV0ZmVWJnZGZwbFpnbG03WVVGLWVHd2ctMG9nMFBnWFlTTTVXRFltTXZTZFlLT1pzckxMY05nMmtTMUJkcnpRS2NKd2RpWkdRWkhLdGtodFBUM2Z2RERvV0szX2VXUkpxN2dyUVRRSDgyaVRsRFBtQ3FEbzRiTHFVNW9iYXF2VlVoaHdOZzRzVTBneUZXV3NBcDItZEk5SmtvOHNYZThEREhmeGJZOFYw?oc=5",
+     "source": "CoinDesk",
+     "published": "2026-12-08T05:36:13+00:00"
     },
     {
      "title": "Giga Energy, AI 모듈형 데이터센터 구축 위해 4억6500만 달러 조달 - Bloomberg",
@@ -8599,22 +8472,34 @@
      "published": "2026-12-09T13:41:00+00:00"
     },
     {
-     "title": "머스크 “부채 위기 이미 왔다”…채굴 AI 금리 7.875~9%",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aWEx1WGlHemZ1c3dCRzlhcnlBakZiTTgtSFNqV3dPSENXWmRpNUhZV1FsMFlySVlyTHNDYm5qeEpCNWRLd0JvTGFUQjhCMXBLRVVYTkxR0gFWQVVfeXFMTlpYTHVYaUd6ZnVzd0JHOWFyeUFqRmJNOC1IU2pXd09IQ1daZGk1SFlXUWwwWXJJWXJMc0Nibmp4SkI1ZEt3Qm9MYVRCOEIxcEtFVVhOTFE?oc=5",
-     "source": "토큰포스트",
-     "published": "2026-12-10T14:18:59+00:00"
-    },
-    {
      "title": "채굴장 전력망 비용, 신규분은 다른 고객에 못 넘긴다",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LTnFiZXpoUy10N1BUMU5KNFlmclhkbkhvXzdnOXctVmdDZTljZ29YeXd0ajlpRkxqNjlyY21YSkppQmd0YllOelF3?oc=5",
      "source": "코인리더스",
      "published": "2026-12-05T18:46:49+00:00"
     },
     {
-     "title": "테라울프, 7일 장중 6% 하락…AI 설비투자 전망 40% 하향",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MMGE4M3F2SjVwLV8zRlF0VGNhc1dWSE94WGJKRWlFS0pGb2VZLXdsLS0ydFBjWnJYblc2aF9NODJ5dFIzVG5mZWZyYjV1VTBXeUZrYUFR0gFbQVVfeXFMTXlqSy1QNGxFWEh1NUxReTBsTmhDUWw1QzJJYkJoQzkybllycnllV3RlT2VEd095Q3lUbmMyVFNPSGNFelFCYzZ0U1picjBqc0FDd2RvaFpieW5PQQ?oc=5",
-     "source": "토큰포스트",
-     "published": "2026-12-07T19:49:04+00:00"
+     "title": "Forget Strategy: CleanSpark Has More to Lose From Bitcoin’s Slide Below $41,000",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3ZhaG8yYjA3X1hJUkRhUWd0UmlKN2FpVW9RaGxvSGNhQXVBczJLZ3d5eUg5dV9mMTNTTE1saG1XX0RPcUkzYzdua3NkXzUxeGJwQ3hpMWx2OFhqV2JTeGI5X1ZqQ2hRUnM4MWhIYk85Y3J5LWdvRUM2WW5neUM3Mk5YMzJKQkJBMnExTk83VUd5REhLX0NreTBaU2gzLXZ5UHRUTUhPdw?oc=5",
+     "source": "TIKR.com",
+     "published": "2026-12-06T18:30:27+00:00"
+    },
+    {
+     "title": "비트코인 채굴사 아이오닉디지털, BTC 전량 매도 이유?",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLNkt4Vkw4SVB2MUJIc2JGalhUNWJYa2NVS28tTnMwQmhzbk43M0d6enI1YkFQcnAwUXk1LWMzZUQ5VHdCWkdzbzVwLUtpajlhaHp0MWZYdnEtbVE1ZlhBd3VZMWNSZ0JOa25fS2h3?oc=5",
+     "source": "BeInCrypto",
+     "published": "2026-12-09T03:30:00+00:00"
+    },
+    {
+     "title": "[서학개미 레이더] 마이크론(MU) 모바일 낸드 손 뗐다…크루셜 접고 데이터센터 SSD 집중",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBOVDBqSHdXNl9CNERhQ0RDTkh5WDNzY1A2WW5QOVdjcDVXUGMyUktwcWM4T2RyX2Q2MHBWekRRLWwyUy1zTG5iYXhB?oc=5",
+     "source": "코인리더스",
+     "published": "2026-12-05T12:03:27+00:00"
+    },
+    {
+     "title": "코인셰어스 비트코인 채굴 ETF WGMI, 연간 1.61% 상승…사이퍼 비중 11.9%",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RQUJPMm4yUUZlN25KX0czM3A1SFZBV1hONlR2Sng2eGI2R1kxTGVGUnA3V1YzVUJvTGI0ZTJxQU9BSHVaTWtheGRvcWZERkJqd0o4R2NXNHI1TV85WTF4OC0zcFduOUk?oc=5",
+     "source": "제민일보",
+     "published": "2026-12-06T13:58:57+00:00"
     }
    ]
   }
@@ -9724,7 +9609,7 @@
   {
    "name": "뉴스 (Google News)",
    "level": "ok",
-   "detail": "기본 키워드 3개 · 52건",
+   "detail": "기본 키워드 3개 · 33건",
    "last": null
   }
  ],

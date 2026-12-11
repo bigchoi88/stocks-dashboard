@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 16:51 KST",
+ "generated_at": "2026-12-11 17:04 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -3336,12 +3336,12 @@
     104.74,
     104.65,
     105.67,
-    105.374
+    105.244
    ],
-   "last": 105.374,
+   "last": 105.244,
    "last_date": "2026-12-11",
-   "chg_1d": -0.296,
-   "chg_1d_pct": -0.28,
+   "chg_1d": -0.426,
+   "chg_1d_pct": -0.4,
    "corr60": 0.02
   },
   {
@@ -3533,12 +3533,12 @@
     160.332,
     160.734,
     161.094,
-    161.17
+    161.221
    ],
-   "last": 161.17,
+   "last": 161.221,
    "last_date": "2026-12-11",
-   "chg_1d": 0.076,
-   "chg_1d_pct": 0.05,
+   "chg_1d": 0.127,
+   "chg_1d_pct": 0.08,
    "corr60": 0.13
   },
   {
@@ -3730,12 +3730,12 @@
     3797.1001,
     3801.8,
     3745.8,
-    3705.5
+    3716.8
    ],
-   "last": 3705.5,
+   "last": 3716.8,
    "last_date": "2026-12-11",
-   "chg_1d": -40.3,
-   "chg_1d_pct": -1.08,
+   "chg_1d": -29.0,
+   "chg_1d_pct": -0.77,
    "corr60": 0.29
   },
   {
@@ -3927,12 +3927,12 @@
     82.29,
     82.01,
     81.91,
-    78.77
+    78.62
    ],
-   "last": 78.77,
+   "last": 78.62,
    "last_date": "2026-12-11",
-   "chg_1d": -3.14,
-   "chg_1d_pct": -3.83,
+   "chg_1d": -3.29,
+   "chg_1d_pct": -4.02,
    "corr60": -0.12
   },
   {
@@ -4124,12 +4124,12 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    46290.0898
+    46335.6016
    ],
-   "last": 46290.0898,
+   "last": 46335.6016,
    "last_date": "2026-12-11",
-   "chg_1d": -586.5391,
-   "chg_1d_pct": -1.25,
+   "chg_1d": -541.0273,
+   "chg_1d_pct": -1.15,
    "corr60": 0.26
   },
   {
@@ -4321,12 +4321,12 @@
     1428.8314,
     1509.6072,
     1448.0616,
-    1430.64
+    1434.23
    ],
-   "last": 1430.64,
+   "last": 1434.23,
    "last_date": "2026-12-11",
-   "chg_1d": -17.4216,
-   "chg_1d_pct": -1.2,
+   "chg_1d": -13.8317,
+   "chg_1d_pct": -0.96,
    "corr60": 0.33
   },
   {
@@ -6703,12 +6703,6 @@
      "published": "2026-12-04T21:05:00+00:00"
     },
     {
-     "title": "Absci grants 395,400 stock options to Gerry Muhle under inducement plan",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNmRsLVN4dUtmak00d21ReEpsVWFEVFREbzRXMzhUX2ZGNjVmdXN4dk5fTkJ4Q3k4VFNHX2JIYUlhTGRVV1U0Z19SakF1X29ablpSdW1mbUM2LThqV2I1VTFmU2hpSGdJcnFQNWRLVDJVOUZUNElfRVRwMHNROGc4RHAzT2pJQ0hrTmpOdHpZdDBrZi1sTmNXMXlWeDNlRThQbWZlVmZKS3huWmEza0tubWdJZ05XUzRoX0RBUlQ3cGNXSXc?oc=5",
-     "source": "scanx.trade",
-     "published": "2026-12-04T08:00:00+00:00"
-    },
-    {
      "title": "Absci (NASDAQ:ABSI) Stock Price Down 8.7% - Time to Sell?",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDZXUHhfcklTV1FqSS1WZ2hjVVh2ZkZNY2RRU1h4dDctX1lIN1NTajB2bWxJX1Jpa21Yd3ZNQThRekhwUXl5aTZVcXUxMUNRVW5JdTkyNTR2QTFhWERYZWJkQkczSEVJQTZtdjBLQkFYUmtGbDFyZHFpbHRMQlRJbVJ6RWpxeWp2NlRjdE94bnZfLTlPOWk5VWVqMHNUS0loSkJPNTVaQk5PY3p2SXlj?oc=5",
      "source": "MarketBeat",
@@ -6798,22 +6792,10 @@
      "published": "2026-12-09T00:32:51+00:00"
     },
     {
-     "title": "서울대, 세계 단백질 구조 예측 대회 2개 분야 석권…AI 신약 개발 기술 경쟁력 입증",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45OEw3MUhHZFlVWjlqSG5xdWxpYk82SFYyeEdHTkI1RlVVMkJLYmZJWkRxY0RvOXRkVXpZd2kxaVhMTE00TVcxemtnWTdDQk45Z2pjRlFGSFh4SDhwa2FmR1V6OHUyb1E?oc=5",
-     "source": "인공지능신문",
-     "published": "2026-12-07T04:18:06+00:00"
-    },
-    {
      "title": "내년 1월 JP모건 , '특허절벽 돌파구-AI 신약개발' 최대 화두",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wNEtBbWtBNjQ2WHY3MTZUb3ZiUTd4WnNKRW1GUl95MnJSZVJzLUR2bXdVUVBJMlJzY0wxOUxEYlUxNVlCbG5sbXI1elk0Vi1BTEF6SDdrSjFFbHpqWmRqWDQtWjdSdzZrOTlJ?oc=5",
      "source": "메디파나뉴스",
      "published": "2026-12-11T03:10:00+00:00"
-    },
-    {
-     "title": "알지노믹스, 아론티어와 RNA 치료제 개발 협력…AI 설계 기술 적용",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tUGdtUElRS3R4SXczNThUTGJwSUJLUGE1c0laU0FsMW1XNm9HTUFYMHFRcXE3NUk0MmVxZjlpSkxCV2ppTnlGME02RkdEVXhkRF9Yb3ZYRUR2QQ?oc=5",
-     "source": "한국경제",
-     "published": "2026-12-10T23:28:38+00:00"
     },
     {
      "title": "신약개발 연구 데이터 뭉친다…정부, 26개 AI 연구사업 연계",
@@ -6822,16 +6804,28 @@
      "published": "2026-12-08T05:00:00+00:00"
     },
     {
+     "title": "알지노믹스, 아론티어와 RNA 치료제 개발 협력…AI 설계 기술 적용",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tUGdtUElRS3R4SXczNThUTGJwSUJLUGE1c0laU0FsMW1XNm9HTUFYMHFRcXE3NUk0MmVxZjlpSkxCV2ppTnlGME02RkdEVXhkRF9Yb3ZYRUR2QQ?oc=5",
+     "source": "한국경제",
+     "published": "2026-12-10T23:28:38+00:00"
+    },
+    {
+     "title": "서울대, 세계 단백질 구조 예측 대회 2개 분야 석권…AI 신약 개발 기술 경쟁력 입증",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45OEw3MUhHZFlVWjlqSG5xdWxpYk82SFYyeEdHTkI1RlVVMkJLYmZJWkRxY0RvOXRkVXpZd2kxaVhMTE00TVcxemtnWTdDQk45Z2pjRlFGSFh4SDhwa2FmR1V6OHUyb1E?oc=5",
+     "source": "인공지능신문",
+     "published": "2026-12-07T04:18:06+00:00"
+    },
+    {
+     "title": "'K-문샷' AI 신약개발 본격 가동…사업 협의회 출범",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aWGsyVlBhRjJiRkJYM1BOaWFsSDl0X09jT3FBVnJlVFgtUVNnY1JNb0xJOFpWVERRRkdvbUxWMTlUZHY0ZlpIcjJpR3FlVHZFLXctVm9R?oc=5",
+     "source": "바이오북미디어",
+     "published": "2026-12-08T05:08:00+00:00"
+    },
+    {
      "title": "K-문샷 AI 신약 미션 사업 협의회 출범…연구 역량 결집 본격화",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0SEdSQUotbXBFRF9lTHFLak90UEtKdGk4bGp5NkUzaERTb19JcTJUUmlRbnhqZWpidTUxb3FpX1RfOXZWMXRNZVlXQkdOZw?oc=5",
      "source": "전자신문",
      "published": "2026-12-08T05:24:01+00:00"
-    },
-    {
-     "title": "바이오 R&D 역량 결집…‘K-문샷’ AI 혁신신약 개발 가속",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oVlV4bmVlYy0tdzZ4c0cwYUZ5SmMzc21NRGs1VGhZNTIxa1F0WUs4QUdFXy12TEQ4LWxwamZWbUpITXd1RlMyMV9EMEdyUjlUbHcxLUxSSS04WWlkSWV0d09yWWJCSF96WkE40gFvQVVfeXFMUEVJTGlabzducFJmaURmaml4X1VYR1RpeG5JUFZoTnY0bkZ6cFd2bG81ajU0VVh5d09vUjNWY2FCTlU1cGRyNFFDVTFkSjh5WXFucU54YlF5MGxYNTlTLXo2T29uZHpLd0FOZjBTNmJn?oc=5",
-     "source": "한스경제",
-     "published": "2026-12-08T05:00:00+00:00"
     },
     {
      "title": "AI 신약개발 26개 사업 연계…내년 암 면역 AI·자율실험 거점 추진",
@@ -6840,16 +6834,16 @@
      "published": "2026-12-08T05:00:00+00:00"
     },
     {
-     "title": "'K-문샷' AI 신약 협의회 출범…26개 사업 시너지 모색",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrOWsyMm03aVRnUjk4T0FuNWxkWjd4clVMZ3ZPaGo2aUZDQ2o4ZUdqZWdyeEhkQ2ltU01IN1ZUZktWbFQ2QlVVQmVKaGxaaHZNTlMwak9FTmhVWWfSAWBBVV95cUxQSzh2Ynd6OTdCaDExdFBEalk4UGVjZXRCVmRtN0d0bG1kSTRGNHNhZXNHaFNPZkxuQnJncG1LWWtkNlhxd1FsQjdWQU5hSDl0bHJvYnVESENOcHRmRk9JRUo?oc=5",
-     "source": "연합뉴스",
-     "published": "2026-12-08T05:00:04+00:00"
-    },
-    {
      "title": "[모닝 리포트] \"쓰리빌리언, 미국 시장 진출·AI 신약 개발로 성장동력 다변화\"",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xWFY5Ql9RMU94UnBOTmpNWDl4c0c2eWRfQXNSS3RGbHg2SWJBanRKM1lOcF9PMkE1WWpvdWppX19NN2hvNEFnd2VzNkpHVXpVNGFRclR0RlMyVHpk?oc=5",
      "source": "뉴스핌",
      "published": "2026-12-10T23:32:00+00:00"
+    },
+    {
+     "title": "AI 신약개발, GPU 확보만큼 운영도 중요하다…아크릴이 제시한 연산 인프라 전략",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12bXBwT1JSUjB1VkdXM1R0T05YUi1jdV9tUXQ5OTdNTHpEXzBBeVlPZlctTjMtcGdJVUN1Vnk3b2diWHNReUFwVDdROWwwYXBoQ0FBWW9MM1VPYjJjWlRYX0J5N0pobmFvWTd1Q2JHdw?oc=5",
+     "source": "약업신문",
+     "published": "2026-12-09T05:46:00+00:00"
     },
     {
      "title": "AI가 신약을 설계해도…빅파마가 기초과학에 주목하는 이유",
@@ -6864,12 +6858,6 @@
      "published": "2026-12-08T05:50:50+00:00"
     },
     {
-     "title": "오믹인사이트, AI·공간생물학 기술로 노화 신약개발 나선다",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUWhxLU9mYUJuUXk5QkRhRUN5WkxUalA2VUZkU3FvN082ZEhRMHdBc2VSRVdnTWJ3UGk1WmplWG9VOTNXVW1kaTVlQ1N4Ym9sWG4zM201cGNJUQ?oc=5",
-     "source": "한국경제",
-     "published": "2026-12-07T01:24:23+00:00"
-    },
-    {
      "title": "AI로 혁신신약 개발 앞당긴다…'K-문샷' 26개 연구사업 역량 결집",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YVFdkMHQycWFoa1FqQ1FISjdOWm9vTEwwNmhERlptMFA1NFI3RldZXzRvTkN5TlU2X3ZmS1J2RUNWbUw0blBiZ1NhcmJld0pqX0h0V3BUNU93UjFLSU01VdIBeEFVX3lxTE5yS2VJMjlneHB2c18wZ2xZcFhFbmpNLVJIQ0lWNFB5dDg3eHJyUXJUZ2pTNEpNTWVzTGFmRER5QlJQWlNLTHRvQzg0SGdGYWo3RTY2RXZVM1NqQkltTkNsTTFWa1FhRlhkcUlCbXc2c05RaGkwRlFkMA?oc=5",
      "source": "뉴시스",
@@ -6880,6 +6868,12 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KRnp5aDd2ajMxT1NPY1VFUmFxNVVRaXJDajlENU91SzduNF9PUzZjdTgtOGxOVm9lbHlQeGtUX3l5RnNOZzF2cTZ4TWoyeXkwcTJySWtWVUxwOHVMNmhtTQ?oc=5",
      "source": "아시아경제",
      "published": "2026-12-08T23:30:17+00:00"
+    },
+    {
+     "title": "오믹인사이트, AI·공간생물학 기술로 노화 신약개발 나선다",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUWhxLU9mYUJuUXk5QkRhRUN5WkxUalA2VUZkU3FvN082ZEhRMHdBc2VSRVdnTWJ3UGk1WmplWG9VOTNXVW1kaTVlQ1N4Ym9sWG4zM201cGNJUQ?oc=5",
+     "source": "한국경제",
+     "published": "2026-12-07T01:24:23+00:00"
     }
    ]
   }
@@ -7227,7 +7221,7 @@
   {
    "name": "뉴스 (Google News)",
    "level": "ok",
-   "detail": "기본 키워드 3개 · 30건",
+   "detail": "기본 키워드 3개 · 29건",
    "last": null
   }
  ],

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 16:52 KST",
+ "generated_at": "2026-12-11 17:04 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -3332,12 +3332,12 @@
     104.74,
     104.65,
     105.67,
-    105.374
+    105.244
    ],
-   "last": 105.374,
+   "last": 105.244,
    "last_date": "2026-12-11",
-   "chg_1d": -0.296,
-   "chg_1d_pct": -0.28,
+   "chg_1d": -0.426,
+   "chg_1d_pct": -0.4,
    "corr60": 0.09
   },
   {
@@ -3529,12 +3529,12 @@
     160.332,
     160.734,
     161.094,
-    161.17
+    161.221
    ],
-   "last": 161.17,
+   "last": 161.221,
    "last_date": "2026-12-11",
-   "chg_1d": 0.076,
-   "chg_1d_pct": 0.05,
+   "chg_1d": 0.127,
+   "chg_1d_pct": 0.08,
    "corr60": -0.1
   },
   {
@@ -3726,12 +3726,12 @@
     3797.1001,
     3801.8,
     3745.8,
-    3705.5
+    3716.8
    ],
-   "last": 3705.5,
+   "last": 3716.8,
    "last_date": "2026-12-11",
-   "chg_1d": -40.3,
-   "chg_1d_pct": -1.08,
+   "chg_1d": -29.0,
+   "chg_1d_pct": -0.77,
    "corr60": 0.35
   },
   {
@@ -3923,12 +3923,12 @@
     82.29,
     82.01,
     81.91,
-    78.77
+    78.62
    ],
-   "last": 78.77,
+   "last": 78.62,
    "last_date": "2026-12-11",
-   "chg_1d": -3.14,
-   "chg_1d_pct": -3.83,
+   "chg_1d": -3.29,
+   "chg_1d_pct": -4.02,
    "corr60": -0.12
   },
   {
@@ -4120,12 +4120,12 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    46290.0898
+    46335.6016
    ],
-   "last": 46290.0898,
+   "last": 46335.6016,
    "last_date": "2026-12-11",
-   "chg_1d": -586.5391,
-   "chg_1d_pct": -1.25,
+   "chg_1d": -541.0273,
+   "chg_1d_pct": -1.15,
    "corr60": 0.08
   },
   {
@@ -4317,12 +4317,12 @@
     1428.8314,
     1509.6072,
     1448.0616,
-    1430.64
+    1434.23
    ],
-   "last": 1430.64,
+   "last": 1434.23,
    "last_date": "2026-12-11",
-   "chg_1d": -17.4216,
-   "chg_1d_pct": -1.2,
+   "chg_1d": -13.8317,
+   "chg_1d_pct": -0.96,
    "corr60": 0.24
   },
   {
@@ -6820,28 +6820,28 @@
    "lang": "en",
    "items": [
     {
-     "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXlTa2hMamx0cHl5WjVXdmNQa2l2Z25teDN5SjhmSE1ZT2R3a0V6eldENWVqR0VCNDktX3hEMGZkSzdwVV9pMk9xWkdmUWpvazM2eFRPVlN5bHFjUXotZnlpMjY0RkN1S08zU3ljTjVhdUN4dEY3elpGLUZ4cFQ4aTFOcnpEZ2M1blctN25LLXoxM3YyaWRHNXpVS3dId2h1QVc1RGpzNTdxUHhoNzVFemMtemV2M1ZrUFE?oc=5",
-     "source": "Quantinuum",
-     "published": "2026-12-05T19:16:09+00:00"
-    },
-    {
      "title": "Quantinuum Inc. (QNT) Stock Price, News, Quote & History",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0OUptUzdJVVBPVFJpYzVRZTRoUjgtNGVQWVhCcHJFTHNfemxlZ19yUXlfMzIxZzZ1TmE5QWdUQUpxMWYyWURYSEFuRHZZUXBu?oc=5",
      "source": "Yahoo! Finance Canada",
      "published": "2026-12-08T23:20:02+00:00"
     },
     {
-     "title": "1 Reason Quantinuum Could Be the Best Quantum Computing Stock to Buy Before 2027",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUtQR3N2QU5DS3hJY0tjaFZvYkl2aHBxOWdXcmlrNUtZZE5NLXNuSV8zRWdTek1kTDF6Ml9VMzY4U3B6cklKVVNPVmtmRHV4Z01BUWpmNWVkZzRacHdzYmE5TlJSMFZVNy04MFBnOEtUSEZsek0zTVpqZUhrNUE0QWtmUUNiNkduaDNuelRtcGlNR1hQRm5BOFpoV0VILU9aYU02WWdSdWI?oc=5",
-     "source": "The Motley Fool",
-     "published": "2026-12-04T17:28:50+00:00"
+     "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXlTa2hMamx0cHl5WjVXdmNQa2l2Z25teDN5SjhmSE1ZT2R3a0V6eldENWVqR0VCNDktX3hEMGZkSzdwVV9pMk9xWkdmUWpvazM2eFRPVlN5bHFjUXotZnlpMjY0RkN1S08zU3ljTjVhdUN4dEY3elpGLUZ4cFQ4aTFOcnpEZ2M1blctN25LLXoxM3YyaWRHNXpVS3dId2h1QVc1RGpzNTdxUHhoNzVFemMtemV2M1ZrUFE?oc=5",
+     "source": "Quantinuum",
+     "published": "2026-12-05T19:16:09+00:00"
     },
     {
      "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVC1oc3p1Ukk4cXpCbUdjbGZ5SmdLWkVyRnZrQ19QME15U2RWN1dKVGhJRkt4V0VZblZNUE0xNzVFWjZTN1pwWWpNUzgyZERsdXBYX2JYamJKNU84LWtmM0NrRTl0WktyQ1VrLU1Pei11LU9QOERXQnRKUGJXazd4NXZSZ25iQjROTU16Q3Q2VFpPWHNiS0o2OFcwdTZ5cEpOV05JblJfNUx0N3RSNWFZX0VQOE1EclRPUHc?oc=5",
      "source": "The Quantum Insider",
      "published": "2026-12-06T09:31:34+00:00"
+    },
+    {
+     "title": "1 Reason Quantinuum Could Be the Best Quantum Computing Stock to Buy Before 2027",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUtQR3N2QU5DS3hJY0tjaFZvYkl2aHBxOWdXcmlrNUtZZE5NLXNuSV8zRWdTek1kTDF6Ml9VMzY4U3B6cklKVVNPVmtmRHV4Z01BUWpmNWVkZzRacHdzYmE5TlJSMFZVNy04MFBnOEtUSEZsek0zTVpqZUhrNUE0QWtmUUNiNkduaDNuelRtcGlNR1hQRm5BOFpoV0VILU9aYU02WWdSdWI?oc=5",
+     "source": "The Motley Fool",
+     "published": "2026-12-04T17:28:50+00:00"
     },
     {
      "title": "A quantum CEO says AI gets 10,000 drug candidates down to 500, and his machines get them down to five",
@@ -6862,16 +6862,22 @@
      "published": "2026-12-07T21:33:48+00:00"
     },
     {
+     "title": "Quantinuum Wins UK Contract to Build Quantum Development Platform",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbENoXy1SU2U5S3p4VENGWFBfZHJzRXU0RzVvMlo0UTRaT01ERktEZXB3ZEZMRENMN2o4cmZHX3VPaGJlOXNNNzZ5QzM3QmF3ZENIdTBNRmxYMkxaajhieFNWM1pFQ0ZHT0o2ajJBUXlNLXktbTAwak5vcE1yMV9sR1JVcjR0bzVMV2dxdFE1em9PUQ?oc=5",
+     "source": "Briefs Finance",
+     "published": "2026-12-06T03:16:00+00:00"
+    },
+    {
      "title": "What's Going On With Quantinuum Stock Monday?",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWhMM2NDRUNYeVRDYk1JOHc0UVJPcWFzTWJPNWRyYWxoeVZNQ0ZxbGdqZll6ZndkZlllVUgzbzJYcGhDX3FzNDRvZndhWVhhanlVREhRcjQ5R2pCQlpNVWg5SVh0dDdYTUZsQU5hQXM2NHNBUW1FYTdjUHEybHpvV0plX1lIYnpjN3RtTXRnZjFLdGd6ZFpjZnJxcFM?oc=5",
      "source": "Benzinga",
      "published": "2026-12-07T12:25:52+00:00"
     },
     {
-     "title": "Quantinuum Wins UK Contract to Build Quantum Development Platform",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbENoXy1SU2U5S3p4VENGWFBfZHJzRXU0RzVvMlo0UTRaT01ERktEZXB3ZEZMRENMN2o4cmZHX3VPaGJlOXNNNzZ5QzM3QmF3ZENIdTBNRmxYMkxaajhieFNWM1pFQ0ZHT0o2ajJBUXlNLXktbTAwak5vcE1yMV9sR1JVcjR0bzVMV2dxdFE1em9PUQ?oc=5",
-     "source": "Briefs Finance",
-     "published": "2026-12-06T03:16:00+00:00"
+     "title": "QNT News | QUANTINUUM INC-A (NASDAQ:QNT)",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05VmJPT3hkazRvMHB4NlVIUDAyMXAzTGZSTFJCWnc4VGIwQ0Q2YzcwSXFFLTRVd3pxMktHeDhYbE1wWnNLMmFBQmJmd3hFUE9WMGFXZkNITTZJQQ?oc=5",
+     "source": "ChartMill",
+     "published": "2026-12-08T19:47:02+00:00"
     },
     {
      "title": "Quantinuum Secures UK Government Contract to Develop Quantum Computing Platform",
@@ -6928,16 +6934,10 @@
      "published": "2026-12-08T21:14:00+00:00"
     },
     {
-     "title": "QNT News | QUANTINUUM INC-A (NASDAQ:QNT)",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05VmJPT3hkazRvMHB4NlVIUDAyMXAzTGZSTFJCWnc4VGIwQ0Q2YzcwSXFFLTRVd3pxMktHeDhYbE1wWnNLMmFBQmJmd3hFUE9WMGFXZkNITTZJQQ?oc=5",
-     "source": "ChartMill",
-     "published": "2026-12-08T19:47:02+00:00"
-    },
-    {
-     "title": "Quantinuum: The Best Technology In The Industry Is Already Priced In, Hold",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaFVpZmlUTEtzSTBGVTE1WXl5R0I0WkdVelVmYXhhSnU4QmI3UjM4ajB3ekx6WUhTOE0xMVZ1emI5SGh5dnhNY0dzaXg2M3JPZGRHSnVJNGRTeGk3cURxdENiUmlxTVc5SDdiLXlua0NGbGFvSkI4NWdoeDdMV3QxSFNTcElsUllPTWZSZTVHOWQ3TEV6cGtyZjEtZVh6U0lJNWFydTRWV2YtY29WZWRCS2RrZzItMkZ4?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-06T07:23:34+00:00"
+     "title": "Quantinuum’s $14.6 Billion Price Tag On $29 Million Sales",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaG5iSjdhMXNQTC1WZUdrMEVSZW9SbXctMzAxQl9KaXhyNFFqNHhRM1pyWGl2aTVSZVNxcWtkWXhsU3k4bWxkQmhHU253RExwdWxPY0tnRXgxbGozdkh1eU90V3BvOGRjLU42YzVIUlZISHlnX2lHaUtVdExObEdfWmJJYl9jeFQ1R1RYdklaZkg1aXF0NF9ITDRR?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-10T15:24:49+00:00"
     }
    ]
   },
@@ -6952,16 +6952,16 @@
      "published": "2026-12-05T23:46:30+00:00"
     },
     {
-     "title": "구글 연구진 \"양자컴퓨터 연결하면 21초 만에 비트코인 암호 해독\"",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04Ty1laHVYeDc1bXFsZ2N5VVdscHBzSl9GS2lwcmpuOTlKNmd2S1dCemVHb1gtaFhPZ1JvejdmbU9iX0lrdVNuUF9SQkhNY0R4N1hBWDNYS0RuRWR3ZEV2SnBCekJfQQ?oc=5",
-     "source": "뉴스1",
-     "published": "2026-12-10T01:46:40+00:00"
-    },
-    {
      "title": "양자컴퓨터 보안 위협에 은행권도 비상…양자내성암호 도입 준비",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fdHpobXA2Y1BFaVNPNzAzZUIzb0h5eFpTaXl2Q3hKV3Jyc2F1SXR4REZfd1VHNEgtLVBoTzJUM2UzUTcwbXBJV09oYktmTkJ3Nzcza09BYjlqSjjSAWBBVV95cUxQemhIaEhqbVAwRG02Nm9OM1dWdlFyZVZqUmJHZ1ZqWnVWU2VxektsZHJ3LTBjbTFKU2tRaUxMVFRCaS1NTm56SllNZHR0VngxNHF6X1RPR0xrSWJlYkE1YzU?oc=5",
      "source": "연합뉴스",
      "published": "2026-12-08T21:11:01+00:00"
+    },
+    {
+     "title": "구글 연구진 \"양자컴퓨터 연결하면 21초 만에 비트코인 암호 해독\"",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04Ty1laHVYeDc1bXFsZ2N5VVdscHBzSl9GS2lwcmpuOTlKNmd2S1dCemVHb1gtaFhPZ1JvejdmbU9iX0lrdVNuUF9SQkhNY0R4N1hBWDNYS0RuRWR3ZEV2SnBCekJfQQ?oc=5",
+     "source": "뉴스1",
+     "published": "2026-12-10T01:46:40+00:00"
     },
     {
      "title": "비트코인 4만달러선까지 급락…양자컴퓨터發 보안 공포 확산",
@@ -6970,10 +6970,16 @@
      "published": "2026-12-06T03:55:26+00:00"
     },
     {
-     "title": "양자컴퓨터 시대 성큼, 의료기기 설계·인허가 판도 바꿀까?",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkNDQtLUlyMVlTSWpqaG9JX3ZUVVFlZ1F6WC12ZE82LWN2cWt0QXg3STZFdWFtbjhMVlVuazRFVXFwUF8xYnFzOXJxcnZ5QlNwRVl6cHNpRWl3bTl5cDlPaG8ybmpKSEhzRnc?oc=5",
-     "source": "의학신문",
-     "published": "2026-12-08T20:50:00+00:00"
+     "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44SHd3V2FRTU9JaktlWEZhSmlPaGVybTBSQVc5cldKbFVPdlNDOEJwRmN3VURPTE5KZ3JZTG9mN1M5d3JxQXo4RGVZOUtnLTRNZUcxdWw5NXNpLXVqY19EV2NyaDk2aEU?oc=5",
+     "source": "한겨레",
+     "published": "2026-12-05T06:59:00+00:00"
+    },
+    {
+     "title": "[AI 이슈] \"양자컴퓨터만이 위협은 아니었다\"…AI, 인터넷 암호기술의 수학적 취약점 찾아냈다",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQd0pSTWdUWWJrNnFwczl0Zl83UzNqa0doSWN3VkZHRnJvcjYtU1VydGl4cmszOFA2T3YzOENGOEFQb0xhaDZlamhscHpMWjZVUXB2TUpGWG5jN1Noc1p1cHU0djhpT2s?oc=5",
+     "source": "인공지능신문",
+     "published": "2026-12-06T00:55:25+00:00"
     },
     {
      "title": "양자컴퓨터發 보안 위협…국내 가상자산 거래소, 양자내성암호 도입 모색",
@@ -6988,10 +6994,10 @@
      "published": "2026-12-09T15:43:52+00:00"
     },
     {
-     "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44SHd3V2FRTU9JaktlWEZhSmlPaGVybTBSQVc5cldKbFVPdlNDOEJwRmN3VURPTE5KZ3JZTG9mN1M5d3JxQXo4RGVZOUtnLTRNZUcxdWw5NXNpLXVqY19EV2NyaDk2aEU?oc=5",
-     "source": "한겨레",
-     "published": "2026-12-05T06:59:00+00:00"
+     "title": "AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vNTVZd2c0ZmN5YW14RnB5TWhlb3dKbW5xeVFDOTdBSlNRYmNmZE9qVW4yOTdBajdMbE5hcUVaRUxOMnJBWERRMkdyZkplcHk3YjJiUVcxQ09hWjBrcWdYZzFRZXJtN003U0E?oc=5",
+     "source": "AI타임스",
+     "published": "2026-12-08T23:52:47+00:00"
     },
     {
      "title": "양자 이슈에 비트코인 창시자가 움직였다?",
@@ -7000,34 +7006,28 @@
      "published": "2026-12-08T01:23:31+00:00"
     },
     {
-     "title": "[AI 이슈] \"양자컴퓨터만이 위협은 아니었다\"…AI, 인터넷 암호기술의 수학적 취약점 찾아냈다",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQd0pSTWdUWWJrNnFwczl0Zl83UzNqa0doSWN3VkZHRnJvcjYtU1VydGl4cmszOFA2T3YzOENGOEFQb0xhaDZlamhscHpMWjZVUXB2TUpGWG5jN1Noc1p1cHU0djhpT2s?oc=5",
-     "source": "인공지능신문",
-     "published": "2026-12-06T00:55:25+00:00"
-    },
-    {
-     "title": "AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vNTVZd2c0ZmN5YW14RnB5TWhlb3dKbW5xeVFDOTdBSlNRYmNmZE9qVW4yOTdBajdMbE5hcUVaRUxOMnJBWERRMkdyZkplcHk3YjJiUVcxQ09hWjBrcWdYZzFRZXJtN003U0E?oc=5",
-     "source": "AI타임스",
-     "published": "2026-12-08T23:52:47+00:00"
-    },
-    {
      "title": "정찰위성 영상, 군이 직접 받고 AI·양자컴퓨터로 읽는다",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GRmNHbnN2VmVrZUUwa29lRW1zQ3E4Zk1fX3h5WUc1TGtkT05lY2hHamlkbUJCR2tyTlpzaVhZSzJFaUZ1WG43M2Jfa2F0eVB6WGxYZ3ZjUE1EVlFEMkJ4VkhfdVdoYmM?oc=5",
      "source": "교수신문",
      "published": "2026-12-10T01:30:42+00:00"
     },
     {
-     "title": "양자컴퓨터 보안 위협에…은행권 ’양자내성암호’ 도입 준비",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDdHMwaEVKRTd2YXNkM1ZzbzFfc0RlS25hZVRSR3FtSHZDOFNoclFtRlYzRENUMFAxVlhxVVFONjhicFhsYXdYQ2ZLRGlPN1l5NnZpU0tkX09YQ2dBcGhhZlZwYWplZXM?oc=5",
-     "source": "연합뉴스TV",
-     "published": "2026-12-09T04:02:00+00:00"
+     "title": "비트코인, 4만6000달러 추락에 양자컴퓨터 위협도... 겹악재에 '극도의 공포'",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNFIzNTdFYTRqYUZJZHotR0p4NmQzc0FjbHBjX0hSUDh2WFBlQjktbE9udDN3NTlpMTcyb0tibmdQV2g0aGFzU0lMcjI3UTNKYWg0OWRJWk9SWUppdVUyX0pPTHV5TVV6VldEWU9yZnNJZw?oc=5",
+     "source": "한양경제",
+     "published": "2026-12-11T01:56:52+00:00"
     },
     {
      "title": "클라우드플레어 CEO “비트코인 암호, 양자컴퓨터 없이도 뚫릴 수 있어”",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tb2pRbnRJakRtOFVjVHdjSG1oNHFRQmFBWGdaSkxzVWxRRmRaTEtIeVJiaHJvaFdmX0lhRWNZUDRHLVhacmJuTk9PbkY5VEw3ZG9sbXQxdVNOSFVReUFTUkdOemM?oc=5",
      "source": "디지털데일리",
      "published": "2026-12-08T20:14:40+00:00"
+    },
+    {
+     "title": "양자컴퓨터 보안 위협에…은행권 ’양자내성암호’ 도입 준비",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDdHMwaEVKRTd2YXNkM1ZzbzFfc0RlS25hZVRSR3FtSHZDOFNoclFtRlYzRENUMFAxVlhxVVFONjhicFhsYXdYQ2ZLRGlPN1l5NnZpU0tkX09YQ2dBcGhhZlZwYWplZXM?oc=5",
+     "source": "연합뉴스TV",
+     "published": "2026-12-09T04:02:00+00:00"
     },
     {
      "title": "AI·양자컴퓨터發 보안 위협에 비트코인 한 달 새 반토막",
@@ -7040,6 +7040,12 @@
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRk5EcFIybTRRbWd1TFllRWc0ZDRVbmZUWEQzeTRaUlhXcUNqMy1acW93S2w1NGxJMDF0RUZ0NUVaOGJ1Y1NJRHdoNVFzdVl5bFNSSGE2ZjJqRGhUelZISkVieWZIa0J6UVQ5TENoaVBRdDFrRTIwRkg5REw3bXg5MtIBlAFBVV95cUxNVGFXVmtMS1V4NGFpNE5TcUpLenNDbjh0Y1dKdmpPTHdZWWZCSWR0bWYzeEdlT1FIVzlTMjJ4T0VSVmpMazZDSUk4aE9BUFJiamR2ZFVwb3VUUmw4MWdUcnoxMEJOWHhZeFFEbTVxbDRSMUdOMlN0YUhFSVh0UUt6Y2FjTkt1Vm9tdUNUcHBFMTRkZmMy?oc=5",
      "source": "Chosunbiz",
      "published": "2026-12-09T23:49:00+00:00"
+    },
+    {
+     "title": "사이버 보안 위협에 보안주·양자컴퓨터주 동반 급등",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5weHlHOFZjYThpcUVTTnBuUTkxeUJ4LVZnTUp5WmEzZDhXSnpwb1NlWHNwWV9OM2Y1OUZ1THB1aEYyUGFoLTJIX2RKZVF3MU1NTHJOMFE1eWNDcWRWbHYtMW81cURpdzRv0gFuQVVfeXFMTW40ZG15ZzFKVlp3SmpIOGhLRkdDWUE4cUVzY0stZ0RNTHUwUE5haERaVmN0elFsLUtHWnUxSk9iRlFSODdFYXMzN1UxTkpDc2RyTzVIajRvYUl6N2N6N2lIVFhrdk1UU2Qyak9xQnc?oc=5",
+     "source": "머니투데이",
+     "published": "2026-12-07T00:15:19+00:00"
     },
     {
      "title": "양자컴도 못 여는 암호, AI가 뚫나…코인株 와르르",
@@ -7058,12 +7064,6 @@
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SV1pkRnNKNVNtLTZoNWpSVjUzaWZFVmRVSVpyVE9ISWJSUDlxNzBERG8wdUNVbkVRT1l4N3VFSE5pS1VvdXNnZ0o1RE1wQQ?oc=5",
      "source": "전자신문",
      "published": "2026-12-10T02:09:11+00:00"
-    },
-    {
-     "title": "바이낸스, 양자컴퓨터 위협에 선제 대응…132억원 투입",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KQUdVTVRPZVVDcnY5bVNqMmFjeVpHSVhjSlJCZjBmdGRNcDlsMU1fSHhocVRDNThUbDFIVmVjVzNrNlBCWmNLWnNIYWMwb2RPT2tuQ2FR?oc=5",
-     "source": "지디넷코리아",
-     "published": "2026-12-07T00:11:05+00:00"
     }
    ]
   }
