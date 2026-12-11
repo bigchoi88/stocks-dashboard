@@ -1,4 +1,4 @@
-vname: 종목 대시보드 데이터 갱신
+name: 종목 대시보드 데이터 갱신
 
 on:
   schedule:
