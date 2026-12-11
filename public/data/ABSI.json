@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 16:17 KST",
+ "generated_at": "2026-12-11 16:38 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -2951,6 +2951,203 @@
    "corr60": 0.53
   },
   {
+   "key": "KOSPI200",
+   "name": "코스피 200 (KODEX 200)",
+   "group": "주가지수",
+   "source": "yahoo",
+   "symbol": "069500.KS",
+   "kind": "price",
+   "dates": [
+    "2026-08-03",
+    "2026-08-04",
+    "2026-08-05",
+    "2026-08-06",
+    "2026-08-07",
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-08-21",
+    "2026-08-24",
+    "2026-08-25",
+    "2026-08-26",
+    "2026-08-27",
+    "2026-08-28",
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-07",
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-11",
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-17",
+    "2026-09-18",
+    "2026-09-21",
+    "2026-09-22",
+    "2026-09-23",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "values": [
+    98964.0859,
+    100187.3438,
+    104151.6953,
+    98759.375,
+    97950.5312,
+    98125.2812,
+    99123.8594,
+    103103.1953,
+    107117.4766,
+    109903.5078,
+    108395.6562,
+    101615.3125,
+    108036.1719,
+    109823.625,
+    105844.2891,
+    106643.1484,
+    107556.8516,
+    108979.8281,
+    107027.6016,
+    107461.9844,
+    107731.6016,
+    103352.8359,
+    103462.6797,
+    105569.6797,
+    110662.4297,
+    110178.1172,
+    111940.6094,
+    111705.9453,
+    109344.3047,
+    105260.1172,
+    104126.7344,
+    106213.7656,
+    106128.8828,
+    109129.6094,
+    111541.1797,
+    111720.9219,
+    112984.125,
+    109344.3047,
+    109833.6094,
+    109389.2422,
+    111361.4297,
+    111900.6641,
+    110587.5312,
+    108395.6562,
+    105499.7812,
+    101460.5312,
+    95114.5703,
+    94670.2031,
+    86901.2656,
+    88623.8125,
+    89802.1328,
+    86631.6484,
+    89597.4219,
+    86401.9766,
+    86951.1875,
+    85872.7266,
+    88778.5859,
+    95514.0,
+    94465.0,
+    90800.0,
+    92945.0,
+    89325.0,
+    89715.0,
+    84610.0,
+    79005.0,
+    78490.0,
+    82000.0,
+    84540.0,
+    84240.0,
+    83115.0,
+    79900.0,
+    77780.0,
+    79400.0,
+    80630.0,
+    76210.0,
+    73770.0,
+    78660.0,
+    73140.0,
+    73395.0,
+    76705.0,
+    81665.0,
+    83095.0,
+    84135.0,
+    86900.0,
+    82330.0,
+    81760.0,
+    83250.0,
+    82025.0,
+    83695.0,
+    78885.0
+   ],
+   "last": 78885.0,
+   "last_date": "2026-12-11",
+   "chg_1d": -4810.0,
+   "chg_1d_pct": -5.75,
+   "corr60": 0.26
+  },
+  {
    "key": "DXY",
    "name": "달러인덱스",
    "group": "환율·원자재·코인",
@@ -3139,12 +3336,12 @@
     104.74,
     104.65,
     105.67,
-    105.563
+    105.469
    ],
-   "last": 105.563,
+   "last": 105.469,
    "last_date": "2026-12-11",
-   "chg_1d": -0.107,
-   "chg_1d_pct": -0.1,
+   "chg_1d": -0.201,
+   "chg_1d_pct": -0.19,
    "corr60": 0.02
   },
   {
@@ -3336,12 +3533,12 @@
     160.332,
     160.734,
     161.094,
-    161.327
+    161.291
    ],
-   "last": 161.327,
+   "last": 161.291,
    "last_date": "2026-12-11",
-   "chg_1d": 0.233,
-   "chg_1d_pct": 0.14,
+   "chg_1d": 0.197,
+   "chg_1d_pct": 0.12,
    "corr60": 0.13
   },
   {
@@ -3533,12 +3730,12 @@
     3797.1001,
     3801.8,
     3745.8,
-    3686.0
+    3700.5
    ],
-   "last": 3686.0,
+   "last": 3700.5,
    "last_date": "2026-12-11",
-   "chg_1d": -59.8,
-   "chg_1d_pct": -1.6,
+   "chg_1d": -45.3,
+   "chg_1d_pct": -1.21,
    "corr60": 0.29
   },
   {
@@ -3730,12 +3927,12 @@
     82.29,
     82.01,
     81.91,
-    79.02
+    78.8
    ],
-   "last": 79.02,
+   "last": 78.8,
    "last_date": "2026-12-11",
-   "chg_1d": -2.89,
-   "chg_1d_pct": -3.53,
+   "chg_1d": -3.11,
+   "chg_1d_pct": -3.8,
    "corr60": -0.12
   },
   {
@@ -3927,12 +4124,12 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    46804.3594
+    46639.3281
    ],
-   "last": 46804.3594,
+   "last": 46639.3281,
    "last_date": "2026-12-11",
-   "chg_1d": -72.2695,
-   "chg_1d_pct": -0.15,
+   "chg_1d": -237.3008,
+   "chg_1d_pct": -0.51,
    "corr60": 0.26
   },
   {
@@ -4124,12 +4321,12 @@
     1428.8314,
     1509.6072,
     1448.0616,
-    1446.8101
+    1442.05
    ],
-   "last": 1446.8101,
+   "last": 1442.05,
    "last_date": "2026-12-11",
-   "chg_1d": -1.2516,
-   "chg_1d_pct": -0.09,
+   "chg_1d": -6.0116,
+   "chg_1d_pct": -0.42,
    "corr60": 0.33
   },
   {
@@ -6577,28 +6774,22 @@
      "published": "2026-12-08T05:05:00+00:00"
     },
     {
-     "title": "\"AI 신약개발, 찾는 데서 '만드는 시대'로…글로벌 빅파마도 관심 커\"",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxZndtdWJPZ3hSQnVmRk8xMC1QcTc3LW5yQUlqeC1ON0FHaDc1c3FlSml6c0x2MXJNMVExYUlpWGJkMl9pRU83RWNTS2liOS1TN253YkM3WENZN1hENTk5V3Y4UURia3RUYUHSAW9BVV95cUxQTE1Nc0FKdHdHM2psaFZBY1RuRV9MMUJlY250MjF1a1RhYmZBWVRjbHR6VmtVelVkTno3SmduOXFCdm84dXBRa2d6ZzNZNDhZM0NvZXZ5WGxlbUd5N3doeUx4TWtsVUJ2WHVCVGpCZHc?oc=5",
-     "source": "머니투데이",
-     "published": "2026-12-07T06:08:07+00:00"
-    },
-    {
      "title": "AI 설계 신약 해외선 임상3상…국내 제약사 ‘전주기 지원’ 필요성 제기",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DSFVJWFlXZGJqUkZJX2VIOW4wUE90Qk5WWjhGTWh2MGpwQ0tRcm9RazFfWU95bzlDS21mUWFORS1RdFY5RlZhZ2kzNDc0aVBkU09tT002TlQ5bW40TTRHcWVCakpuc19iUjB3dEhmWjY?oc=5",
      "source": "https://www.medicalworldnews.co.kr/",
      "published": "2026-12-09T01:04:30+00:00"
     },
     {
+     "title": "\"AI 신약개발, 찾는 데서 '만드는 시대'로…글로벌 빅파마도 관심 커\"",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxZndtdWJPZ3hSQnVmRk8xMC1QcTc3LW5yQUlqeC1ON0FHaDc1c3FlSml6c0x2MXJNMVExYUlpWGJkMl9pRU83RWNTS2liOS1TN253YkM3WENZN1hENTk5V3Y4UURia3RUYUHSAW9BVV95cUxQTE1Nc0FKdHdHM2psaFZBY1RuRV9MMUJlY250MjF1a1RhYmZBWVRjbHR6VmtVelVkTno3SmduOXFCdm84dXBRa2d6ZzNZNDhZM0NvZXZ5WGxlbUd5N3doeUx4TWtsVUJ2WHVCVGpCZHc?oc=5",
+     "source": "머니투데이",
+     "published": "2026-12-07T06:08:07+00:00"
+    },
+    {
      "title": "알지노믹스, 아론티어와 AI 기반 RNA 치료제 개발 MOU",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDWERjd3U3a2VkZ2RPamUyVXQ3eFplMWJMVWM4YjAtQ2tidHVramp6MEpoTUNLN1kxckR2R0J1bW10TkNveFVwMjJoeTYyNXYwUm5UUm9BamxFbmlHLTRmWjN0cjhJM0h1UHZv?oc=5",
      "source": "히트뉴스",
      "published": "2026-12-10T23:47:34+00:00"
-    },
-    {
-     "title": "내년 비만藥·AI 신약개발 30% 고성장···기술이전 기회 확대",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tNk51N2FaOWZFcUpudDZ2VmkxRndHV1VxbTRlbzlRbVVzOWhWMjFod0hhb0lWZndiZXEtMGp1dU1WUFd5MjBfbWF5TjZfaW5HY0xBSG9ZMWs2NlNKWHdwUE50OTBVY1BkRlVJTDJvdzliQdIBdkFVX3lxTE4xY2VDSS1DM2RybXgtTncwMGlQeFdVVFc4a0pXT0RWenB3aDBJanJjcDB4ODNkTEVXa0hLX29nZm1UamQ4aS12TDdUNTJibWw4aTAxdHVnUE40UWxVZnNBZDA0bVVfMDBpemkxc2ZtUENOd0xjMlE?oc=5",
-     "source": "시사저널e",
-     "published": "2026-12-04T07:34:04+00:00"
     },
     {
      "title": "서울대 연구팀, 'AI신약개발' 국제대회 1위 달성",
@@ -6619,34 +6810,16 @@
      "published": "2026-12-08T05:00:00+00:00"
     },
     {
-     "title": "서울대, 세계 단백질 구조 예측 대회 2개 분야 석권…AI 신약 개발 기술 경쟁력 입증",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45OEw3MUhHZFlVWjlqSG5xdWxpYk82SFYyeEdHTkI1RlVVMkJLYmZJWkRxY0RvOXRkVXpZd2kxaVhMTE00TVcxemtnWTdDQk45Z2pjRlFGSFh4SDhwa2FmR1V6OHUyb1E?oc=5",
-     "source": "인공지능신문",
-     "published": "2026-12-07T04:18:06+00:00"
-    },
-    {
      "title": "알지노믹스, 아론티어와 RNA 치료제 개발 협력…AI 설계 기술 적용",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tUGdtUElRS3R4SXczNThUTGJwSUJLUGE1c0laU0FsMW1XNm9HTUFYMHFRcXE3NUk0MmVxZjlpSkxCV2ppTnlGME02RkdEVXhkRF9Yb3ZYRUR2QQ?oc=5",
      "source": "한국경제",
      "published": "2026-12-10T23:28:38+00:00"
     },
     {
-     "title": "바이오 R&D 역량 결집…‘K-문샷’ AI 혁신신약 개발 가속",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oVlV4bmVlYy0tdzZ4c0cwYUZ5SmMzc21NRGs1VGhZNTIxa1F0WUs4QUdFXy12TEQ4LWxwamZWbUpITXd1RlMyMV9EMEdyUjlUbHcxLUxSSS04WWlkSWV0d09yWWJCSF96WkE40gFvQVVfeXFMUEVJTGlabzducFJmaURmaml4X1VYR1RpeG5JUFZoTnY0bkZ6cFd2bG81ajU0VVh5d09vUjNWY2FCTlU1cGRyNFFDVTFkSjh5WXFucU54YlF5MGxYNTlTLXo2T29uZHpLd0FOZjBTNmJn?oc=5",
-     "source": "한스경제",
-     "published": "2026-12-08T05:00:00+00:00"
-    },
-    {
-     "title": "AI 신약개발 26개 사업 연계…내년 암 면역 AI·자율실험 거점 추진",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMOE1Ha2g3V012QXYyM3VseGl4WTdOUUVJY2x1cHNabURTcVFzZTNHYzNUZzZZT29tdG10RURqd253YXZvYm51YnNmaUFyTk9JeW14dFZmeHlOdDNNNC1mcg?oc=5",
-     "source": "아시아경제",
-     "published": "2026-12-08T05:00:00+00:00"
-    },
-    {
-     "title": "K-문샷 AI 신약 미션 사업 협의회 출범…연구 역량 결집 본격화",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0SEdSQUotbXBFRF9lTHFLak90UEtKdGk4bGp5NkUzaERTb19JcTJUUmlRbnhqZWpidTUxb3FpX1RfOXZWMXRNZVlXQkdOZw?oc=5",
-     "source": "전자신문",
-     "published": "2026-12-08T05:24:01+00:00"
+     "title": "서울대, 세계 단백질 구조 예측 대회 2개 분야 석권…AI 신약 개발 기술 경쟁력 입증",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45OEw3MUhHZFlVWjlqSG5xdWxpYk82SFYyeEdHTkI1RlVVMkJLYmZJWkRxY0RvOXRkVXpZd2kxaVhMTE00TVcxemtnWTdDQk45Z2pjRlFGSFh4SDhwa2FmR1V6OHUyb1E?oc=5",
+     "source": "인공지능신문",
+     "published": "2026-12-07T04:18:06+00:00"
     },
     {
      "title": "'K-문샷' AI 신약개발 본격 가동…사업 협의회 출범",
@@ -6655,16 +6828,34 @@
      "published": "2026-12-08T05:08:00+00:00"
     },
     {
+     "title": "K-문샷 AI 신약 미션 사업 협의회 출범…연구 역량 결집 본격화",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0SEdSQUotbXBFRF9lTHFLak90UEtKdGk4bGp5NkUzaERTb19JcTJUUmlRbnhqZWpidTUxb3FpX1RfOXZWMXRNZVlXQkdOZw?oc=5",
+     "source": "전자신문",
+     "published": "2026-12-08T05:24:01+00:00"
+    },
+    {
+     "title": "AI 신약개발 26개 사업 연계…내년 암 면역 AI·자율실험 거점 추진",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMOE1Ha2g3V012QXYyM3VseGl4WTdOUUVJY2x1cHNabURTcVFzZTNHYzNUZzZZT29tdG10RURqd253YXZvYm51YnNmaUFyTk9JeW14dFZmeHlOdDNNNC1mcg?oc=5",
+     "source": "아시아경제",
+     "published": "2026-12-08T05:00:00+00:00"
+    },
+    {
+     "title": "[모닝 리포트] \"쓰리빌리언, 미국 시장 진출·AI 신약 개발로 성장동력 다변화\"",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xWFY5Ql9RMU94UnBOTmpNWDl4c0c2eWRfQXNSS3RGbHg2SWJBanRKM1lOcF9PMkE1WWpvdWppX19NN2hvNEFnd2VzNkpHVXpVNGFRclR0RlMyVHpk?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-10T23:32:00+00:00"
+    },
+    {
+     "title": "AI 신약개발, GPU 확보만큼 운영도 중요하다…아크릴이 제시한 연산 인프라 전략",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12bXBwT1JSUjB1VkdXM1R0T05YUi1jdV9tUXQ5OTdNTHpEXzBBeVlPZlctTjMtcGdJVUN1Vnk3b2diWHNReUFwVDdROWwwYXBoQ0FBWW9MM1VPYjJjWlRYX0J5N0pobmFvWTd1Q2JHdw?oc=5",
+     "source": "약업신문",
+     "published": "2026-12-09T05:46:00+00:00"
+    },
+    {
      "title": "AI가 신약을 설계해도…빅파마가 기초과학에 주목하는 이유",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05UHFVYkZoblVWN2w1YWlLSnBBSU1WQUYtbkp0UUtacFZBQTFzbEtpVEd3ZkFZNVhTT0F5bFF2dHdtSEV3ZVlMajhBX2g1Ni1NbnluQ1dFRkRrZXV4cFRSZU9oUUotU01UQUxn?oc=5",
      "source": "메디파나뉴스",
      "published": "2026-12-10T02:50:00+00:00"
-    },
-    {
-     "title": "오믹인사이트, AI·공간생물학 기술로 노화 신약개발 나선다",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUWhxLU9mYUJuUXk5QkRhRUN5WkxUalA2VUZkU3FvN082ZEhRMHdBc2VSRVdnTWJ3UGk1WmplWG9VOTNXVW1kaTVlQ1N4Ym9sWG4zM201cGNJUQ?oc=5",
-     "source": "한국경제",
-     "published": "2026-12-07T01:24:23+00:00"
     },
     {
      "title": "오믹인사이트 \"AI 신약개발, 승부처는 데이터…공간생물학으로 노화 신약 도전\"",
@@ -6683,6 +6874,12 @@
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KRnp5aDd2ajMxT1NPY1VFUmFxNVVRaXJDajlENU91SzduNF9PUzZjdTgtOGxOVm9lbHlQeGtUX3l5RnNOZzF2cTZ4TWoyeXkwcTJySWtWVUxwOHVMNmhtTQ?oc=5",
      "source": "아시아경제",
      "published": "2026-12-08T23:30:17+00:00"
+    },
+    {
+     "title": "오믹인사이트, AI·공간생물학 기술로 노화 신약개발 나선다",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUWhxLU9mYUJuUXk5QkRhRUN5WkxUalA2VUZkU3FvN082ZEhRMHdBc2VSRVdnTWJ3UGk1WmplWG9VOTNXVW1kaTVlQ1N4Ym9sWG4zM201cGNJUQ?oc=5",
+     "source": "한국경제",
+     "published": "2026-12-07T01:24:23+00:00"
     }
    ]
   }
@@ -6933,12 +7130,30 @@
       1104155
      ]
     },
-    "interest": [],
+    "interest": [
+     {
+      "date": "2026-10-30",
+      "short": 35838218.0,
+      "prev": null,
+      "adv": null,
+      "dtc": null,
+      "pct_float": 21.75
+     },
+     {
+      "date": "2026-11-30",
+      "short": 37329914.0,
+      "prev": 35838218.0,
+      "adv": null,
+      "dtc": 7.92,
+      "pct_float": 22.66
+     }
+    ],
     "float_shares": 164742497,
     "yahoo": {
      "short_pct_float": 26.26,
      "short_ratio": 7.92
-    }
+    },
+    "interest_source": "Yahoo"
    }
   ]
  },
@@ -6952,8 +7167,8 @@
   },
   {
    "name": "경제지표 (Yahoo)",
-   "level": "warn",
-   "detail": "18/19개 · 누락 KOSPI200",
+   "level": "ok",
+   "detail": "19/19개",
    "last": "2026-12-11"
   },
   {
@@ -6993,10 +7208,10 @@
    "last": "2026-12-10"
   },
   {
-   "name": "공매도 잔고 (FINRA)",
-   "level": "warn",
-   "detail": "월 2회 공시",
-   "last": null
+   "name": "공매도 잔고 (Yahoo)",
+   "level": "ok",
+   "detail": "월 2회 공시 · Yahoo 대체(최근 2회분만). FINRA 자격증명 등록 시 이력 확장",
+   "last": "2026-11-30"
   },
   {
    "name": "예측 모델",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 16:17 KST",
+ "generated_at": "2026-12-11 16:38 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -4141,6 +4141,203 @@
    "corr60": 0.85
   },
   {
+   "key": "KOSPI200",
+   "name": "코스피 200 (KODEX 200)",
+   "group": "주가지수",
+   "source": "yahoo",
+   "symbol": "069500.KS",
+   "kind": "price",
+   "dates": [
+    "2026-08-03",
+    "2026-08-04",
+    "2026-08-05",
+    "2026-08-06",
+    "2026-08-07",
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-08-21",
+    "2026-08-24",
+    "2026-08-25",
+    "2026-08-26",
+    "2026-08-27",
+    "2026-08-28",
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-07",
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-11",
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-17",
+    "2026-09-18",
+    "2026-09-21",
+    "2026-09-22",
+    "2026-09-23",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-26",
+    "2026-10-27",
+    "2026-10-28",
+    "2026-10-29",
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06",
+    "2026-11-09",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-12",
+    "2026-11-13",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11"
+   ],
+   "values": [
+    98964.0859,
+    100187.3438,
+    104151.6953,
+    98759.375,
+    97950.5312,
+    98125.2812,
+    99123.8594,
+    103103.1953,
+    107117.4766,
+    109903.5078,
+    108395.6562,
+    101615.3125,
+    108036.1719,
+    109823.625,
+    105844.2891,
+    106643.1484,
+    107556.8516,
+    108979.8281,
+    107027.6016,
+    107461.9844,
+    107731.6016,
+    103352.8359,
+    103462.6797,
+    105569.6797,
+    110662.4297,
+    110178.1172,
+    111940.6094,
+    111705.9453,
+    109344.3047,
+    105260.1172,
+    104126.7344,
+    106213.7656,
+    106128.8828,
+    109129.6094,
+    111541.1797,
+    111720.9219,
+    112984.125,
+    109344.3047,
+    109833.6094,
+    109389.2422,
+    111361.4297,
+    111900.6641,
+    110587.5312,
+    108395.6562,
+    105499.7812,
+    101460.5312,
+    95114.5703,
+    94670.2031,
+    86901.2656,
+    88623.8125,
+    89802.1328,
+    86631.6484,
+    89597.4219,
+    86401.9766,
+    86951.1875,
+    85872.7266,
+    88778.5859,
+    95514.0,
+    94465.0,
+    90800.0,
+    92945.0,
+    89325.0,
+    89715.0,
+    84610.0,
+    79005.0,
+    78490.0,
+    82000.0,
+    84540.0,
+    84240.0,
+    83115.0,
+    79900.0,
+    77780.0,
+    79400.0,
+    80630.0,
+    76210.0,
+    73770.0,
+    78660.0,
+    73140.0,
+    73395.0,
+    76705.0,
+    81665.0,
+    83095.0,
+    84135.0,
+    86900.0,
+    82330.0,
+    81760.0,
+    83250.0,
+    82025.0,
+    83695.0,
+    78885.0
+   ],
+   "last": 78885.0,
+   "last_date": "2026-12-11",
+   "chg_1d": -4810.0,
+   "chg_1d_pct": -5.75,
+   "corr60": 0.14
+  },
+  {
    "key": "DXY",
    "name": "달러인덱스",
    "group": "환율·원자재·코인",
@@ -4329,12 +4526,12 @@
     104.74,
     104.65,
     105.67,
-    105.563
+    105.469
    ],
-   "last": 105.563,
+   "last": 105.469,
    "last_date": "2026-12-11",
-   "chg_1d": -0.107,
-   "chg_1d_pct": -0.1,
+   "chg_1d": -0.201,
+   "chg_1d_pct": -0.19,
    "corr60": 0.33
   },
   {
@@ -4526,12 +4723,12 @@
     160.332,
     160.734,
     161.094,
-    161.327
+    161.291
    ],
-   "last": 161.327,
+   "last": 161.291,
    "last_date": "2026-12-11",
-   "chg_1d": 0.233,
-   "chg_1d_pct": 0.14,
+   "chg_1d": 0.197,
+   "chg_1d_pct": 0.12,
    "corr60": -0.03
   },
   {
@@ -4723,12 +4920,12 @@
     3797.1001,
     3801.8,
     3745.8,
-    3686.0
+    3700.5
    ],
-   "last": 3686.0,
+   "last": 3700.5,
    "last_date": "2026-12-11",
-   "chg_1d": -59.8,
-   "chg_1d_pct": -1.6,
+   "chg_1d": -45.3,
+   "chg_1d_pct": -1.21,
    "corr60": 0.37
   },
   {
@@ -4920,12 +5117,12 @@
     82.29,
     82.01,
     81.91,
-    79.02
+    78.8
    ],
-   "last": 79.02,
+   "last": 78.8,
    "last_date": "2026-12-11",
-   "chg_1d": -2.89,
-   "chg_1d_pct": -3.53,
+   "chg_1d": -3.11,
+   "chg_1d_pct": -3.8,
    "corr60": -0.1
   },
   {
@@ -5117,12 +5314,12 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    46804.3594
+    46639.3281
    ],
-   "last": 46804.3594,
+   "last": 46639.3281,
    "last_date": "2026-12-11",
-   "chg_1d": -72.2695,
-   "chg_1d_pct": -0.15,
+   "chg_1d": -237.3008,
+   "chg_1d_pct": -0.51,
    "corr60": 0.4
   },
   {
@@ -5314,12 +5511,12 @@
     1428.8314,
     1509.6072,
     1448.0616,
-    1446.8101
+    1442.05
    ],
-   "last": 1446.8101,
+   "last": 1442.05,
    "last_date": "2026-12-11",
-   "chg_1d": -1.2516,
-   "chg_1d_pct": -0.09,
+   "chg_1d": -6.0116,
+   "chg_1d_pct": -0.42,
    "corr60": 0.47
   },
   {
@@ -8108,12 +8305,6 @@
      "published": "2026-12-10T03:17:19+00:00"
     },
     {
-     "title": "아이렌($IREN), 9월 말 이후 주가 67.5% 하락",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55bDN0dDcxb3lZM3N6bUJ5WnRhSmlKWmQzdmtaUnNiZXdaYnBMZjVuenFiXzYwLVp4OWpMTVZXcktUQlVmVkVyRjVqNkF0bFVrOWpWcFh30gFbQVVfeXFMTXB3a2J2Mm0xTENQV21PNm4yUzhFcHNYOXlIazEwMGVuNVpTMjdXcXdud0U2M2Q3ZF94bnpyeXE2S3ViNVE1ZDJ3LU0tWDdHS1BDaU1SOUtTZDloQQ?oc=5",
-     "source": "토큰포스트",
-     "published": "2026-12-08T17:28:01+00:00"
-    },
-    {
      "title": "코어위브·네비우스 등 주가 하락…자본지출 전망 대폭 하향 |",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PUlo4eTBzRl9EMjJJaUI4SDVFS1Bta1ZkUUhHeWdNcGt6N1hyV3FWRjNKbG05amNmb3dCY1VPUWZBWXVSSklmWDJNOUUxV0lfQ0xFUzNBWkJMNFl3alBMdnVNNTE1V2lVMVUtMDVEUWRzTWw2?oc=5",
      "source": "연합인포맥스",
@@ -8166,6 +8357,12 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03aC1SclBNYTUzRjRIemc3QVR1bE5EVkxzUFJ0WVlDVEQ0dlpVcFJQSHQtNzF3SWZwMExXWjZmSzBoT0d1Tnc1VDZNbDQ1OUZFUWxEQTZn0gFWQVVfeXFMTTdoLVJyUE1hNTNGNEh6ZzdBVHVsTkRWTHNQUnRZWUNURDR2WlVwUlBIdC03MXdJZnAwTFdaNmZLMGhPR3VOdzVUNk1sNDU5RkVRbERBNmc?oc=5",
      "source": "토큰포스트",
      "published": "2026-12-10T09:19:27+00:00"
+    },
+    {
+     "title": "아이렌($IREN), 9월 말 이후 주가 67.5% 하락",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55bDN0dDcxb3lZM3N6bUJ5WnRhSmlKWmQzdmtaUnNiZXdaYnBMZjVuenFiXzYwLVp4OWpMTVZXcktUQlVmVkVyRjVqNkF0bFVrOWpWcFh30gFbQVVfeXFMTXB3a2J2Mm0xTENQV21PNm4yUzhFcHNYOXlIazEwMGVuNVpTMjdXcXdud0U2M2Q3ZF94bnpyeXE2S3ViNVE1ZDJ3LU0tWDdHS1BDaU1SOUtTZDloQQ?oc=5",
+     "source": "토큰포스트",
+     "published": "2026-12-08T17:28:01+00:00"
     }
    ]
   },
@@ -8360,12 +8557,6 @@
      "published": "2026-12-06T14:14:10+00:00"
     },
     {
-     "title": "클린스파크, 2026 회계연도 10억 달러 손실 이유?",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zUDhjSU1pOEstOEFYS2ZUZ3VwY0NNdzFaWkFhSW9GTktQdHFfdlNJVGtRRDYxSW51eDNEdU1DcktHNzN4c0c4RmNmODgwUmEzTjdIYjU3TWcybmlxTDJlVjQ0Y2hOQ2xnZGl4b0ZUR2tlM2M?oc=5",
-     "source": "BeInCrypto",
-     "published": "2026-12-09T09:26:56+00:00"
-    },
-    {
      "title": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXpMUVVkR0tuazgwSnlVZkhvM3I1NEFNaFBuSHcyMmJpdldQMnlvWV9QbTNTMjAxY0ZfaHVxUUlLM0ZUYkViSENidUJLSGpjbGpYSVJMdW44UENUdUJZMmhNYWY0aDdKME45cWhNbmc5UEdqWlRYUG5rVVNuTU9Lc1RiWldfYmxBM2lFLTFRUjRRNmtpR0s0a1FzQmRYVTlj?oc=5",
      "source": "TIKR.com",
@@ -8382,6 +8573,12 @@
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM1hwYkx4T3o3ZUd2b0hwQUY1NFlrV0ZmVWJnZGZwbFpnbG03WVVGLWVHd2ctMG9nMFBnWFlTTTVXRFltTXZTZFlLT1pzckxMY05nMmtTMUJkcnpRS2NKd2RpWkdRWkhLdGtodFBUM2Z2RERvV0szX2VXUkpxN2dyUVRRSDgyaVRsRFBtQ3FEbzRiTHFVNW9iYXF2VlVoaHdOZzRzVTBneUZXV3NBcDItZEk5SmtvOHNYZThEREhmeGJZOFYw?oc=5",
      "source": "CoinDesk",
      "published": "2026-12-08T05:36:13+00:00"
+    },
+    {
+     "title": "비트코인 채굴사 아이오닉디지털, BTC 전량 매도 이유?",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLNkt4Vkw4SVB2MUJIc2JGalhUNWJYa2NVS28tTnMwQmhzbk43M0d6enI1YkFQcnAwUXk1LWMzZUQ5VHdCWkdzbzVwLUtpajlhaHp0MWZYdnEtbVE1ZlhBd3VZMWNSZ0JOa25fS2h3?oc=5",
+     "source": "BeInCrypto",
+     "published": "2026-12-09T03:30:00+00:00"
     },
     {
      "title": "Giga Energy, AI 모듈형 데이터센터 구축 위해 4억6500만 달러 조달 - Bloomberg",
@@ -8402,10 +8599,10 @@
      "published": "2026-12-06T18:30:27+00:00"
     },
     {
-     "title": "비트코인 채굴사 아이오닉디지털, BTC 전량 매도 이유?",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLNkt4Vkw4SVB2MUJIc2JGalhUNWJYa2NVS28tTnMwQmhzbk43M0d6enI1YkFQcnAwUXk1LWMzZUQ5VHdCWkdzbzVwLUtpajlhaHp0MWZYdnEtbVE1ZlhBd3VZMWNSZ0JOa25fS2h3?oc=5",
-     "source": "BeInCrypto",
-     "published": "2026-12-09T03:30:00+00:00"
+     "title": "코인셰어스 비트코인 채굴 ETF WGMI, 연간 1.61% 상승…사이퍼 비중 11.9%",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RQUJPMm4yUUZlN25KX0czM3A1SFZBV1hONlR2Sng2eGI2R1kxTGVGUnA3V1YzVUJvTGI0ZTJxQU9BSHVaTWtheGRvcWZERkJqd0o4R2NXNHI1TV85WTF4OC0zcFduOUk?oc=5",
+     "source": "제민일보",
+     "published": "2026-12-06T13:58:57+00:00"
     },
     {
      "title": "[서학개미 레이더] 마이크론(MU) 모바일 낸드 손 뗐다…크루셜 접고 데이터센터 SSD 집중",
@@ -8414,10 +8611,10 @@
      "published": "2026-12-05T12:03:27+00:00"
     },
     {
-     "title": "코인셰어스 비트코인 채굴 ETF WGMI, 연간 1.61% 상승…사이퍼 비중 11.9%",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RQUJPMm4yUUZlN25KX0czM3A1SFZBV1hONlR2Sng2eGI2R1kxTGVGUnA3V1YzVUJvTGI0ZTJxQU9BSHVaTWtheGRvcWZERkJqd0o4R2NXNHI1TV85WTF4OC0zcFduOUk?oc=5",
-     "source": "제민일보",
-     "published": "2026-12-06T13:58:57+00:00"
+     "title": "[경제·시장] AI 거품, 터지지 않고 ‘바람 빠진다’…월가 진단",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTTkZuc1ZKaXNfb0pGLTN4bG5GdDBIWFE0dHRfaWtvb3JQdGNyc3lEMmRySGhXYVNrUVN4X0h1NEg5WGYtM1l2ZW5R?oc=5",
+     "source": "코인리더스",
+     "published": "2026-12-07T08:31:41+00:00"
     }
    ]
   }
@@ -8668,12 +8865,30 @@
       26176339
      ]
     },
-    "interest": [],
+    "interest": [
+     {
+      "date": "2026-10-30",
+      "short": 94679895.0,
+      "prev": null,
+      "adv": null,
+      "dtc": null,
+      "pct_float": 23.2
+     },
+     {
+      "date": "2026-11-30",
+      "short": 129109018.0,
+      "prev": 94679895.0,
+      "adv": null,
+      "dtc": 1.49,
+      "pct_float": 31.63
+     }
+    ],
     "float_shares": 408134198,
     "yahoo": {
      "short_pct_float": 31.68,
      "short_ratio": 1.49
-    }
+    },
+    "interest_source": "Yahoo"
    },
    {
     "ticker": "IRE",
@@ -8924,7 +9139,8 @@
     "yahoo": {
      "short_pct_float": null,
      "short_ratio": null
-    }
+    },
+    "interest_source": null
    },
    {
     "ticker": "IREG",
@@ -9175,7 +9391,8 @@
     "yahoo": {
      "short_pct_float": null,
      "short_ratio": null
-    }
+    },
+    "interest_source": null
    },
    {
     "ticker": "IREX",
@@ -9426,7 +9643,8 @@
     "yahoo": {
      "short_pct_float": null,
      "short_ratio": null
-    }
+    },
+    "interest_source": null
    }
   ]
  },
@@ -9446,8 +9664,8 @@
   },
   {
    "name": "경제지표 (Yahoo)",
-   "level": "warn",
-   "detail": "18/19개 · 누락 KOSPI200",
+   "level": "ok",
+   "detail": "19/19개",
    "last": "2026-12-11"
   },
   {
@@ -9487,10 +9705,10 @@
    "last": "2026-12-10"
   },
   {
-   "name": "공매도 잔고 (FINRA)",
-   "level": "warn",
-   "detail": "월 2회 공시",
-   "last": null
+   "name": "공매도 잔고 (Yahoo)",
+   "level": "ok",
+   "detail": "월 2회 공시 · Yahoo 대체(최근 2회분만). FINRA 자격증명 등록 시 이력 확장",
+   "last": "2026-11-30"
   },
   {
    "name": "예측 모델",
@@ -9520,6 +9738,11 @@
    "tone": "down",
    "text": "IREX 시장가가 NAV 대비 -7.40%",
    "cat": "괴리"
+  },
+  {
+   "tone": "down",
+   "text": "IREN 공매도 잔고 +36% (2026-11-30 공시)",
+   "cat": "공매도"
   },
   {
    "tone": "up",
