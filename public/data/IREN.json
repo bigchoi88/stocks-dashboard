@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 16:38 KST",
+ "generated_at": "2026-12-11 16:51 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -4526,12 +4526,12 @@
     104.74,
     104.65,
     105.67,
-    105.469
+    105.374
    ],
-   "last": 105.469,
+   "last": 105.374,
    "last_date": "2026-12-11",
-   "chg_1d": -0.201,
-   "chg_1d_pct": -0.19,
+   "chg_1d": -0.296,
+   "chg_1d_pct": -0.28,
    "corr60": 0.33
   },
   {
@@ -4723,12 +4723,12 @@
     160.332,
     160.734,
     161.094,
-    161.291
+    161.17
    ],
-   "last": 161.291,
+   "last": 161.17,
    "last_date": "2026-12-11",
-   "chg_1d": 0.197,
-   "chg_1d_pct": 0.12,
+   "chg_1d": 0.076,
+   "chg_1d_pct": 0.05,
    "corr60": -0.03
   },
   {
@@ -4920,12 +4920,12 @@
     3797.1001,
     3801.8,
     3745.8,
-    3700.5
+    3705.5
    ],
-   "last": 3700.5,
+   "last": 3705.5,
    "last_date": "2026-12-11",
-   "chg_1d": -45.3,
-   "chg_1d_pct": -1.21,
+   "chg_1d": -40.3,
+   "chg_1d_pct": -1.08,
    "corr60": 0.37
   },
   {
@@ -5117,12 +5117,12 @@
     82.29,
     82.01,
     81.91,
-    78.8
+    78.77
    ],
-   "last": 78.8,
+   "last": 78.77,
    "last_date": "2026-12-11",
-   "chg_1d": -3.11,
-   "chg_1d_pct": -3.8,
+   "chg_1d": -3.14,
+   "chg_1d_pct": -3.83,
    "corr60": -0.1
   },
   {
@@ -5314,12 +5314,12 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    46639.3281
+    46290.0898
    ],
-   "last": 46639.3281,
+   "last": 46290.0898,
    "last_date": "2026-12-11",
-   "chg_1d": -237.3008,
-   "chg_1d_pct": -0.51,
+   "chg_1d": -586.5391,
+   "chg_1d_pct": -1.25,
    "corr60": 0.4
   },
   {
@@ -5511,12 +5511,12 @@
     1428.8314,
     1509.6072,
     1448.0616,
-    1442.05
+    1430.64
    ],
-   "last": 1442.05,
+   "last": 1430.64,
    "last_date": "2026-12-11",
-   "chg_1d": -6.0116,
-   "chg_1d_pct": -0.42,
+   "chg_1d": -17.4216,
+   "chg_1d_pct": -1.2,
    "corr60": 0.47
   },
   {
@@ -8509,22 +8509,22 @@
      "published": "2026-12-09T13:49:19+00:00"
     },
     {
-     "title": "의회, 비트코인 채굴업체와 데이터센터에 전력망 비용 자체 부담 법안을 Trump에게 송부",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SazhjTVlIdF9JSHpnMjR2RlBHNWE3VjRFRlU5amN2T3prM2t1RlVsRW9taG45cHlTYU96Ty1tOUZoNWxPdXJURnBpMUNZUHc3UjBQZUtRZURrd0tPMTVsaUJFVkN4RU1ZSDkzbWx2R0dGaTJmTW04QTRwRQ?oc=5",
-     "source": "Cryptonews",
-     "published": "2026-12-04T12:41:27+00:00"
-    },
-    {
      "title": "Bitdeer, Barclays 기술 콘퍼런스서 AI 데이터센터 전환 전략 강조",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMTllmWGFGbndrSUl3NVZVazRIWXoxdU9JZFBmZFEwMmFVUDZJeWJwLWNnc0VqdUhydTFFOERmM2c5TnNiMHI4N3U1R29yRWY0bXhNdGt2eXFlY181QzE1TFhhUUNTS0lxTEEtOUduZw?oc=5",
      "source": "Investing.com 한국어",
      "published": "2026-12-09T18:09:00+00:00"
     },
     {
-     "title": "나스닥 상장 채굴기업의 결단! 비트코인 2,991개 전량 매각하고 AI 사업 전환",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUVFVRVHBvNkJyWjhGakQ1V0RYVWJsRXd4RHhDOVBHYVN0NC05REpwdEN6VlVZbG9LRzB5WnFiQW1IWGxUczhad2dB?oc=5",
-     "source": "코인리더스",
-     "published": "2026-12-08T10:57:00+00:00"
+     "title": "아이오닉 디지털, AI 데이터센터 자금 조달을 위해 보유 중인 비트코인 2,991개를 1억 7,500만 달러에 전량 매각",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbEhONlRua2xieDZCUHctMTNnVU52bTNUMkx4S1lyeDVuZUtQai1KYXR1UGEzVUxfZWtVYnkxYlVKSUNHNXlkLUJzRjlQMmpFSThTQXdNbGdpZTZiVFlxZGd6S012REpJcEp6eUhKSjBMX3lmZWdmQWpUWWExSk0zVjRqZkd1ZlNEbDUyUldXX0dBT1JlQTEtS1ZJMkNSb2FkZDIwT3g5aEJ6aFgyTERSTmQtRzFLYl9EdHd3OHVpSFBQcGFLUXJLNUlzeTg3NnpoZmtRdTJDVHZiZmFzS1l4VDBpbVBiOE5GdHVZRFJhUWt5ZFB4?oc=5",
+     "source": "Bitcoin News",
+     "published": "2026-12-09T04:56:44+00:00"
+    },
+    {
+     "title": "의회, 비트코인 채굴업체와 데이터센터에 전력망 비용 자체 부담 법안을 Trump에게 송부",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SazhjTVlIdF9JSHpnMjR2RlBHNWE3VjRFRlU5amN2T3prM2t1RlVsRW9taG45cHlTYU96Ty1tOUZoNWxPdXJURnBpMUNZUHc3UjBQZUtRZURrd0tPMTVsaUJFVkN4RU1ZSDkzbWx2R0dGaTJmTW04QTRwRQ?oc=5",
+     "source": "Cryptonews",
+     "published": "2026-12-04T12:41:27+00:00"
     },
     {
      "title": "아이오닉디지털, 비트코인 전량 매각...AI 데이터센터로 전환",
@@ -8533,10 +8533,10 @@
      "published": "2026-12-08T12:21:51+00:00"
     },
     {
-     "title": "비트코인 채굴기업 아이오닉 디지털, 나스닥 직상장 신청",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MWVRoVXludVlwS0trMzdUR2pGY0ZzT2FlaHlDUEdYeG5PZUZMR2k4ZmFKako5OGdUTmxnbmJqZndjRDRSUEVrb05CeTJzNjcyVFVxeldKM3JYb2tOWW5vTEpPYzNMSzFEeGhVaA?oc=5",
-     "source": "TradingView",
-     "published": "2026-12-07T01:26:48+00:00"
+     "title": "나스닥 상장 채굴기업의 결단! 비트코인 2,991개 전량 매각하고 AI 사업 전환",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUVFVRVHBvNkJyWjhGakQ1V0RYVWJsRXd4RHhDOVBHYVN0NC05REpwdEN6VlVZbG9LRzB5WnFiQW1IWGxUczhad2dB?oc=5",
+     "source": "코인리더스",
+     "published": "2026-12-08T10:57:00+00:00"
     },
     {
      "title": "비트코인 가격 폭락…이번엔 다르다는데",
@@ -8545,10 +8545,28 @@
      "published": "2026-12-11T06:02:23+00:00"
     },
     {
+     "title": "비트코인 채굴기업 아이오닉 디지털, 나스닥 직상장 신청",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MWVRoVXludVlwS0trMzdUR2pGY0ZzT2FlaHlDUEdYeG5PZUZMR2k4ZmFKako5OGdUTmxnbmJqZndjRDRSUEVrb05CeTJzNjcyVFVxeldKM3JYb2tOWW5vTEpPYzNMSzFEeGhVaA?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-07T01:26:48+00:00"
+    },
+    {
      "title": "코인베이스에 12억달러 거래 집중…국내 가상자산 관련주도 움직일 가능성",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yYzdPOWRRUTE5REEtX3djTzduNkZ3WVVBTGFVWTJxczdfZ0c0N2Zhc04xWlB4WmlnaTVBZ0hEYWszdFhic2taTjlsYXd6SURCSWxSRUM0TUVwcFJrcUpHUnZhVnZRNzhVdlJwT0lxZnJmZ2cwQngw0gF3QVVfeXFMTnJjN085ZFFRMTlEQS1fd2NPN242RndZVUFMYVVZMnFzN19nRzQ3ZmFzTjFaUHhaaWdpNUFnSERhazN0WGJza1pOOWxhd3pJREJJbFJFQzRNRXBwUmtxSkdSdmFWdlE3OFV2UnBPSXFmcmZnZzBCeDA?oc=5",
      "source": "핀포인트뉴스",
      "published": "2026-12-09T19:53:20+00:00"
+    },
+    {
+     "title": "美 채굴사 솔루나, 비트코인 채굴장 전력 AI로 돌린다…투자사 지분 정리",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sekZ5STAtM1FjNlV0UktiaHVtNXM5NGdaMklBWk04VGc5TlJyRF9kSVpfNmVRQ3J5c1BOR0hMbXAzNlNJV0YxdmQ2TW9yUkdlNXJjV0xIaFM4Zk3SAWBBVV95cUxPU3pWN0FiWkVYbDU5QnZENzFYd3Fwc2Z5bVZhTkNFa0lXM24yX2gwZDFnaFg0V3dZMzA3V0NWUmludGZWOHpTNVprbkNZZC1yMEZONW1RMDc3bmJReDFhdzc?oc=5",
+     "source": "토큰포스트",
+     "published": "2026-12-08T04:47:19+00:00"
+    },
+    {
+     "title": "아이오닉 디지털, 8만 3,600달러에 판 뒤 나머지 2,254개는 5만 달러대에 넘겼다",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TQzFRMXBET3pWU1l1dzNOSzFvQXVsVUNSR1QxaXZKRGJqcUxUelUwZzVCOHd6RlpYSVRVUHlEcllSTm9BSHJsVVJqVkh1cFVfanpEaXNB?oc=5",
+     "source": "위키트리",
+     "published": "2026-12-10T16:02:00+00:00"
     },
     {
      "title": "헛8(HUT) 관련 지갑서 비트코인 4,837개 이동…1,099개 팰컨X로",
@@ -8557,10 +8575,10 @@
      "published": "2026-12-06T14:14:10+00:00"
     },
     {
-     "title": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXpMUVVkR0tuazgwSnlVZkhvM3I1NEFNaFBuSHcyMmJpdldQMnlvWV9QbTNTMjAxY0ZfaHVxUUlLM0ZUYkViSENidUJLSGpjbGpYSVJMdW44UENUdUJZMmhNYWY0aDdKME45cWhNbmc5UEdqWlRYUG5rVVNuTU9Lc1RiWldfYmxBM2lFLTFRUjRRNmtpR0s0a1FzQmRYVTlj?oc=5",
-     "source": "TIKR.com",
-     "published": "2026-12-06T18:30:27+00:00"
+     "title": "클린스파크, 2026 회계연도 10억 달러 손실 이유?",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zUDhjSU1pOEstOEFYS2ZUZ3VwY0NNdzFaWkFhSW9GTktQdHFfdlNJVGtRRDYxSW51eDNEdU1DcktHNzN4c0c4RmNmODgwUmEzTjdIYjU3TWcybmlxTDJlVjQ0Y2hOQ2xnZGl4b0ZUR2tlM2M?oc=5",
+     "source": "BeInCrypto",
+     "published": "2026-12-09T09:26:56+00:00"
     },
     {
      "title": "아이렌, AI 성장 잠재력 주목·자금 조달은 과제...'매수' 개시-씨티",
@@ -8569,16 +8587,10 @@
      "published": "2026-12-04T14:38:04+00:00"
     },
     {
-     "title": "비트코인 폭락에…4개사, 대출 상환 위해 1100BTC 매각 또는 인도",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM1hwYkx4T3o3ZUd2b0hwQUY1NFlrV0ZmVWJnZGZwbFpnbG03WVVGLWVHd2ctMG9nMFBnWFlTTTVXRFltTXZTZFlLT1pzckxMY05nMmtTMUJkcnpRS2NKd2RpWkdRWkhLdGtodFBUM2Z2RERvV0szX2VXUkpxN2dyUVRRSDgyaVRsRFBtQ3FEbzRiTHFVNW9iYXF2VlVoaHdOZzRzVTBneUZXV3NBcDItZEk5SmtvOHNYZThEREhmeGJZOFYw?oc=5",
-     "source": "CoinDesk",
-     "published": "2026-12-08T05:36:13+00:00"
-    },
-    {
-     "title": "비트코인 채굴사 아이오닉디지털, BTC 전량 매도 이유?",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLNkt4Vkw4SVB2MUJIc2JGalhUNWJYa2NVS28tTnMwQmhzbk43M0d6enI1YkFQcnAwUXk1LWMzZUQ5VHdCWkdzbzVwLUtpajlhaHp0MWZYdnEtbVE1ZlhBd3VZMWNSZ0JOa25fS2h3?oc=5",
-     "source": "BeInCrypto",
-     "published": "2026-12-09T03:30:00+00:00"
+     "title": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXpMUVVkR0tuazgwSnlVZkhvM3I1NEFNaFBuSHcyMmJpdldQMnlvWV9QbTNTMjAxY0ZfaHVxUUlLM0ZUYkViSENidUJLSGpjbGpYSVJMdW44UENUdUJZMmhNYWY0aDdKME45cWhNbmc5UEdqWlRYUG5rVVNuTU9Lc1RiWldfYmxBM2lFLTFRUjRRNmtpR0s0a1FzQmRYVTlj?oc=5",
+     "source": "TIKR.com",
+     "published": "2026-12-06T18:30:27+00:00"
     },
     {
      "title": "Giga Energy, AI 모듈형 데이터센터 구축 위해 4억6500만 달러 조달 - Bloomberg",
@@ -8587,34 +8599,22 @@
      "published": "2026-12-09T13:41:00+00:00"
     },
     {
+     "title": "머스크 “부채 위기 이미 왔다”…채굴 AI 금리 7.875~9%",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aWEx1WGlHemZ1c3dCRzlhcnlBakZiTTgtSFNqV3dPSENXWmRpNUhZV1FsMFlySVlyTHNDYm5qeEpCNWRLd0JvTGFUQjhCMXBLRVVYTkxR0gFWQVVfeXFMTlpYTHVYaUd6ZnVzd0JHOWFyeUFqRmJNOC1IU2pXd09IQ1daZGk1SFlXUWwwWXJJWXJMc0Nibmp4SkI1ZEt3Qm9MYVRCOEIxcEtFVVhOTFE?oc=5",
+     "source": "토큰포스트",
+     "published": "2026-12-10T14:18:59+00:00"
+    },
+    {
      "title": "채굴장 전력망 비용, 신규분은 다른 고객에 못 넘긴다",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LTnFiZXpoUy10N1BUMU5KNFlmclhkbkhvXzdnOXctVmdDZTljZ29YeXd0ajlpRkxqNjlyY21YSkppQmd0YllOelF3?oc=5",
      "source": "코인리더스",
      "published": "2026-12-05T18:46:49+00:00"
     },
     {
-     "title": "Forget Strategy: CleanSpark Has More to Lose From Bitcoin’s Slide Below $41,000",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3ZhaG8yYjA3X1hJUkRhUWd0UmlKN2FpVW9RaGxvSGNhQXVBczJLZ3d5eUg5dV9mMTNTTE1saG1XX0RPcUkzYzdua3NkXzUxeGJwQ3hpMWx2OFhqV2JTeGI5X1ZqQ2hRUnM4MWhIYk85Y3J5LWdvRUM2WW5neUM3Mk5YMzJKQkJBMnExTk83VUd5REhLX0NreTBaU2gzLXZ5UHRUTUhPdw?oc=5",
-     "source": "TIKR.com",
-     "published": "2026-12-06T18:30:27+00:00"
-    },
-    {
-     "title": "코인셰어스 비트코인 채굴 ETF WGMI, 연간 1.61% 상승…사이퍼 비중 11.9%",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RQUJPMm4yUUZlN25KX0czM3A1SFZBV1hONlR2Sng2eGI2R1kxTGVGUnA3V1YzVUJvTGI0ZTJxQU9BSHVaTWtheGRvcWZERkJqd0o4R2NXNHI1TV85WTF4OC0zcFduOUk?oc=5",
-     "source": "제민일보",
-     "published": "2026-12-06T13:58:57+00:00"
-    },
-    {
-     "title": "[서학개미 레이더] 마이크론(MU) 모바일 낸드 손 뗐다…크루셜 접고 데이터센터 SSD 집중",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBOVDBqSHdXNl9CNERhQ0RDTkh5WDNzY1A2WW5QOVdjcDVXUGMyUktwcWM4T2RyX2Q2MHBWekRRLWwyUy1zTG5iYXhB?oc=5",
-     "source": "코인리더스",
-     "published": "2026-12-05T12:03:27+00:00"
-    },
-    {
-     "title": "[경제·시장] AI 거품, 터지지 않고 ‘바람 빠진다’…월가 진단",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTTkZuc1ZKaXNfb0pGLTN4bG5GdDBIWFE0dHRfaWtvb3JQdGNyc3lEMmRySGhXYVNrUVN4X0h1NEg5WGYtM1l2ZW5R?oc=5",
-     "source": "코인리더스",
-     "published": "2026-12-07T08:31:41+00:00"
+     "title": "테라울프, 7일 장중 6% 하락…AI 설비투자 전망 40% 하향",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MMGE4M3F2SjVwLV8zRlF0VGNhc1dWSE94WGJKRWlFS0pGb2VZLXdsLS0ydFBjWnJYblc2aF9NODJ5dFIzVG5mZWZyYjV1VTBXeUZrYUFR0gFbQVVfeXFMTXlqSy1QNGxFWEh1NUxReTBsTmhDUWw1QzJJYkJoQzkybllycnllV3RlT2VEd095Q3lUbmMyVFNPSGNFelFCYzZ0U1picjBqc0FDd2RvaFpieW5PQQ?oc=5",
+     "source": "토큰포스트",
+     "published": "2026-12-07T19:49:04+00:00"
     }
    ]
   }
@@ -9649,6 +9649,11 @@
   ]
  },
  "mode": "leverage",
+ "macro_notes": {
+  "US02Y": "Yahoo 2YY=F로 대체 (원인: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30))",
+  "T10Y2Y": "Yahoo ^TNX−2YY=F로 대체 (원인: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30))",
+  "HYOAS": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)"
+ },
  "status": [
   {
    "name": "시세 (Yahoo)",
@@ -9671,7 +9676,7 @@
   {
    "name": "경제지표 (FRED)",
    "level": "fail",
-   "detail": "0/3개 · 누락 US02Y, T10Y2Y, HYOAS",
+   "detail": "0/3개 · 누락 US02Y, T10Y2Y, HYOAS (Yahoo 2YY=F로 대체 (원인: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)))",
    "last": null
   },
   {
