@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>레버리지 ETF 괴리율 점검</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f6f4; --surface-1: #ffffff; --border: #e4e4e0;
+  --text-primary: #191919; --text-secondary: #666666; --grid: #ececec;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
+  --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2; --series-8: #ec4647;
+  --base: #8a8a8a;
+  --pos: #1b64be; --neg: #dc3c3d; --pos-bg: #cce3fd; --neg-bg: #fbd5d5; --mid: #efefef;
+  --good: #0aac23; --critical: #dc3c3d; --warning: #b07a00;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #111111; --surface-1: #191919; --border: #2c2c2c;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2a2a2a;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05;
+    --series-5: #e24d8b; --series-6: #0aac23; --series-7: #9887ef; --series-8: #eb6263;
+    --base: #9c9c9c;
+    --pos: #6aabf1; --neg: #eb6263; --pos-bg: #13355f; --neg-bg: #4d1d1e; --mid: #383838;
+    --warning: #fbb315;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text-primary);
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+main { max-width: 1180px; margin: 0 auto; padding: 24px 20px 60px; }
+h1 { font-size: 22px; margin: 0 0 4px; }
+h2 { font-size: 16px; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); font-size: 13px; }
+.banner { background: var(--neg-bg); border-radius: 8px; padding: 8px 12px; margin: 12px 0; font-size: 13px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 18px; margin-top: 16px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 860px) { .grid2 { grid-template-columns: 1fr; } }
+.chart { position: relative; height: 280px; margin-top: 8px; }
+.chart.sm { height: 120px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 13px; }
+th, td { padding: 6px 8px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+th { color: var(--text-secondary); font-weight: 600; position: sticky; top: 0; background: var(--surface-1); }
+td:first-child, th:first-child { text-align: left; }
+.scroll { overflow: auto; max-height: 560px; margin-top: 10px; }
+.key { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+.pill { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 10px; border: 1px solid var(--border); color: var(--text-secondary); margin-left: 4px; }
+.pos { color: var(--pos); } .neg { color: var(--neg); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; margin-top: 10px; }
+.tile { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+.tile .lab { font-size: 12px; color: var(--text-secondary); }
+.tile .val { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.tile .note { font-size: 12px; color: var(--text-secondary); }
+.signals { list-style: none; padding: 0; margin: 10px 0 0; }
+.signals li { padding: 6px 0; border-bottom: 1px solid var(--border); }
+.signals .ico { display: inline-block; width: 22px; font-weight: 700; }
+.mgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin-top: 10px; }
+.mcard { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+.mcard .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.mcard .nm { font-size: 13px; font-weight: 600; min-width: 0; }
+.mcard .v { font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+button { font: inherit; font-size: 13px; padding: 5px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); cursor: pointer; }
+button:hover { background: var(--mid); }
+.note-box { font-size: 12px; color: var(--text-secondary); margin-top: 10px; }
+.warn { color: var(--warning); font-size: 12px; }
+.grp { font-size: 13px; font-weight: 700; margin: 18px 0 0; color: var(--text-secondary); }
+.src { font-size: 10px; padding: 0 5px; border-radius: 8px; border: 1px solid var(--border); color: var(--text-secondary); margin-left: 4px; font-weight: 400; }
+select, input[type=text] { font: inherit; font-size: 13px; padding: 5px 8px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); }
+input[type=text] { min-width: 220px; }
+.seg button.on { background: var(--text-primary); color: var(--surface-1); border-color: var(--text-primary); }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.chip { font-size: 12px; padding: 3px 10px; border-radius: 14px; }
+.news { list-style: none; padding: 0; margin: 10px 0 0; }
+.news li { padding: 9px 0; border-bottom: 1px solid var(--border); }
+.news a { color: var(--text-primary); text-decoration: none; font-weight: 500; }
+.news a:hover { text-decoration: underline; }
+.news .m { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+.fc-hero { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
+.fc-hero .tile .val { font-size: 22px; }
+.tech { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; margin-top: 10px; }
+.tech .tile .sig { font-weight: 600; margin-top: 2px; }
+.imp { display: grid; grid-template-columns: 130px 1fr 44px; gap: 4px 8px; align-items: center; font-size: 12px; margin-top: 8px; }
+.imp .bar { height: 8px; border-radius: 4px; background: var(--series-1); }
+.ok { color: var(--good); font-weight: 700; } .ng { color: var(--critical); font-weight: 700; }
+h3 { font-size: 14px; margin: 20px 0 0; }
+.sent { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 10px; margin-right: 6px; vertical-align: 1px; }
+.sent.p { background: var(--pos-bg); color: var(--pos); } .sent.n { background: var(--neg-bg); color: var(--neg); } .sent.z { background: var(--mid); color: var(--text-secondary); }
+.sbar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; gap: 2px; margin-top: 8px; max-width: 520px; }
+.sbar div { height: 100%; }
+nav.toc { position: sticky; top: 0; z-index: 10; background: var(--bg); padding: 8px 0; margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; border-bottom: 1px solid var(--border); }
+nav.toc a { font-size: 12px; padding: 3px 10px; border-radius: 12px; border: 1px solid var(--border); color: var(--text-primary); text-decoration: none; background: var(--surface-1); }
+nav.toc a:hover { background: var(--mid); }
+section.card { scroll-margin-top: 56px; }
+.events { list-style: none; padding: 0; margin: 8px 0 0; }
+.events li { padding: 7px 0; border-bottom: 1px solid var(--border); display: flex; gap: 8px; align-items: baseline; }
+.events .cat { font-size: 11px; color: var(--text-secondary); border: 1px solid var(--border); border-radius: 8px; padding: 0 6px; white-space: nowrap; }
+.stat { display: grid; grid-template-columns: 18px 170px 1fr 90px; gap: 4px 8px; font-size: 12px; margin-top: 8px; align-items: baseline; }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.dot.ok { background: var(--good); } .dot.warn { background: var(--warning); } .dot.fail { background: var(--critical); }
+.muted { opacity: .55; }
+.stabs-wrap { background: var(--surface-1); border-bottom: 1px solid var(--border); }
+.stabs { max-width: 1180px; margin: 0 auto; padding: 10px 20px 0; display: flex; gap: 4px; align-items: flex-end; overflow-x: auto; scrollbar-width: none; }
+@media (max-width: 600px) { .stabs .brand { display: none; } .stab { min-width: 110px; } }
+.stabs .brand { font-size: 12px; color: var(--text-secondary); margin-right: 12px; padding-bottom: 10px; }
+.stab { flex: 0 0 auto; border: 1px solid var(--border); border-bottom: none; border-radius: 10px 10px 0 0; padding: 7px 14px 8px; background: var(--bg); color: var(--text-primary);
+  text-decoration: none; display: flex; flex-direction: column; min-width: 120px; margin-bottom: -1px; }
+.stab.on { background: var(--surface-1); border-color: var(--border); box-shadow: inset 0 3px 0 var(--series-1); }
+.stab .t { font-weight: 700; font-size: 14px; } .stab .m { font-size: 12px; color: var(--text-secondary); }
+.stab .badge { display: inline-block; font-size: 10px; font-weight: 700; border-radius: 8px; padding: 0 5px; margin-left: 4px; background: var(--mid); color: var(--text-secondary); }
+.newsday { font-size: 13px; font-weight: 700; margin: 16px 0 0; padding-bottom: 4px; border-bottom: 2px solid var(--border); display: flex; justify-content: space-between; }
+.newsday span { font-weight: 400; color: var(--text-secondary); }
+.linkbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+.linkbar a { font-size: 13px; padding: 5px 12px; border-radius: 8px; border: 1px solid var(--border); color: var(--text-primary); text-decoration: none; }
+.linkbar a:hover { background: var(--mid); }
+.linkbar a.main { background: var(--text-primary); color: var(--surface-1); border-color: var(--text-primary); }
+details summary { cursor: pointer; color: var(--text-secondary); font-size: 13px; margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="stabs-wrap"><nav class="stabs" id="stockTabs"><span class="brand">종목 대시보드</span></nav></div>
+<main>
+  <h1 id="title">레버리지 ETF 괴리율 점검</h1>
+  <div class="sub" id="meta">불러오는 중…</div>
+  <div id="banner"></div>
+  <nav class="toc" id="toc"></nav>
+
+  <section class="card" id="secSummary" data-toc="요약">
+    <h2>오늘의 요약</h2>
+    <div class="sub" id="evSub">전일 대비 눈여겨볼 변화를 자동으로 골라 보여줍니다.</div>
+    <ul class="events" id="events"></ul>
+    <details id="statusBox"><summary id="statusSum">데이터 상태</summary><div class="stat" id="status"></div></details>
+  </section>
+
+  <div id="levBlock">
+
+  <section class="card" id="secGap" data-toc="괴리율">
+    <h2>괴리 요약 (최근 <span class="win"></span>거래일)</h2>
+    <div class="sub">일간 괴리 = ETF 일간수익률 − 배율 × 기초자산 일간수익률. 누적 괴리 = 복리효과(일간 리밸런싱 구조 때문에 생김) + 추적비용(보수·비용·운용오차)</div>
+    <div class="scroll" style="max-height:none"><table id="summary"></table></div>
+    <div id="sumwarn"></div>
+    <h3>레버리지 ETF 비교</h3>
+    <div class="sub">보수·순자산·거래량은 Yahoo Finance 기준. NAV 대비는 시장가와 순자산가치의 차이(거래소 공시 괴리율과 같은 개념)입니다.</div>
+    <div class="scroll" style="max-height:none"><table id="etfCmp"></table></div>
+  </section>
+
+  <div class="grid2">
+    <section class="card">
+      <h2>누적수익률: 실제 vs 일간 리밸런싱 이론치 (%)</h2>
+      <div class="sub">실선 = ETF 실제, 점선 = 배율 × 기초자산 일간수익률을 매일 복리로 쌓은 이론치</div>
+      <div class="chart"><canvas id="cumChart"></canvas></div>
+    </section>
+    <section class="card">
+      <h2>일간 괴리 (%p)</h2>
+      <div class="sub">0보다 크면 ETF가 목표 수익률보다 더 오른(덜 내린) 날</div>
+      <div class="chart"><canvas id="diffChart"></canvas></div>
+    </section>
+  </div>
+
+  <section class="card">
+    <div class="toolbar" style="justify-content:space-between">
+      <div><h2>일별 괴리율 비교표</h2><div class="sub">수익률·괴리 단위: %, %p (종가 기준, 배당·분할 반영 수정종가)</div></div>
+      <button id="csvBtn">CSV 내려받기</button>
+    </div>
+    <div class="scroll"><table id="daily"></table></div>
+  </section>
+  </div>
+
+  <section class="card" id="secPrice" data-toc="가격">
+    <h2 id="outTitle">가격·전망 지표</h2>
+    <div class="sub">가격·애널리스트 데이터로 자동 계산한 지표입니다. 기술적 신호는 아래 예측 섹션에 있습니다. 투자 권유가 아닙니다.</div>
+    <div class="tiles" id="tiles"></div>
+    <div class="chart" style="height:320px;margin-top:10px"><canvas id="priceChart"></canvas></div>
+  </section>
+
+  <section class="card" id="fcCard" data-toc="예측">
+    <h2 id="fcTitle">다음 거래일 예측</h2>
+    <div class="sub" id="fcSub"></div>
+    <div class="warn" id="fcNotes"></div>
+    <div class="fc-hero" id="fcHero"></div>
+
+    <h3>다음 날 가격 범위 (80% 구간 = 10%~90% 분위)</h3>
+    <div class="scroll" style="max-height:none"><table id="fcRanges"></table></div>
+
+    <div id="fcLevBox"><h3>레버리지 ETF 환산 (앙상블 범위 × 배율)</h3>
+    <div class="scroll" style="max-height:none"><table id="fcLev"></table></div></div>
+
+    <h3>기술적 신호</h3>
+    <div class="tech" id="fcTech"></div>
+
+    <h3 id="scoreTitle">성적표: 워크포워드 (미래 정보 미사용)</h3>
+    <div class="sub">80% 구간이면 적중률이 80% 근처여야 잘 맞춘 것입니다. 중앙값 오차가 랜덤워크(내일=오늘 종가)보다 작아야 의미가 있습니다.</div>
+    <div class="scroll" style="max-height:none"><table id="fcScore"></table></div>
+    <div class="grid2">
+      <div>
+        <div class="toolbar" style="margin-top:12px"><span class="sub">실제 종가 vs 예측 구간</span><select id="btSel"></select></div>
+        <div class="chart"><canvas id="btChart"></canvas></div>
+      </div>
+      <div>
+        <div class="sub" style="margin-top:12px" id="impTitle">방향 모델 변수 중요도</div>
+        <div class="imp" id="fcImp"></div>
+      </div>
+    </div>
+
+    <details><summary>일별 예측 기록 보기 (매일 저장, 다음 날 실제값으로 채점)</summary><div class="scroll"><table id="fcLog"></table></div></details>
+    <div class="note-box">예측은 통계적 참고치이며 투자 권유가 아닙니다. 하루 수익률은 대부분 잡음이라 방향 적중률이 50% 근처인 것이 정상입니다. 범위(변동성) 예측이 상대적으로 신뢰할 만합니다.</div>
+  </section>
+
+  <section class="card" id="optCard" data-toc="옵션">
+    <h2 id="optTitle">옵션: 행사가별 콜·풋</h2>
+    <div class="sub" id="optSub"></div>
+    <div class="linkbar" id="optLinks"></div>
+    <div class="toolbar" style="margin-top:10px">
+      <label class="sub" for="expSel">만기</label><select id="expSel"></select>
+      <span class="seg" id="metricSeg"><button data-m="oi" class="on">미결제약정</button> <button data-m="vol">거래량</button></span>
+    </div>
+    <div class="tiles" id="optTiles"></div>
+    <div class="grid2">
+      <div><div class="sub" style="margin-top:12px" id="oiLabel">행사가별 콜(위)·풋(아래) 미결제약정</div><div class="chart"><canvas id="oiChart"></canvas></div></div>
+      <div><div class="sub" style="margin-top:12px">행사가별 내재변동성 IV (%)</div><div class="chart"><canvas id="ivChart"></canvas></div></div>
+    </div>
+    <details><summary>행사가별 표 보기</summary><div class="scroll"><table id="optTable"></table></div></details>
+  </section>
+
+  <section class="card" id="shortCard" data-toc="공매도">
+    <h2>공매도</h2>
+    <div class="sub">출처: FINRA. 일별 비율 = 장외(TRF/ADF) 보고 거래량 중 공매도 비중(거래소 체결분 제외, 잔고 아님). 잔고 = 월 2회(15일·월말 결제일) 공시되는 공매도 포지션.</div>
+    <div class="toolbar" style="margin-top:10px">
+      <label class="sub" for="shortSel">종목</label><select id="shortSel"></select>
+      <div class="linkbar" id="shortLinks" style="margin-top:0"></div>
+    </div>
+    <div class="tiles" id="shortTiles"></div>
+    <div class="grid2">
+      <div><div class="sub" style="margin-top:12px">일별 공매도 거래 비율 (%) · 전 종목</div><div class="chart"><canvas id="svChart"></canvas></div></div>
+      <div><div class="sub" style="margin-top:12px" id="siLabel">공매도 잔고 (백만 주, 월 2회)</div><div class="chart"><canvas id="siChart"></canvas></div></div>
+    </div>
+    <details><summary>공매도 잔고 표 보기</summary><div class="scroll"><table id="siTable"></table></div></details>
+  </section>
+
+
+  <section class="card" id="secNews" data-toc="뉴스">
+    <h2>키워드 뉴스</h2>
+    <div class="sub">Google News 검색 결과 (최근 기사 순). 키워드를 입력하고 검색하세요.</div>
+    <form class="toolbar" id="newsForm" style="margin-top:10px">
+      <input type="text" id="newsQ" placeholder="예: 엔비디아 실적, CoreWeave, 금리 인하" maxlength="100">
+      <select id="newsLang"><option value="ko">한국어</option><option value="en">영어</option></select>
+      <select id="newsDays"><option value="1">1일</option><option value="3">3일</option><option value="7" selected>7일</option><option value="30">30일</option></select>
+      <button type="submit">검색</button>
+    </form>
+    <div class="chips" id="newsChips"></div>
+    <div class="sub" id="newsStatus" style="margin-top:8px"></div>
+    <div class="toolbar" style="margin-top:8px"><span class="seg" id="sentSeg"></span></div>
+    <div class="sbar" id="sentBar"></div>
+    <div class="sub" style="margin-top:4px">제목의 금융 키워드로 자동 분류한 결과입니다(사전 기반). 배지에 마우스를 올리면 근거 단어가 보입니다.</div>
+    <ul class="news" id="newsList"></ul>
+  </section>
+
+  <section class="card" id="secMacro" data-toc="경제지표">
+    <h2>핵심 경제지표 (최근 90거래일)</h2>
+    <div class="sub">상관계수 = 최근 60거래일 기초자산 일간수익률과 지표 일간 변화(금리·스프레드·비율은 변화폭, 가격은 변화율)의 상관. 출처: Yahoo, FRED, CBOE, 자체계산</div>
+    <div class="mgrid" id="macro"></div>
+  </section>
+
+  <div class="note-box">
+    데이터: Yahoo Finance(yfinance), FRED, CBOE, FINRA, Google News. 매 거래일 GitHub Actions로 자동 갱신. 서로 다른 시장에 상장된 상품(예: 해외 상장 ETF)은 종가 시각이 달라 일간 괴리가 크게 나올 수 있습니다.
+  </div>
+</main>
+
+<script>
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const SER = i => css(`--series-${(i % 8) + 1}`);
+const el = (tag, attrs = {}, text) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (text !== undefined) e.textContent = text;
+  return e;
+};
+const fmt = (v, d = 2, sign = false) => v === null || v === undefined ? '–'
+  : (sign && v > 0 ? '+' : '') + Number(v).toLocaleString('ko-KR', { minimumFractionDigits: d, maximumFractionDigits: d });
+const cls = v => v > 0 ? 'pos' : v < 0 ? 'neg' : '';
+
+function baseOpts(unit, extra = {}) {
+  const tc = css('--text-secondary'), gc = css('--grid');
+  return {
+    responsive: true, maintainAspectRatio: false, animation: false,
+    interaction: { mode: 'index', intersect: false },
+    plugins: {
+      legend: { position: 'bottom', labels: { color: css('--text-primary'), boxWidth: 14, boxHeight: 3, font: { size: 12 } } },
+      tooltip: { callbacks: { label: c => ` ${c.dataset.label}: ${fmt(c.parsed.y, 2, unit !== '')}${unit}` } },
+    },
+    scales: {
+      x: { ticks: { color: tc, maxTicksLimit: 6, font: { size: 11 } }, grid: { display: false } },
+      y: { ticks: { color: tc, font: { size: 11 } }, grid: { color: gc } },
+    },
+    ...extra,
+  };
+}
+const short = d => d.slice(5);
+
+async function main(D) {
+  const U = D.underlying, E = D.etfs, W = D.window;
+  document.querySelectorAll('.win').forEach(x => x.textContent = W);
+  const LEV = E.length > 0;
+  document.getElementById('title').textContent = LEV ? `${U.ticker} 레버리지 ETF 괴리율 점검` : `${U.name && U.name !== U.ticker ? `${U.name} (${U.ticker})` : U.ticker} 종목 대시보드`;
+  document.title = LEV ? `${U.ticker} 레버리지 괴리율 점검` : `${U.ticker} 종목 대시보드`;
+  document.getElementById('meta').textContent = LEV
+    ? `기초자산 ${U.name && U.name !== U.ticker ? `${U.name} (${U.ticker})` : U.ticker} · 비교 ${E.map(e => `${e.ticker} ${e.leverage}배`).join(', ')} · 갱신 ${D.generated_at}`
+    : `개별 종목 · 거래 이력 ${D.outlook?.listed_days ?? '-'}거래일(최대 5년) · 갱신 ${D.generated_at}`;
+  if (!LEV) { document.getElementById('levBlock').style.display = 'none'; document.getElementById('fcLevBox').style.display = 'none'; }
+  renderSummary(D);
+  if (D.demo) document.getElementById('banner').appendChild(
+    el('div', { class: 'banner' }, '데모 데이터입니다. 실제 시세가 아닌 합성 값으로 화면만 확인하는 용도입니다.'));
+
+  if (LEV) {
+  // ---- 요약표
+  const st = document.getElementById('summary');
+  const head = ['상품', '배율', '추정 β (R²)', '평균 일간괴리', '추적오차(σ)', '최대 |괴리|',
+    'ETF 누적', '배율×기초 누적', '총 괴리', '└ 복리효과', '└ 추적비용', '연간 변동성손실*'];
+  const thr = el('tr'); head.forEach(h => thr.appendChild(el('th', {}, h))); st.appendChild(thr);
+  const warns = document.getElementById('sumwarn');
+  E.forEach((e, i) => {
+    const tr = el('tr');
+    const td0 = el('td'); td0.appendChild(el('span', { class: 'key', style: `background:${SER(i)}` }));
+    td0.appendChild(document.createTextNode(e.ticker));
+    if (e.name && e.name !== e.ticker) td0.appendChild(el('span', { class: 'sub' }, ` ${e.name}`));
+    tr.appendChild(td0);
+    const tdL = el('td', {}, `${e.leverage}배`); tdL.appendChild(el('span', { class: 'pill' }, e.leverage_source)); tr.appendChild(tdL);
+    tr.appendChild(el('td', {}, `${fmt(e.beta, 2)} (${fmt(e.r2, 2)})`));
+    [[e.mean_diff_pp, 3, '%p'], [e.te_pp, 3, '%p', false], [e.max_abs_diff_pp, 3, '%p', false],
+     [e.cum_etf_pct, 2, '%'], [e.cum_lu_pct, 2, '%'], [e.gap_total_pp, 2, '%p'],
+     [e.gap_compounding_pp, 2, '%p'], [e.gap_tracking_pp, 2, '%p'], [e.vol_drag_annual_pct, 1, '%']]
+      .forEach(([v, d, u, signed = true]) => tr.appendChild(el('td', { class: signed ? cls(v) : '' }, fmt(v, d, signed) + u)));
+    st.appendChild(tr);
+    if (e.warning) warns.appendChild(el('div', { class: 'warn' }, `⚠ ${e.ticker}: ${e.warning}`));
+  });
+  warns.appendChild(el('div', { class: 'note-box' },
+    '* 연간 변동성손실: 최근 60거래일 기초자산 변동성이 1년간 유지된다고 가정한 근사치(로그수익률 기준, −(L²−L)σ²/2). 배율 "추정"은 최근 60일 회귀계수를 가장 가까운 표준 배율로 반올림한 값입니다.'));
+
+  // ---- 누적 차트
+  const C = D.cumulative;
+  const cumSets = [{ label: `${U.ticker} (기초)`, data: C.underlying, borderColor: css('--base'),
+    borderWidth: 2, pointRadius: 0, borderDash: [] }];
+  E.forEach((e, i) => {
+    const p = C.etfs[e.ticker]; const m = Object.fromEntries(p.dates.map((d, k) => [d, k]));
+    const pick = arr => C.dates.map(d => m[d] === undefined ? null : arr[m[d]]);
+    cumSets.push({ label: `${e.ticker} 실제`, data: pick(p.etf), borderColor: SER(i), borderWidth: 2, pointRadius: 0 });
+    cumSets.push({ label: `${e.ticker} 이론`, data: pick(p.ideal), borderColor: SER(i), borderWidth: 1.5, borderDash: [5, 4], pointRadius: 0 });
+  });
+  new Chart(document.getElementById('cumChart'), { type: 'line',
+    data: { labels: C.dates.map(short), datasets: cumSets }, options: baseOpts('%') });
+
+  // ---- 일간 괴리 차트
+  new Chart(document.getElementById('diffChart'), { type: 'bar',
+    data: { labels: D.daily.map(r => short(r.date)),
+      datasets: E.map((e, i) => ({ label: e.ticker, data: D.daily.map(r => r.etfs[e.ticker]?.diff ?? null),
+        backgroundColor: SER(i), borderRadius: 2, barPercentage: 0.9, categoryPercentage: 0.8 })) },
+    options: baseOpts('%p') });
+
+  // ---- 일별 비교표
+  const dt = document.getElementById('daily');
+  const h1 = el('tr'), h2 = el('tr');
+  h1.appendChild(el('th', { rowspan: 2 }, '날짜'));
+  h1.appendChild(el('th', { colspan: 2 }, U.ticker));
+  h2.appendChild(el('th', {}, '종가')); h2.appendChild(el('th', {}, '수익률'));
+  E.forEach(e => {
+    h1.appendChild(el('th', { colspan: 4 }, `${e.ticker} (${e.leverage}배)`));
+    ['종가', '수익률', '목표', '괴리'].forEach(x => h2.appendChild(el('th', {}, x)));
+  });
+  dt.appendChild(h1); dt.appendChild(h2);
+  const maxAbs = Math.max(0.0001, ...D.daily.flatMap(r => E.map(e => Math.abs(r.etfs[e.ticker]?.diff ?? 0))));
+  const csv = [['날짜', `${U.ticker}_종가`, `${U.ticker}_수익률(%)`,
+    ...E.flatMap(e => [`${e.ticker}_종가`, `${e.ticker}_수익률(%)`, `${e.ticker}_목표(%)`, `${e.ticker}_괴리(%p)`])]];
+  [...D.daily].reverse().forEach(r => {
+    const tr = el('tr'); const row = [r.date, r.u_close, r.u_ret];
+    tr.appendChild(el('td', {}, r.date));
+    tr.appendChild(el('td', {}, fmt(r.u_close, 2)));
+    tr.appendChild(el('td', { class: cls(r.u_ret) }, fmt(r.u_ret, 2, true)));
+    E.forEach(e => {
+      const x = r.etfs[e.ticker] || {};
+      tr.appendChild(el('td', {}, fmt(x.close, 2)));
+      tr.appendChild(el('td', { class: cls(x.ret) }, fmt(x.ret, 2, true)));
+      tr.appendChild(el('td', { class: cls(x.target) }, fmt(x.target, 2, true)));
+      const a = Math.min(1, Math.abs(x.diff ?? 0) / maxAbs);
+      const bg = x.diff > 0 ? css('--pos-bg') : css('--neg-bg');
+      const td = el('td', { style: `background:color-mix(in srgb, ${bg} ${Math.round(a * 100)}%, transparent);font-weight:600` },
+        fmt(x.diff, 3, true));
+      tr.appendChild(td);
+      row.push(x.close, x.ret, x.target, x.diff);
+    });
+    dt.appendChild(tr); csv.push(row);
+  });
+  document.getElementById('csvBtn').onclick = () => {
+    const txt = '﻿' + csv.map(r => r.map(v => v ?? '').join(',')).join('\n');
+    const a = el('a', { href: URL.createObjectURL(new Blob([txt], { type: 'text/csv' })),
+      download: `${U.ticker}_leverage_gap_${D.daily.at(-1).date}.csv` });
+    a.click();
+  };
+
+  renderEtfCmp(D);
+  }
+
+  // ---- 전망
+  const O = D.outlook;
+  document.getElementById('outTitle').textContent = `${U.ticker} 가격·전망 지표`;
+  const tiles = [
+    ['현재가', fmt(O.price, 2), `${U.currency ? U.currency + ' · ' : ''}1개월 ${fmt(O.ret_1m_pct, 1, true)}% · 3개월 ${fmt(O.ret_3m_pct, 1, true)}%`],
+    ['실적 발표', O.earnings_date || '–', O.earnings_date ? (d => d >= 0 ? `D-${d}` : `${-d}일 지남`)(Math.round((new Date(O.earnings_date) - new Date(new Date().toDateString())) / 864e5)) : '예정일 정보 없음'],
+    ['20일 변동성(연율)', fmt(O.vol20_ann_pct, 1) + '%', '일간 수익률 표준편차 × √252'],
+    ['52주 위치', fmt(O.pos52_pct, 0) + '%', `저 ${fmt(O.low52, 2)} · 고 ${fmt(O.high52, 2)}`],
+    ['50일 이동평균', O.ma50 === null ? '–' : fmt(O.ma50, 2), `20일 ${fmt(O.ma20, 2)} · 200일 ${O.ma200 === null ? '이력 부족' : fmt(O.ma200, 2)}`],
+    ['애널리스트 목표가', O.analyst.target_mean ? fmt(O.analyst.target_mean, 2) : '–',
+      O.analyst.target_mean ? `${fmt(O.analyst.upside_pct, 1, true)}% · ${O.analyst.n ?? '-'}명 · ${O.analyst.recommendation ?? '-'}` : '데이터 없음'],
+  ];
+  const tw = document.getElementById('tiles');
+  tiles.forEach(([l, v, n]) => { const t = el('div', { class: 'tile' });
+    t.appendChild(el('div', { class: 'lab' }, l)); t.appendChild(el('div', { class: 'val' }, v));
+    t.appendChild(el('div', { class: 'note' }, n)); tw.appendChild(t); });
+  const H = O.history;
+  new Chart(document.getElementById('priceChart'), { type: 'line',
+    data: { labels: H.dates.map(short), datasets: [
+      { label: '종가', data: H.close, borderColor: SER(0), borderWidth: 2, pointRadius: 0 },
+      { label: '20일선', data: H.ma20, borderColor: SER(1), borderWidth: 1.5, pointRadius: 0 },
+      { label: '50일선', data: H.ma50, borderColor: SER(2), borderWidth: 1.5, pointRadius: 0 },
+      ...(D.forecast?.supertrend ? (() => { const S = D.forecast.supertrend; const m = Object.fromEntries(S.dates.map((d, k) => [d, k]));
+        const pick = a => H.dates.map(d => m[d] === undefined ? null : a[m[d]]);
+        return [{ label: 'Supertrend 상승', data: pick(S.up), borderColor: css('--pos'), borderWidth: 2, borderDash: [2, 2], pointRadius: 0 },
+                { label: 'Supertrend 하락', data: pick(S.down), borderColor: css('--neg'), borderWidth: 2, borderDash: [2, 2], pointRadius: 0 }]; })() : [])] },
+    options: baseOpts('') });
+
+  // ---- 경제지표 (그룹별)
+  const mg = document.getElementById('macro');
+  mg.className = '';
+  const SRC = { yahoo: 'Yahoo', fred: 'FRED', cboe_pcr: 'CBOE', breadth: '자체계산', derived: '계산' };
+  const groups = [...new Set(D.macro.map(m => m.group))];
+  groups.forEach(g => {
+    mg.appendChild(el('div', { class: 'grp' }, g));
+    const grid = el('div', { class: 'mgrid' }); mg.appendChild(grid);
+    D.macro.filter(m => m.group === g).forEach(m => {
+      const c = el('div', { class: 'mcard' }); const top = el('div', { class: 'top' });
+      const nm = el('div', { class: 'nm' }, m.name); nm.appendChild(el('span', { class: 'src' }, SRC[m.source] || m.source));
+      top.appendChild(nm);
+      top.appendChild(el('div', { class: 'v' }, fmt(m.last, Math.abs(m.last) >= 1000 ? 1 : 2)));
+      c.appendChild(top);
+      const info = el('div', { class: 'sub' });
+      const chgTxt = m.kind === 'level' ? `전일대비 ${fmt(m.chg_1d, 2, true)}`
+        : `전일대비 ${fmt(m.chg_1d_pct, 2, true)}%`;
+      info.appendChild(el('span', { class: cls(m.chg_1d) }, chgTxt));
+      info.appendChild(document.createTextNode(` · 상관 ${fmt(m.corr60, 2, true)} · ${m.last_date.slice(5)}`));
+      c.appendChild(info);
+      const box = el('div', { class: 'chart sm' }); const cv = el('canvas'); box.appendChild(cv); c.appendChild(box);
+      grid.appendChild(c);
+      const o = baseOpts('');
+      o.plugins.legend.display = false;
+      o.plugins.tooltip.callbacks.label = ctx => ` ${fmt(ctx.parsed.y, 2)}`;
+      o.scales.x.ticks.maxTicksLimit = 3;
+      o.scales.y.ticks.maxTicksLimit = 3;
+      new Chart(cv, { type: 'line', data: { labels: m.dates.map(short),
+        datasets: [{ label: m.name, data: m.values, borderColor: SER(0), borderWidth: 1.5, pointRadius: 0 }] }, options: o });
+    });
+  });
+
+  renderForecast(D);
+  renderOptions(D);
+  renderOptLinks(D);
+  renderShort(D);
+  initNews(D);
+}
+
+
+
+// ================= 요약 · 데이터 상태 · 목차 · ETF 비교 =================
+function renderSummary(D) {
+  const ul = document.getElementById('events');
+  const ICO = { up: ['▲', 'pos'], down: ['▼', 'neg'], flat: ['●', ''] };
+  const ev = D.events || [];
+  if (!ev.length) ul.appendChild(el('li', { class: 'sub' }, '특이사항 없음'));
+  ev.forEach(e => { const li = el('li'); const [ic, c] = ICO[e.tone] || ICO.flat;
+    li.appendChild(el('span', { class: c, style: 'font-weight:700' }, ic));
+    li.appendChild(el('span', { class: 'cat' }, e.cat));
+    li.appendChild(el('span', {}, e.text)); ul.appendChild(li); });
+  const st = D.status || [], box = document.getElementById('status');
+  const n = { ok: 0, warn: 0, fail: 0 }; st.forEach(x => n[x.level]++);
+  document.getElementById('statusSum').textContent = `데이터 상태: 정상 ${n.ok} · 주의 ${n.warn} · 실패 ${n.fail}`;
+  if (n.warn + n.fail) document.getElementById('statusBox').open = true;
+  st.forEach(x => { box.appendChild(el('span', { class: `dot ${x.level}`, title: x.level }));
+    box.appendChild(el('span', { style: 'font-weight:600' }, x.name)); box.appendChild(el('span', { class: 'sub' }, x.detail));
+    box.appendChild(el('span', { class: 'sub', style: 'text-align:right' }, x.last || '')); });
+  // 목차 (보이는 섹션만, DOM 렌더 후)
+  setTimeout(() => { const toc = document.getElementById('toc');
+    document.querySelectorAll('section[data-toc]').forEach(sec => {
+      if (sec.offsetParent === null) return;
+      const a = el('a', { href: '#' }, sec.dataset.toc);
+      a.onclick = ev => { ev.preventDefault(); sec.scrollIntoView({ behavior: 'smooth' }); };
+      toc.appendChild(a); }); }, 0);
+}
+
+function renderEtfCmp(D) {
+  const t = document.getElementById('etfCmp');
+  const big = v => v === null || v === undefined ? '–' : v >= 1e9 ? fmt(v / 1e9, 2) + 'B' : v >= 1e6 ? fmt(v / 1e6, 1) + 'M' : fmt(v / 1e3, 0) + 'K';
+  const hr = el('tr'); ['ETF', '배율', '총보수', '순자산', '평균 거래량', 'NAV 대비', '추적오차(σ)', '30일 추적비용', '상장일'].forEach(h => hr.appendChild(el('th', {}, h))); t.appendChild(hr);
+  D.etfs.forEach((e, i) => { const p = e.profile || {}, tr = el('tr');
+    const td0 = el('td'); td0.appendChild(el('span', { class: 'key', style: `background:${SER(i)}` })); td0.appendChild(document.createTextNode(e.ticker)); tr.appendChild(td0);
+    [`${e.leverage}배`, p.expense_pct === null || p.expense_pct === undefined ? '–' : fmt(p.expense_pct, 2) + '%', big(p.aum), big(p.avg_volume)]
+      .forEach(v => tr.appendChild(el('td', {}, v)));
+    tr.appendChild(el('td', { class: cls(p.premium_pct) }, p.premium_pct === null || p.premium_pct === undefined ? '–' : fmt(p.premium_pct, 2, true) + '%'));
+    tr.appendChild(el('td', {}, fmt(e.te_pp, 3) + '%p'));
+    tr.appendChild(el('td', { class: cls(e.gap_tracking_pp) }, fmt(e.gap_tracking_pp, 2, true) + '%p'));
+    tr.appendChild(el('td', {}, p.inception || '–'));
+    t.appendChild(tr); });
+}
+
+// ================= 예측 =================
+function renderForecast(D) {
+  const F = D.forecast, card = document.getElementById('fcCard');
+  if (!F) { card.style.display = 'none'; return; }
+  const U = D.underlying.ticker;
+  document.getElementById('fcTitle').textContent = `${U} 다음 거래일 예측`;
+  document.getElementById('fcSub').textContent = `기준: ${F.base_date} 종가 ${fmt(F.base_close, 2)}. 성적표 기간 ${F.bt_days}거래일. 매 거래일 장 마감 후 갱신.`;
+  document.getElementById('scoreTitle').textContent = `성적표: 최근 ${F.bt_days}거래일 워크포워드 (미래 정보 미사용)`;
+  const nb = document.getElementById('fcNotes');
+  (F.notes || []).forEach(t => nb.appendChild(el('div', {}, `⚠ ${t}`)));
+  const E = F.ensemble, P = F.pivots, Dir = F.direction;
+  const hero = [
+    ['예상 범위 (80%, 앙상블)', `${fmt(E.q[0], 2)} ~ ${fmt(E.q[2], 2)}`, `${fmt(E.q_ret[0], 2, true)}% ~ ${fmt(E.q_ret[2], 2, true)}% · ${E.from.join(' + ')}`],
+    ['상승 확률 (LightGBM)', Dir ? fmt(Dir.p_up, 1) + '%' : '–', Dir ? `최근 60일 방향 적중 ${fmt(Dir.metrics.hit, 1)}% (항상 다수방향 ${fmt(Dir.metrics.naive_hit, 1)}%)` : ''],
+    ['피벗 포인트', fmt(P.P, 2), `R1 ${fmt(P.R1, 2)} · S1 ${fmt(P.S1, 2)}`],
+    ['ATR (14)', fmt(F.atr, 2), `종가 대비 ${fmt(F.atr / F.base_close * 100, 2)}%`],
+  ];
+  const hw = document.getElementById('fcHero');
+  const dirWeak = !Dir || !(Dir.metrics.hit > Dir.metrics.naive_hit);
+  if (Dir && dirWeak) hero[1][2] = `참고용: 최근 ${Dir.metrics.n}일 적중 ${fmt(Dir.metrics.hit, 1)}%가 '항상 다수방향' ${fmt(Dir.metrics.naive_hit, 1)}%보다 낮음`;
+  if (!Dir) hero[1][2] = (F.notes || []).find(x => x.includes('방향')) || '방향 모델 없음';
+  hero.forEach(([l, v, n], i) => { const t = el('div', { class: 'tile' + (i === 1 && dirWeak ? ' muted' : '') });
+    t.appendChild(el('div', { class: 'lab' }, l)); t.appendChild(el('div', { class: 'val' }, v));
+    t.appendChild(el('div', { class: 'note' }, n)); hw.appendChild(t); });
+
+  // 범위 표
+  const rt = document.getElementById('fcRanges');
+  const hr = el('tr'); ['방법', '구분', '하단 (10%)', '중앙 (50%)', '상단 (90%)', '범위 폭'].forEach(h => hr.appendChild(el('th', {}, h))); rt.appendChild(hr);
+  const addRow = (name, kind, q, qr, bold) => { const tr = el('tr'); if (bold) tr.style.fontWeight = '700';
+    tr.appendChild(el('td', {}, name)); tr.appendChild(el('td', {}, kind));
+    q.forEach((v, i) => tr.appendChild(el('td', {}, `${fmt(v, 2)} (${fmt(qr[i], 2, true)}%)`)));
+    tr.appendChild(el('td', {}, `${fmt(qr[2] - qr[0], 2)}%p`)); rt.appendChild(tr); };
+  F.ranges.forEach(r => addRow(r.name, r.kind, r.q, r.q_ret));
+  addRow('앙상블 (평균)', '종합', E.q, E.q_ret, true);
+  const pv = el('tr'); pv.appendChild(el('td', {}, '피벗 포인트 (참고선)')); pv.appendChild(el('td', {}, '실무'));
+  const pvt = el('td', { colspan: 4 }, `S2 ${fmt(P.S2, 2)} · S1 ${fmt(P.S1, 2)} · P ${fmt(P.P, 2)} · R1 ${fmt(P.R1, 2)} · R2 ${fmt(P.R2, 2)}`);
+  pvt.style.textAlign = 'left'; pv.appendChild(pvt); rt.appendChild(pv);
+
+  // 레버리지 환산
+  const lt = document.getElementById('fcLev');
+  const lh = el('tr'); ['ETF', '배율', '종가', '예상 하단', '예상 중앙', '예상 상단', '1일 변동성 손실'].forEach(h => lh.appendChild(el('th', {}, h))); lt.appendChild(lh);
+  F.leverage.forEach(x => { const tr = el('tr');
+    [x.ticker, `${x.leverage}배`, fmt(x.close, 2), `${fmt(x.lo, 2)} (${fmt(x.lo_pct, 2, true)}%)`, fmt(x.mid, 2),
+     `${fmt(x.hi, 2)} (${fmt(x.hi_pct, 2, true)}%)`, `${fmt(x.drag_bp, 1)}bp`].forEach(v => tr.appendChild(el('td', {}, v)));
+    lt.appendChild(tr); });
+
+  // 기술적 신호
+  const tw = document.getElementById('fcTech');
+  const ICON = { up: ['▲', 'pos'], down: ['▼', 'neg'], flat: ['●', ''] };
+  F.technicals.forEach(t => { const c = el('div', { class: 'tile' });
+    c.appendChild(el('div', { class: 'lab' }, t.name));
+    c.appendChild(el('div', { class: 'val', style: 'font-size:16px' }, t.value));
+    const [ic, cl] = ICON[t.tone]; c.appendChild(el('div', { class: `sig ${cl}` }, `${ic} ${t.signal}`));
+    c.appendChild(el('div', { class: 'note' }, t.desc)); tw.appendChild(c); });
+
+  // 성적표
+  const st = document.getElementById('fcScore');
+  const sh = el('tr'); ['방법', '80% 구간 적중률', '평균 구간 폭', '중앙값 오차(MAE)', '랜덤워크 MAE', '방향 적중', '표본'].forEach(h => sh.appendChild(el('th', {}, h))); st.appendChild(sh);
+  F.scores.forEach(x => { const tr = el('tr');
+    const cv = el('td', {}, fmt(x.coverage, 1) + '%'); if (Math.abs(x.coverage - 80) <= 7) cv.className = 'ok'; else cv.className = 'ng';
+    tr.appendChild(el('td', {}, x.name)); tr.appendChild(cv);
+    tr.appendChild(el('td', {}, fmt(x.width, 2) + '%p'));
+    tr.appendChild(el('td', { class: x.mae < x.mae_rw ? 'ok' : '' }, fmt(x.mae, 3) + '%'));
+    tr.appendChild(el('td', {}, fmt(x.mae_rw, 3) + '%'));
+    tr.appendChild(el('td', {}, x.dir_hit === null ? '–' : fmt(x.dir_hit, 1) + '%'));
+    tr.appendChild(el('td', {}, x.n)); st.appendChild(tr); });
+  if (Dir) { const m = Dir.metrics, tr = el('tr');
+    tr.appendChild(el('td', {}, 'LightGBM 방향'));
+    tr.appendChild(el('td', { colspan: 4, style: 'text-align:left' }, `Brier ${fmt(m.brier, 4)} (기준 ${fmt(m.brier_base, 4)}, 낮을수록 좋음) · 상승일 비율 ${fmt(m.base_up, 1)}%`));
+    tr.appendChild(el('td', { class: m.hit > m.naive_hit ? 'ok' : '' }, `${fmt(m.hit, 1)}% (다수방향 ${fmt(m.naive_hit, 1)}%)`));
+    tr.appendChild(el('td', {}, m.n)); st.appendChild(tr); }
+
+  // 백테스트 차트
+  const B = F.backtest, sel = document.getElementById('btSel');
+  const NM = { atr: 'ATR 밴드', garch: 'GJR-GARCH', chronos: 'Chronos-2' };
+  Object.keys(B.bands).forEach(k => sel.appendChild(el('option', { value: k }, NM[k] || k)));
+  sel.value = B.bands.garch ? 'garch' : Object.keys(B.bands)[0];
+  let bc;
+  const drawBt = () => { const b = B.bands[sel.value], col = SER(0);
+    const o = baseOpts(''); o.plugins.tooltip.callbacks.label = c => ` ${c.dataset.label}: ${fmt(c.parsed.y, 2)}`;
+    o.plugins.legend.labels.filter = it => it.text !== '구간 하단';
+    const inside = B.actual.map((v, i) => b.lo[i] !== null && v >= b.lo[i] && v <= b.hi[i]);
+    bc?.destroy();
+    bc = new Chart(document.getElementById('btChart'), { type: 'line', data: { labels: B.dates.map(short), datasets: [
+      { label: '구간 하단', data: b.lo, borderColor: 'transparent', pointRadius: 0, fill: false },
+      { label: '80% 구간 (상단)', data: b.hi, borderColor: 'transparent', pointRadius: 0, fill: '-1', backgroundColor: `color-mix(in srgb, ${col} 18%, transparent)` },
+      { label: '실제 종가', data: B.actual, borderColor: css('--text-primary'), borderWidth: 1.5,
+        pointRadius: 3, pointBackgroundColor: inside.map(x => x ? css('--text-primary') : css('--neg')), pointBorderColor: 'transparent' }] }, options: o }); };
+  sel.onchange = drawBt; drawBt();
+
+  // 변수 중요도
+  const iw = document.getElementById('fcImp');
+  if (!Dir) document.getElementById('impTitle').textContent = '방향 모델 변수 중요도: 방향 모델이 생략되어 표시할 내용이 없습니다.';
+  if (Dir) { const mx = Math.max(...Dir.importance.map(x => x.v));
+    document.getElementById('impTitle').textContent = `방향 모델 변수 중요도 (상위 8, gain 기준) · ${Dir.model}`;
+    Dir.importance.forEach(x => { iw.appendChild(el('div', {}, x.f));
+      const w = el('div'); w.appendChild(el('div', { class: 'bar', style: `width:${x.v / mx * 100}%` })); iw.appendChild(w);
+      iw.appendChild(el('div', { style: 'text-align:right' }, fmt(x.v, 1) + '%')); }); }
+
+  // 예측 로그
+  const lg = document.getElementById('fcLog');
+  const gh = el('tr'); ['기준일', '종가', '다음 거래일', '실제', 'ATR', 'GARCH', 'Chronos', '상승확률', '방향'].forEach(h => gh.appendChild(el('th', {}, h))); lg.appendChild(gh);
+  const mark = v => v === null || v === undefined ? el('span', { class: 'sub' }, '대기') : el('span', { class: v ? 'ok' : 'ng' }, v ? '✓ 적중' : '✗ 이탈');
+  (F.log || []).forEach(r => { const tr = el('tr');
+    [r.base_date, fmt(r.base_close, 2), r.target_date || '–', fmt(r.actual, 2)].forEach(v => tr.appendChild(el('td', {}, v)));
+    [r.atr, r.garch, r.chronos].forEach(x => { const td = el('td');
+      td.appendChild(document.createTextNode(x[0] === null ? '–' : `${fmt(x[0], 2)}~${fmt(x[1], 2)} `)); if (x[0] !== null) td.appendChild(mark(x[2])); tr.appendChild(td); });
+    tr.appendChild(el('td', {}, r.p_up === null ? '–' : fmt(r.p_up, 1) + '%'));
+    const td = el('td'); td.appendChild(r.p_up === null ? document.createTextNode('–') : mark(r.dir_hit)); tr.appendChild(td);
+    lg.appendChild(tr); });
+}
+
+// ================= 옵션 =================
+const spotLine = {
+  id: 'spotLine',
+  afterDatasetsDraw(chart, _a, opts) {
+    const { spot, strikes } = opts; if (!spot || !strikes?.length) return;
+    const x = chart.scales.x; let px = null;
+    for (let i = 0; i < strikes.length - 1; i++) {
+      if (spot >= strikes[i] && spot <= strikes[i + 1]) {
+        const f = (spot - strikes[i]) / (strikes[i + 1] - strikes[i]);
+        px = x.getPixelForValue(i) + f * (x.getPixelForValue(i + 1) - x.getPixelForValue(i)); break;
+      }
+    }
+    if (px === null) return;
+    const { top, bottom } = chart.chartArea, ctx = chart.ctx;
+    ctx.save(); ctx.strokeStyle = css('--text-secondary'); ctx.setLineDash([4, 4]); ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(px, top); ctx.lineTo(px, bottom); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = css('--text-secondary'); ctx.font = '11px sans-serif'; ctx.textAlign = 'center';
+    ctx.fillText(`현재가 ${fmt(spot, 2)}`, px, top + 10); ctx.restore();
+  },
+};
+
+function renderOptions(D) {
+  const O = D.options, card = document.getElementById('optCard');
+  if (!O || !O.expiries?.length) {
+    document.getElementById('optSub').textContent = '옵션 데이터가 없습니다. Yahoo Finance는 미국 상장 종목의 옵션만 제공합니다.';
+    card.querySelectorAll('.toolbar,.grid2,details,.tiles').forEach(x => x.style.display = 'none');
+    return;
+  }
+  document.getElementById('optTitle').textContent = `${O.ticker} 옵션: 행사가별 콜·풋`;
+  document.getElementById('optSub').textContent =
+    `현재가 ${fmt(O.spot, 2)} 기준 ±${O.band_pct}% 행사가. 미결제약정은 전 거래일 기준(OCC 집계), 거래량·IV는 수집 시점 값. 출처: Yahoo Finance`;
+  const sel = document.getElementById('expSel');
+  O.expiries.forEach((e, i) => sel.appendChild(el('option', { value: i }, e.label)));
+  let metric = 'oi', oiChart, ivChart;
+  const callC = SER(0), putC = SER(1);
+
+  function draw() {
+    const E = O.expiries[+sel.value];
+    // 타일
+    const tw = document.getElementById('optTiles'); tw.replaceChildren();
+    [['풋콜비율 (미결제약정)', fmt(E.pcr_oi, 2), `콜 ${fmt(E.total_call_oi, 0)} · 풋 ${fmt(E.total_put_oi, 0)}`],
+     ['풋콜비율 (거래량)', fmt(E.pcr_vol, 2), `콜 ${fmt(E.total_call_vol, 0)} · 풋 ${fmt(E.total_put_vol, 0)}`],
+     ['Max Pain', fmt(E.max_pain, 2), E.max_pain && O.spot ? `현재가 대비 ${fmt((E.max_pain / O.spot - 1) * 100, 1, true)}%` : ''],
+     ['ATM 내재변동성', E.atm_iv ? fmt(E.atm_iv, 1) + '%' : '–', E.atm_strike ? `행사가 ${fmt(E.atm_strike, 2)}` : '합산 시 미표시']]
+      .forEach(([l, v, n]) => { const t = el('div', { class: 'tile' });
+        t.appendChild(el('div', { class: 'lab' }, l)); t.appendChild(el('div', { class: 'val' }, v));
+        t.appendChild(el('div', { class: 'note' }, n)); tw.appendChild(t); });
+
+    const labels = E.strikes.map(k => fmt(k, k % 1 ? 1 : 0));
+    const cv = metric === 'oi' ? E.call_oi : E.call_vol, pv = metric === 'oi' ? E.put_oi : E.put_vol;
+    document.getElementById('oiLabel').textContent = `행사가별 콜(위)·풋(아래) ${metric === 'oi' ? '미결제약정' : '거래량'}`;
+    const o = baseOpts('');
+    o.scales.x.stacked = true; o.scales.y.stacked = true;
+    o.scales.x.ticks.maxTicksLimit = 10;
+    o.scales.y.ticks.callback = v => Math.abs(v).toLocaleString('ko-KR');
+    o.plugins.tooltip.callbacks.title = it => `행사가 ${it[0].label}`;
+    o.plugins.tooltip.callbacks.label = c => ` ${c.dataset.label}: ${Math.abs(c.parsed.y).toLocaleString('ko-KR')}`;
+    o.plugins.spotLine = { spot: O.spot, strikes: E.strikes };
+    oiChart?.destroy();
+    oiChart = new Chart(document.getElementById('oiChart'), { type: 'bar', plugins: [spotLine],
+      data: { labels, datasets: [
+        { label: '콜', data: cv, backgroundColor: callC, borderRadius: 2, barPercentage: 0.9, categoryPercentage: 0.9 },
+        { label: '풋', data: pv.map(v => v === null ? null : -v), backgroundColor: putC, borderRadius: 2, barPercentage: 0.9, categoryPercentage: 0.9 }] },
+      options: o });
+
+    const hasIv = E.call_iv.some(v => v !== null) || E.put_iv.some(v => v !== null);
+    const io = baseOpts('%');
+    io.scales.x.ticks.maxTicksLimit = 10;
+    io.plugins.tooltip.callbacks.title = it => `행사가 ${it[0].label}`;
+    io.plugins.tooltip.callbacks.label = c => ` ${c.dataset.label}: ${fmt(c.parsed.y, 1)}%`;
+    io.plugins.spotLine = { spot: O.spot, strikes: E.strikes };
+    io.spanGaps = true;
+    ivChart?.destroy();
+    ivChart = new Chart(document.getElementById('ivChart'), { type: 'line', plugins: [spotLine],
+      data: { labels, datasets: hasIv ? [
+        { label: '콜 IV', data: E.call_iv, borderColor: callC, borderWidth: 2, pointRadius: 2 },
+        { label: '풋 IV', data: E.put_iv, borderColor: putC, borderWidth: 2, pointRadius: 2 }] : [] },
+      options: io });
+    if (!hasIv) ivChart.options.plugins.title = { display: true, text: '합산 보기에서는 IV를 표시하지 않습니다. 개별 만기를 선택하세요.', color: css('--text-secondary') }, ivChart.update();
+
+    const tb = document.getElementById('optTable'); tb.replaceChildren();
+    const g = el('tr');
+    g.appendChild(el('th', { colspan: 3, style: `text-align:center;border-bottom:2px solid ${callC}` }, '콜 (CALL)'));
+    g.appendChild(el('th', { style: 'text-align:center' }, ''));
+    g.appendChild(el('th', { colspan: 3, style: `text-align:center;border-bottom:2px solid ${putC}` }, '풋 (PUT)'));
+    tb.appendChild(g);
+    const hr = el('tr');
+    ['미결제약정', '거래량', 'IV', '행사가', 'IV', '거래량', '미결제약정'].forEach((h, i) =>
+      hr.appendChild(el('th', { style: i === 3 ? 'text-align:center' : i > 3 ? 'text-align:left' : '' }, h)));
+    tb.appendChild(hr);
+    const vmax = Math.max(1, ...E.call_vol.map(v => v || 0), ...E.put_vol.map(v => v || 0));
+    const shade = (v, col) => `background:color-mix(in srgb, ${col} ${Math.round(Math.sqrt((v || 0) / vmax) * 45)}%, transparent)`;
+    const ivTxt = v => v === null ? '–' : fmt(v, 1) + '%';
+    E.strikes.forEach((k, i) => { const tr = el('tr');
+      const cs = shade(E.call_vol[i], callC), ps = shade(E.put_vol[i], putC);
+      tr.appendChild(el('td', { style: cs }, fmt(E.call_oi[i], 0)));
+      tr.appendChild(el('td', { style: cs + ';font-weight:600' }, fmt(E.call_vol[i], 0)));
+      tr.appendChild(el('td', { style: cs }, ivTxt(E.call_iv[i])));
+      const atm = k === E.atm_strike;
+      tr.appendChild(el('td', { style: `text-align:center;font-weight:700;background:var(--mid)${atm ? ';outline:2px solid var(--text-primary);outline-offset:-2px' : ''}` },
+        fmt(k, 2) + (atm ? ' ATM' : '')));
+      tr.appendChild(el('td', { style: ps + ';text-align:left' }, ivTxt(E.put_iv[i])));
+      tr.appendChild(el('td', { style: ps + ';text-align:left;font-weight:600' }, fmt(E.put_vol[i], 0)));
+      tr.appendChild(el('td', { style: ps + ';text-align:left' }, fmt(E.put_oi[i], 0)));
+      tb.appendChild(tr); });
+  }
+  sel.onchange = draw;
+  document.querySelectorAll('#metricSeg button').forEach(b => b.onclick = () => {
+    metric = b.dataset.m;
+    document.querySelectorAll('#metricSeg button').forEach(x => x.classList.toggle('on', x === b)); draw();
+  });
+  draw();
+}
+
+// ================= 공매도 =================
+function renderShort(D) {
+  const S = D.short, card = document.getElementById('shortCard');
+  if (!S || !S.tickers?.length) { card.style.display = 'none'; return; }
+  const T = S.tickers;
+  // 일별 비율: 전 종목 (날짜 합집합)
+  const dates = [...new Set(T.flatMap(t => t.volume.dates))].sort();
+  const sets = T.map((t, i) => { const m = Object.fromEntries(t.volume.dates.map((d, k) => [d, t.volume.ratio[k]]));
+    return { label: t.ticker, data: dates.map(d => m[d] ?? null), borderColor: i === 0 ? SER(0) : SER(i),
+      borderWidth: i === 0 ? 2.5 : 1.5, pointRadius: 0, spanGaps: true }; });
+  const so = baseOpts('%'); so.plugins.tooltip.callbacks.label = c => ` ${c.dataset.label}: ${fmt(c.parsed.y, 1)}%`;
+  new Chart(document.getElementById('svChart'), { type: 'line', data: { labels: dates.map(short), datasets: sets }, options: so });
+
+  const sel = document.getElementById('shortSel');
+  T.forEach((t, i) => sel.appendChild(el('option', { value: i }, t.ticker)));
+  let siChart;
+  const M = v => v === null || v === undefined ? null : v / 1e6;
+  function draw() {
+    const t = T[+sel.value], I = t.interest || [], last = I.at(-1);
+    const lk = document.getElementById('shortLinks'); lk.replaceChildren();
+    lk.appendChild(el('a', { href: `https://fintel.io/ss/us/${encodeURIComponent(t.ticker.toLowerCase())}`, target: '_blank', rel: 'noopener noreferrer' }, `${t.ticker} Fintel ↗`));
+    lk.appendChild(el('a', { href: `https://www.finra.org/finra-data/browse-catalog/equity-short-interest/data`, target: '_blank', rel: 'noopener noreferrer' }, 'FINRA 원자료 ↗'));
+    const lastRatio = t.volume.ratio.at(-1), avg20 = (a => a.length ? a.reduce((x, y) => x + y, 0) / a.length : null)(t.volume.ratio.slice(-20).filter(v => v !== null));
+    const chg = last && last.prev ? (last.short / last.prev - 1) * 100 : null;
+    const tiles = [
+      ['공매도 잔고', last ? fmt(M(last.short), 1) + 'M주' : '–', last ? `기준일 ${last.date}` : 'FINRA 데이터 없음'],
+      ['직전 공시 대비', chg === null ? '–' : fmt(chg, 1, true) + '%', last && last.prev ? `직전 ${fmt(M(last.prev), 1)}M주` : ''],
+      ['유통주식 대비', last && last.pct_float !== null ? fmt(last.pct_float, 2) + '%' : '–',
+        t.yahoo.short_pct_float ? `Yahoo ${fmt(t.yahoo.short_pct_float, 2)}%` : (t.float_shares ? '' : 'ETF는 유통주식 정보 없음')],
+      ['커버일수', last && last.dtc !== null ? fmt(last.dtc, 2) + '일' : '–', '잔고 ÷ 일평균 거래량'],
+      ['일별 공매도 거래 비율', lastRatio === undefined || lastRatio === null ? '–' : fmt(lastRatio, 1) + '%',
+        avg20 === null ? '' : `20일 평균 ${fmt(avg20, 1)}% · ${t.volume.dates.at(-1) || ''}`],
+    ];
+    const tw = document.getElementById('shortTiles'); tw.replaceChildren();
+    tiles.forEach(([l, v, n]) => { const x = el('div', { class: 'tile' });
+      x.appendChild(el('div', { class: 'lab' }, l)); x.appendChild(el('div', { class: 'val' }, v));
+      x.appendChild(el('div', { class: 'note' }, n)); tw.appendChild(x); });
+
+    document.getElementById('siLabel').textContent = `${t.ticker} 공매도 잔고 (백만 주, 월 2회)`;
+    const o = baseOpts('');
+    o.plugins.legend.display = false;
+    o.plugins.tooltip.callbacks.label = c => { const r = I[c.dataIndex];
+      return [` 잔고 ${fmt(M(r.short), 2)}M주`, r.pct_float !== null && r.pct_float !== undefined ? ` 유통주식 대비 ${fmt(r.pct_float, 2)}%` : '',
+        r.dtc !== null ? ` 커버일수 ${fmt(r.dtc, 2)}일` : ''].filter(Boolean); };
+    siChart?.destroy();
+    siChart = new Chart(document.getElementById('siChart'), { type: 'bar',
+      data: { labels: I.map(r => r.date.slice(2)), datasets: [{ label: '공매도 잔고', data: I.map(r => M(r.short)),
+        backgroundColor: SER(+sel.value), borderRadius: 4, barPercentage: 0.7 }] }, options: o });
+
+    const tb = document.getElementById('siTable'); tb.replaceChildren();
+    const hr = el('tr'); ['결제일', '잔고(주)', '직전(주)', '변화', '유통주식 대비', '일평균 거래량', '커버일수'].forEach(h => hr.appendChild(el('th', {}, h))); tb.appendChild(hr);
+    [...I].reverse().forEach(r => { const tr = el('tr');
+      const c = r.prev ? (r.short / r.prev - 1) * 100 : null;
+      [r.date, fmt(r.short, 0), fmt(r.prev, 0), c === null ? '–' : fmt(c, 1, true) + '%',
+       r.pct_float === null || r.pct_float === undefined ? '–' : fmt(r.pct_float, 2) + '%', fmt(r.adv, 0), fmt(r.dtc, 2)]
+        .forEach((v, k) => tr.appendChild(el('td', k === 3 && c !== null ? { class: cls(c) } : {}, v)));
+      tb.appendChild(tr); });
+  }
+  sel.onchange = draw; draw();
+}
+
+// ================= 옵션 체인 링크 =================
+function renderOptLinks(D) {
+  const box = document.getElementById('optLinks');
+  const tickers = [D.underlying.ticker, ...D.etfs.map(e => e.ticker)];
+  box.appendChild(el('span', { class: 'sub' }, 'OptionCharts에서 자세히 보기:'));
+  tickers.forEach((t, i) => {
+    const a = el('a', { href: `https://optioncharts.io/options/${encodeURIComponent(t)}/option-chain`,
+      target: '_blank', rel: 'noopener noreferrer', class: i === 0 ? 'main' : '' }, `${t} 옵션 체인 ↗`);
+    box.appendChild(a);
+  });
+  if (D.etfs.length) box.appendChild(el('span', { class: 'sub' }, '(ETF는 상장 옵션이 없으면 페이지가 비어 있을 수 있음)'));
+}
+
+
+// ================= 뉴스 감성 분류 (사전 기반) =================
+const SENT = {
+  // 문구(우선 적용, 가중치 2)
+  phrases: [
+    ['우려 해소', 2], ['우려 완화', 2], ['낙폭 축소', 1], ['낙폭 만회', 2], ['목표가 상향', 2], ['투자의견 상향', 2], ['사상 최대', 2], ['최대 실적', 2], ['어닝 서프라이즈', 2], ['깜짝 실적', 2], ['신고가', 2],
+    ['상승폭 축소', -1], ['상승분 반납', -2], ['목표가 하향', -2], ['투자의견 하향', -2], ['어닝 쇼크', -2], ['실적 쇼크', -2], ['신저가', -2], ['수출 통제', -2], ['경쟁 심화', -1],
+    ['beats estimates', 2], ['beat estimates', 2], ['record high', 2], ['all-time high', 2], ['raises guidance', 2], ['price target raised', 2], ['raises price target', 2],
+    ['misses estimates', -2], ['missed estimates', -2], ['cuts guidance', -2], ['lowers guidance', -2], ['price target cut', -2], ['cuts price target', -2], ['export curbs', -2], ['export controls', -2], ['sell-off', -2], ['selloff', -2],
+  ],
+  pos: ['상승', '급등', '강세', '반등', '돌파', '호실적', '호조', '호재', '수혜', '상향', '순매수', '매수', '성장', '증가', '확대', '흑자', '개선', '회복', '기대감', '랠리', '수주', '승인', '협력', '파트너십', '낙관', '훈풍', '껑충', '최고',
+        'surge', 'surges', 'soar', 'soars', 'jump', 'jumps', 'rally', 'rallies', 'gain', 'gains', 'rise', 'rises', 'climb', 'climbs', 'beat', 'beats', 'upgrade', 'upgraded', 'outperform', 'bullish', 'strong', 'growth', 'boost', 'boosts', 'wins', 'approval', 'record', 'rebound', 'rebounds', 'tops'],
+  neg: ['하락', '급락', '폭락', '약세', '하향', '순매도', '매도', '부진', '악재', '쇼크', '감소', '축소', '적자', '우려', '리스크', '규제', '소송', '조사', '제재', '경고', '둔화', '손실', '위기', '공포', '거품', '버블', '과열', '지연', '취소', '리콜', '관세', '털썩', '뚝', '최저', '하회', '이탈',
+        'plunge', 'plunges', 'slump', 'slumps', 'tumble', 'tumbles', 'drop', 'drops', 'fall', 'falls', 'sink', 'sinks', 'slide', 'slides', 'miss', 'misses', 'downgrade', 'downgraded', 'underperform', 'bearish', 'loss', 'losses', 'weak', 'fear', 'fears', 'concern', 'concerns', 'probe', 'lawsuit', 'ban', 'tariff', 'tariffs', 'warning', 'warns', 'slows', 'layoffs', 'recall', 'delay', 'bubble', 'risk', 'risks'],
+};
+function classifySentiment(title) {
+  let t = ' ' + (title || '').toLowerCase() + ' ';
+  let score = 0; const hits = [];
+  SENT.phrases.forEach(([w, v]) => { if (t.includes(w)) { score += v; hits.push(`${w}(${v > 0 ? '+' : ''}${v})`); t = t.split(w).join(' '); } });
+  const isEn = w => /^[a-z-]+$/.test(w);
+  const has = w => isEn(w) ? new RegExp(`[^a-z]${w}[^a-z]`).test(t) : t.includes(w);
+  SENT.pos.forEach(w => { if (has(w)) { score += 1; hits.push(`${w}(+1)`); } });
+  SENT.neg.forEach(w => { if (has(w)) { score -= 1; hits.push(`${w}(−1)`); } });
+  return { label: score > 0 ? 'p' : score < 0 ? 'n' : 'z', score, hits };
+}
+const SENT_NAME = { p: '긍정', n: '부정', z: '중립' };
+
+// ================= 뉴스 =================
+function initNews(D) {
+  const pre = D.news || [];
+  const list = document.getElementById('newsList'), status = document.getElementById('newsStatus');
+  const qIn = document.getElementById('newsQ'), langIn = document.getElementById('newsLang'), daysIn = document.getElementById('newsDays');
+  const ago = iso => { if (!iso) return ''; const h = (Date.now() - new Date(iso)) / 36e5;
+    return h < 1 ? '방금' : h < 24 ? `${Math.floor(h)}시간 전` : `${Math.floor(h / 24)}일 전`; };
+  const dayKey = iso => iso ? new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' }) : '';
+  const dayLabel = k => { if (!k) return '날짜 미상';
+    const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' });
+    const yest = new Date(Date.now() - 864e5).toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' });
+    const wd = '일월화수목금토'[new Date(k + 'T00:00:00Z').getUTCDay()];
+    return `${k} (${wd})${k === today ? ' · 오늘' : k === yest ? ' · 어제' : ''}`; };
+  const hhmm = iso => iso ? new Date(iso).toLocaleTimeString('ko-KR', { timeZone: 'Asia/Seoul', hour: '2-digit', minute: '2-digit', hour12: false }) : '';
+  let current = [], currentNote = '', filter = 'all';
+  const seg = document.getElementById('sentSeg'), sbar = document.getElementById('sentBar');
+  function show(items, note) {
+    current = items.map(n => ({ ...n, s: classifySentiment(n.title) }));
+    currentNote = note; render();
+  }
+  function render() {
+    list.replaceChildren(); seg.replaceChildren(); sbar.replaceChildren();
+    const cnt = { p: 0, n: 0, z: 0 }; current.forEach(n => cnt[n.s.label]++);
+    const tot = current.length;
+    [['all', `전체 ${tot}`], ['p', `긍정 ${cnt.p}`], ['n', `부정 ${cnt.n}`], ['z', `중립 ${cnt.z}`]].forEach(([k, txt]) => {
+      const b = el('button', { type: 'button', class: filter === k ? 'on' : '' }, txt);
+      b.onclick = () => { filter = k; render(); }; seg.appendChild(b); seg.appendChild(document.createTextNode(' ')); });
+    if (tot) [['p', 'var(--pos)'], ['z', 'var(--text-secondary)'], ['n', 'var(--neg)']].forEach(([k, c]) => {
+      if (cnt[k]) sbar.appendChild(el('div', { style: `flex:${cnt[k]};background:${c}`, title: `${SENT_NAME[k]} ${cnt[k]}건` })); });
+    status.textContent = currentNote || (tot ? `${tot}건 · 긍정 ${cnt.p} · 부정 ${cnt.n} · 중립 ${cnt.z}` : '검색 결과가 없습니다.');
+    const items = current.filter(n => filter === 'all' || n.s.label === filter);
+    const sorted = [...items].sort((a, b) => (b.published || '').localeCompare(a.published || ''));
+    const groups = new Map();
+    sorted.forEach(n => { const k = dayKey(n.published); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(n); });
+    for (const [k, arr] of groups) {
+      const c = { p: 0, n: 0, z: 0 }; arr.forEach(n => c[n.s.label]++);
+      const h = el('li', { class: 'newsday' }); h.appendChild(document.createTextNode(dayLabel(k)));
+      h.appendChild(el('span', {}, `${arr.length}건 · 긍정 ${c.p} · 부정 ${c.n} · 중립 ${c.z}`)); list.appendChild(h);
+      arr.forEach(n => { const li = el('li');
+        const safe = /^https?:\/\//.test(n.link) ? n.link : '#';
+        li.appendChild(el('span', { class: `sent ${n.s.label}`, title: n.s.hits.length ? `근거: ${n.s.hits.join(', ')} → 점수 ${n.s.score}` : '감성 단어 없음' }, SENT_NAME[n.s.label]));
+        li.appendChild(el('a', { href: safe, target: '_blank', rel: 'noopener noreferrer' }, n.title));
+        li.appendChild(el('div', { class: 'm' }, [n.source, hhmm(n.published), ago(n.published)].filter(Boolean).join(' · ')));
+        list.appendChild(li); });
+    }
+    if (!items.length && tot) list.appendChild(el('li', { class: 'sub' }, `${SENT_NAME[filter]} 기사가 없습니다.`));
+  }
+  async function search(q, lang, days) {
+    qIn.value = q; langIn.value = lang;
+    status.textContent = '검색 중…';
+    try {
+      const r = await fetch(`/api/news?q=${encodeURIComponent(q)}&lang=${lang}&days=${days}`);
+      const j = await r.json(); if (!r.ok) throw new Error(j.error || r.status);
+      show(j.items);
+    } catch (e) {
+      const p = pre.find(x => x.q === q && x.lang === lang);
+      if (p) show(p.items, `실시간 검색 실패로 ${D.generated_at} 수집본을 표시합니다 (${p.items.length}건)`);
+      else show([], `검색에 실패했습니다: ${e.message}. Vercel 배포 환경에서만 실시간 검색이 동작합니다.`);
+    }
+  }
+  const chips = document.getElementById('newsChips');
+  pre.forEach(p => { const b = el('button', { class: 'chip', type: 'button' }, `${p.q}${p.lang === 'en' ? ' (EN)' : ''}`);
+    b.onclick = () => search(p.q, p.lang, daysIn.value); chips.appendChild(b); });
+  document.getElementById('newsForm').onsubmit = ev => { ev.preventDefault();
+    const q = qIn.value.trim(); if (q) search(q, langIn.value, daysIn.value); };
+  if (pre.length) { qIn.value = pre[0].q; langIn.value = pre[0].lang;
+    show(pre[0].items, `${D.generated_at} 수집본 · '${pre[0].q}' (${pre[0].items.length}건). 검색하면 최신 기사로 바뀝니다.`); }
+}
+// ================= 종목 탭 =================
+const MAIN = document.querySelector('main');
+const TEMPLATE = MAIN.innerHTML;
+let INDEX = null;
+
+async function loadStock(t) {
+  Object.values(Chart.instances || {}).forEach(c => c.destroy());
+  MAIN.innerHTML = TEMPLATE;
+  document.querySelectorAll('.stab').forEach(a => a.classList.toggle('on', a.dataset.t === t));
+  try {
+    const url = INDEX ? `data/${encodeURIComponent(t)}.json` : 'data.json';
+    const r = await fetch(url, { cache: 'no-store' });
+    if (!r.ok) throw new Error(`${url} (${r.status})`);
+    await main(await r.json());
+  } catch (e) { document.getElementById('meta').textContent = '데이터를 불러오지 못했습니다: ' + e.message; }
+}
+
+function buildTabs() {
+  const nav = document.getElementById('stockTabs');
+  INDEX.stocks.forEach(s => {
+    const a = el('a', { class: 'stab', href: `#${s.ticker}` }); a.dataset.t = s.ticker;
+    const t = el('span', { class: 't' }, s.label || s.ticker);
+    if (s.mode === 'leverage') t.appendChild(el('span', { class: 'badge' }, '레버리지'));
+    a.appendChild(t);
+    const m = el('span', { class: 'm' });
+    m.appendChild(document.createTextNode(`${s.ticker} ${fmt(s.close, 2)} `));
+    m.appendChild(el('span', { class: cls(s.chg_pct) }, `${fmt(s.chg_pct, 2, true)}%`));
+    if (s.events) m.appendChild(el('span', { class: 'badge', title: '오늘의 요약 이벤트 수' }, `이벤트 ${s.events}`));
+    if (s.warn) m.appendChild(el('span', { class: 'badge', style: 'color:var(--warning)', title: '데이터 상태 주의/실패 수' }, '⚠'));
+    a.appendChild(m); nav.appendChild(a);
+  });
+}
+
+async function boot() {
+  try {
+    const r = await fetch('stocks.json', { cache: 'no-store' });
+    if (r.ok) INDEX = await r.json();
+  } catch (e) { INDEX = null; }
+  if (INDEX && INDEX.stocks?.length) {
+    buildTabs();
+    const pick = () => { const h = decodeURIComponent(location.hash.slice(1)).toUpperCase();
+      return INDEX.stocks.some(s => s.ticker === h) ? h : INDEX.stocks[0].ticker; };
+    window.addEventListener('hashchange', () => { loadStock(pick()); window.scrollTo(0, 0); });
+    loadStock(pick());
+  } else {
+    document.getElementById('stockTabs').style.display = 'none';
+    loadStock(null);
+  }
+}
+boot();
+</script>
+</body>
+</html>

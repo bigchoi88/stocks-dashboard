@@ -1,0 +1,175 @@
+# -*- coding: utf-8 -*-
+"""
+경제지표 출처별 수집
+
+source 종류
+  yahoo    : yfinance 티커 (symbol)
+  fred     : FRED 시리즈 ID (symbol) - API 키 없이 CSV 다운로드
+  cboe_pcr : CBOE Daily Market Statistics 의 Equity Put/Call Ratio (PCCE)
+             날짜별 웹페이지에서 읽어 data/pcce.csv 에 누적
+  breadth  : S&P500 구성종목 중 N일 이동평균선 위 종목 비율(%)  (ma: 200 → S5TH, 50 → S5FI)
+  derived  : 다른 지표 두 개의 비율/차이  (op: ratio|diff, a, b = key)
+"""
+
+import io
+import re
+import time
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import requests
+
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+                    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
+ROOT = Path(__file__).resolve().parents[1]
+PCCE_CACHE = ROOT / "data" / "pcce.csv"
+
+
+# ---------------------------------------------------------------- FRED
+def fred_series(series_id, start="2023-01-01"):
+    url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start}"
+    r = requests.get(url, headers=UA, timeout=30)
+    r.raise_for_status()
+    return parse_fred_csv(r.text)
+
+
+def parse_fred_csv(text):
+    df = pd.read_csv(io.StringIO(text))
+    s = pd.to_numeric(df.iloc[:, -1], errors="coerce")  # 결측은 '.'
+    s.index = pd.to_datetime(df.iloc[:, 0])
+    return s.dropna()
+
+
+# ---------------------------------------------------------------- CBOE PCCE
+_PCR_PAT = re.compile(r"EQUITY\s+PUT\s*/\s*CALL\s+RATIO.{0,120}?(\d+\.\d+)", re.I | re.S)
+
+
+def parse_cboe_equity_pcr(html):
+    m = _PCR_PAT.search(html)
+    if not m:
+        text = re.sub(r"<[^>]+>", " ", html)
+        m = _PCR_PAT.search(text)
+    return float(m.group(1)) if m else None
+
+
+def cboe_equity_pcr_history(days=120, sleep=0.4):
+    """누적 캐시(data/pcce.csv)를 읽고, 빠진 최근 영업일만 새로 가져온다."""
+    cache = pd.Series(dtype=float)
+    if PCCE_CACHE.exists():
+        c = pd.read_csv(PCCE_CACHE, parse_dates=["date"])
+        cache = c.set_index("date")["pcce"]
+
+    today = pd.Timestamp.now(tz="America/New_York").normalize().tz_localize(None)
+    want = pd.bdate_range(end=today, periods=days)
+    missing = [d for d in want if d not in cache.index]
+    # 첫 실행이 아니면 최근 10영업일만 재확인 (휴일 등으로 비어 있는 날 무한 재시도 방지)
+    if len(cache) > 20:
+        missing = [d for d in missing if d >= want[-10]]
+
+    new, fails = {}, 0
+    for d in missing:
+        try:
+            url = f"https://www.cboe.com/us/options/market_statistics/daily/?dt={d:%Y-%m-%d}"
+            r = requests.get(url, headers=UA, timeout=20)
+            if r.status_code == 200:
+                v = parse_cboe_equity_pcr(r.text)
+                if v is not None:
+                    new[d] = v
+                else:
+                    fails += 1
+            else:
+                fails += 1
+        except requests.RequestException:
+            fails += 1
+        if fails >= 5 and not new:
+            print("[경고] CBOE 페이지에서 Put/Call 값을 읽지 못했습니다. 페이지 구조 변경 또는 접속 차단 가능성")
+            break
+        time.sleep(sleep)
+
+    s = pd.concat([cache, pd.Series(new, dtype=float)]).sort_index()
+    s = s[~s.index.duplicated(keep="last")]
+    # 휴일 페이지가 직전 영업일 값을 그대로 보여주는 경우 대비: 연속 동일값 제거
+    s = s[s.ne(s.shift())]
+    if len(s):
+        PCCE_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        s.rename("pcce").rename_axis("date").to_csv(PCCE_CACHE)
+    return s
+
+
+# ---------------------------------------------------------------- S&P500 breadth
+def sp500_symbols():
+    r = requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+                     headers=UA, timeout=30)
+    r.raise_for_status()
+    t = pd.read_html(io.StringIO(r.text))[0]
+    return t["Symbol"].astype(str).str.replace(".", "-", regex=False).tolist()
+
+
+def breadth_from_closes(closes, ma):
+    m = closes.rolling(ma).mean()
+    valid = m.notna() & closes.notna()
+    above = (closes > m) & valid
+    n = valid.sum(axis=1)
+    return (above.sum(axis=1) / n.replace(0, np.nan) * 100).dropna()
+
+
+def sp500_closes():
+    import yfinance as yf
+    syms = sp500_symbols()
+    data = yf.download(syms, period="2y", auto_adjust=True, progress=False, threads=True)
+    c = data["Close"]
+    c.index = pd.to_datetime(c.index).tz_localize(None).normalize()
+    return c.dropna(axis=1, how="all")
+
+
+# ---------------------------------------------------------------- 통합
+def collect_macro(items, yahoo_closes, demo=False):
+    """items: config['macro'] 리스트 → {key: pd.Series}"""
+    series = {}
+    sp_closes = None
+    for it in items:
+        key, src = it["key"], it["source"]
+        try:
+            if src == "yahoo":
+                sym = it["symbol"]
+                if sym in yahoo_closes:
+                    series[key] = yahoo_closes[sym].dropna()
+            elif src == "fred":
+                series[key] = demo_series(key, it) if demo else fred_series(it["symbol"])
+            elif src == "cboe_pcr":
+                series[key] = demo_series(key, it) if demo else cboe_equity_pcr_history()
+            elif src == "breadth":
+                if demo:
+                    series[key] = demo_series(key, it)
+                else:
+                    if sp_closes is None:
+                        sp_closes = sp500_closes()
+                    series[key] = breadth_from_closes(sp_closes, int(it.get("ma", 200)))
+        except Exception as e:  # noqa: BLE001
+            print(f"[경고] {key}({src}) 수집 실패: {e}")
+
+    for it in items:  # 파생지표는 마지막에
+        if it["source"] != "derived":
+            continue
+        a, b = series.get(it["a"]), series.get(it["b"])
+        if a is None or b is None:
+            print(f"[경고] {it['key']} 계산 불가 (재료 지표 없음)")
+            continue
+        j = pd.concat([a, b], axis=1, join="inner").dropna()
+        series[it["key"]] = j.iloc[:, 0] / j.iloc[:, 1] if it.get("op") == "ratio" else j.iloc[:, 0] - j.iloc[:, 1]
+    return series
+
+
+def demo_series(key, it):
+    rng = np.random.default_rng(abs(hash(key)) % 2**32)
+    idx = pd.bdate_range(end=pd.Timestamp.today().normalize(), periods=1300)
+    base = {"DGS2": 3.9, "T10Y2Y": 0.4, "BAMLH0A0HYM2": 3.3, "DCOILWTICO": 68}.get(it.get("symbol"), None)
+    if it["source"] == "cboe_pcr":
+        v = 0.6 + np.cumsum(rng.normal(0, 0.02, len(idx))) * 0.3
+        return pd.Series(np.clip(v, 0.35, 1.1), idx)
+    if it["source"] == "breadth":
+        v = 55 + np.cumsum(rng.normal(0, 1.5, len(idx)))
+        return pd.Series(np.clip(v, 5, 95), idx)
+    base = base or 100
+    return pd.Series(base + np.cumsum(rng.normal(0, base * 0.006, len(idx))), idx)

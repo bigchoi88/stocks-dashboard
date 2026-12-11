@@ -1,0 +1,357 @@
+{
+  "window": 30,
+  "forecast": {
+    "enabled": true,
+    "chronos": true
+  },
+  "options": {
+    "enabled": true,
+    "expiries": 6,
+    "strike_band": 0.3
+  },
+  "stocks": [
+    {
+      "underlying": "IREN",
+      "label": "IREN",
+      "leveraged": [
+        "IRE:2",
+        "IREG:2",
+        "IREX:2"
+      ],
+      "news_keywords": [
+        {
+          "q": "아이렌",
+          "lang": "ko"
+        },
+        {
+          "q": "IREN Limited",
+          "lang": "en"
+        },
+        {
+          "q": "비트코인 채굴 AI 데이터센터",
+          "lang": "ko"
+        }
+      ],
+      "peers": [
+        {
+          "key": "CIFR",
+          "name": "Cipher Mining",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "CIFR",
+          "kind": "price"
+        },
+        {
+          "key": "WULF",
+          "name": "TeraWulf",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "WULF",
+          "kind": "price"
+        },
+        {
+          "key": "CORZ",
+          "name": "Core Scientific",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "CORZ",
+          "kind": "price"
+        },
+        {
+          "key": "NBIS",
+          "name": "Nebius",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "NBIS",
+          "kind": "price"
+        }
+      ]
+    },
+    {
+      "underlying": "ABSI",
+      "label": "Absci",
+      "leveraged": [],
+      "news_keywords": [
+        {
+          "q": "Absci",
+          "lang": "en"
+        },
+        {
+          "q": "앱사이 Absci",
+          "lang": "ko"
+        },
+        {
+          "q": "AI 신약개발",
+          "lang": "ko"
+        }
+      ],
+      "peers": [
+        {
+          "key": "XBI",
+          "name": "바이오텍 ETF (XBI)",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "XBI",
+          "kind": "price"
+        },
+        {
+          "key": "IBB",
+          "name": "나스닥 바이오 ETF (IBB)",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "IBB",
+          "kind": "price"
+        },
+        {
+          "key": "RXRX",
+          "name": "Recursion",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "RXRX",
+          "kind": "price"
+        },
+        {
+          "key": "SDGR",
+          "name": "Schrödinger",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "SDGR",
+          "kind": "price"
+        }
+      ]
+    },
+    {
+      "underlying": "QNT",
+      "label": "Quantinuum",
+      "leveraged": [],
+      "demo_days": 130,
+      "news_keywords": [
+        {
+          "q": "퀀티넘",
+          "lang": "ko"
+        },
+        {
+          "q": "Quantinuum",
+          "lang": "en"
+        },
+        {
+          "q": "양자컴퓨터",
+          "lang": "ko"
+        }
+      ],
+      "peers": [
+        {
+          "key": "IONQ",
+          "name": "IonQ",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "IONQ",
+          "kind": "price"
+        },
+        {
+          "key": "RGTI",
+          "name": "Rigetti",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "RGTI",
+          "kind": "price"
+        },
+        {
+          "key": "QBTS",
+          "name": "D-Wave",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "QBTS",
+          "kind": "price"
+        },
+        {
+          "key": "HON",
+          "name": "Honeywell (최대주주)",
+          "group": "동종·관련 종목",
+          "source": "yahoo",
+          "symbol": "HON",
+          "kind": "price"
+        }
+      ]
+    }
+  ],
+  "macro": [
+    {
+      "key": "US10Y",
+      "name": "미국 10년물 금리(%)",
+      "group": "금리·채권",
+      "source": "yahoo",
+      "symbol": "^TNX",
+      "kind": "level"
+    },
+    {
+      "key": "US30Y",
+      "name": "미국 30년물 금리(%)",
+      "group": "금리·채권",
+      "source": "yahoo",
+      "symbol": "^TYX",
+      "kind": "level"
+    },
+    {
+      "key": "US02Y",
+      "name": "미국 2년물 금리(%)",
+      "group": "금리·채권",
+      "source": "fred",
+      "symbol": "DGS2",
+      "kind": "level"
+    },
+    {
+      "key": "T10Y2Y",
+      "name": "10년-2년 금리차(%p)",
+      "group": "금리·채권",
+      "source": "fred",
+      "symbol": "T10Y2Y",
+      "kind": "level"
+    },
+    {
+      "key": "HYOAS",
+      "name": "하이일드 스프레드(%)",
+      "group": "금리·채권",
+      "source": "fred",
+      "symbol": "BAMLH0A0HYM2",
+      "kind": "level"
+    },
+    {
+      "key": "MOVE",
+      "name": "MOVE 채권변동성",
+      "group": "금리·채권",
+      "source": "yahoo",
+      "symbol": "^MOVE",
+      "kind": "level"
+    },
+    {
+      "key": "VIX",
+      "name": "VIX",
+      "group": "변동성·심리",
+      "source": "yahoo",
+      "symbol": "^VIX",
+      "kind": "level"
+    },
+    {
+      "key": "VIX3M",
+      "name": "VIX3M",
+      "group": "변동성·심리",
+      "source": "yahoo",
+      "symbol": "^VIX3M",
+      "kind": "level"
+    },
+    {
+      "key": "VIXTS",
+      "name": "VIX/VIX3M 비율 (>1 역전)",
+      "group": "변동성·심리",
+      "source": "derived",
+      "op": "ratio",
+      "a": "VIX",
+      "b": "VIX3M",
+      "kind": "level"
+    },
+    {
+      "key": "PCCE",
+      "name": "주식 풋콜비율 (PCCE)",
+      "group": "변동성·심리",
+      "source": "cboe_pcr",
+      "kind": "level"
+    },
+    {
+      "key": "S5TH",
+      "name": "S&P500 200일선 상회 비율(%)",
+      "group": "변동성·심리",
+      "source": "breadth",
+      "ma": 200,
+      "kind": "level"
+    },
+    {
+      "key": "S5FI",
+      "name": "S&P500 50일선 상회 비율(%)",
+      "group": "변동성·심리",
+      "source": "breadth",
+      "ma": 50,
+      "kind": "level"
+    },
+    {
+      "key": "SPX",
+      "name": "S&P 500",
+      "group": "주가지수",
+      "source": "yahoo",
+      "symbol": "^GSPC",
+      "kind": "price"
+    },
+    {
+      "key": "NDX",
+      "name": "나스닥 100",
+      "group": "주가지수",
+      "source": "yahoo",
+      "symbol": "^NDX",
+      "kind": "price"
+    },
+    {
+      "key": "SOX",
+      "name": "필라델피아 반도체",
+      "group": "주가지수",
+      "source": "yahoo",
+      "symbol": "^SOX",
+      "kind": "price"
+    },
+    {
+      "key": "KOSPI200",
+      "name": "코스피 200",
+      "group": "주가지수",
+      "source": "yahoo",
+      "symbol": "^KS200",
+      "kind": "price"
+    },
+    {
+      "key": "DXY",
+      "name": "달러인덱스",
+      "group": "환율·원자재·코인",
+      "source": "yahoo",
+      "symbol": "DX-Y.NYB",
+      "kind": "price"
+    },
+    {
+      "key": "USDJPY",
+      "name": "달러/엔",
+      "group": "환율·원자재·코인",
+      "source": "yahoo",
+      "symbol": "JPY=X",
+      "kind": "price"
+    },
+    {
+      "key": "XAUUSD",
+      "name": "금 선물 (XAU 대용)",
+      "group": "환율·원자재·코인",
+      "source": "yahoo",
+      "symbol": "GC=F",
+      "kind": "price"
+    },
+    {
+      "key": "CL1",
+      "name": "WTI 근월물 (CL1!)",
+      "group": "환율·원자재·코인",
+      "source": "yahoo",
+      "symbol": "CL=F",
+      "kind": "price"
+    },
+    {
+      "key": "BTC",
+      "name": "비트코인 (USD)",
+      "group": "환율·원자재·코인",
+      "source": "yahoo",
+      "symbol": "BTC-USD",
+      "kind": "price"
+    },
+    {
+      "key": "ETH",
+      "name": "이더리움 (USD)",
+      "group": "환율·원자재·코인",
+      "source": "yahoo",
+      "symbol": "ETH-USD",
+      "kind": "price"
+    }
+  ]
+}

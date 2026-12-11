@@ -1,0 +1,39 @@
+{
+ "generated_at": "2026-12-11 15:42 KST",
+ "demo": true,
+ "stocks": [
+  {
+   "ticker": "IREN",
+   "label": "IREN",
+   "name": "IREN",
+   "mode": "leverage",
+   "close": 32.86,
+   "chg_pct": -0.48,
+   "events": 2,
+   "date": "2026-12-11",
+   "warn": 0
+  },
+  {
+   "ticker": "ABSI",
+   "label": "Absci",
+   "name": "Absci",
+   "mode": "single",
+   "close": 17.58,
+   "chg_pct": 4.02,
+   "events": 1,
+   "date": "2026-12-11",
+   "warn": 0
+  },
+  {
+   "ticker": "QNT",
+   "label": "Quantinuum",
+   "name": "Quantinuum",
+   "mode": "single",
+   "close": 87.61,
+   "chg_pct": 0.4,
+   "events": 1,
+   "date": "2026-12-11",
+   "warn": 0
+  }
+ ]
+}
