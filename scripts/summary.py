@@ -49,10 +49,17 @@ def build_status(D, cfg):
         have = [k for k in keys if k in mac]
         stale = [k for k in have if (_age(mac[k]["last_date"]) or 0) > (7 if src in ("fred", "cboe_pcr") else 5)]
         miss = [k for k in keys if k not in mac]
-        lvl = "fail" if not have else ("warn" if miss or stale else "ok")
+        notes = D.get("macro_notes") or {}
+        subst = [k for k in have if k in notes]
+        lvl = "fail" if not have else ("warn" if miss or stale or subst else "ok")
         det = f"{len(have)}/{len(keys)}개"
         if miss:
             det += f" · 누락 {', '.join(miss)}"
+            why = [notes[k] for k in miss if k in notes]
+            if why:
+                det += f" ({why[0]})"
+        if subst:
+            det += " · " + "; ".join(f"{k}: {notes[k].split(' (원인')[0]}" for k in subst)
         if stale:
             det += f" · 지연 {', '.join(stale)}"
         last = max((mac[k]["last_date"] for k in have), default=None)

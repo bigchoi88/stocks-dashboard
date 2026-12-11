@@ -198,7 +198,10 @@
       "group": "금리·채권",
       "source": "fred",
       "symbol": "DGS2",
-      "kind": "level"
+      "kind": "level",
+      "fallback": {
+        "symbol": "2YY=F"
+      }
     },
     {
       "key": "T10Y2Y",
@@ -206,7 +209,12 @@
       "group": "금리·채권",
       "source": "fred",
       "symbol": "T10Y2Y",
-      "kind": "level"
+      "kind": "level",
+      "fallback": {
+        "op": "diff",
+        "a": "^TNX",
+        "b": "2YY=F"
+      }
     },
     {
       "key": "HYOAS",

@@ -142,9 +142,38 @@ def sp500_closes():
 
 
 # ---------------------------------------------------------------- 통합
+MACRO_NOTES = {}  # key → 실패 이유 또는 대체 사용 안내 (데이터 상태 패널에 표시)
+
+
+def _fallback(it, yahoo_closes):
+    """FRED 실패 시 Yahoo 대체: fallback = {"symbol": "2YY=F"} 또는 {"op": "diff", "a": "^TNX", "b": "2YY=F"}"""
+    fb = it.get("fallback")
+    if not fb:
+        return None, None
+    if "symbol" in fb and fb["symbol"] in yahoo_closes:
+        s = yahoo_closes[fb["symbol"]].dropna()
+        return (s, f"Yahoo {fb['symbol']}") if len(s) else (None, None)
+    if fb.get("op") in ("diff", "ratio") and fb.get("a") in yahoo_closes and fb.get("b") in yahoo_closes:
+        j = pd.concat([yahoo_closes[fb["a"]], yahoo_closes[fb["b"]]], axis=1, join="inner").dropna()
+        s = j.iloc[:, 0] - j.iloc[:, 1] if fb["op"] == "diff" else j.iloc[:, 0] / j.iloc[:, 1]
+        return (s, f"Yahoo {fb['a']}{'−' if fb['op'] == 'diff' else '/'}{fb['b']}") if len(s) else (None, None)
+    return None, None
+
+
+def fallback_symbols(items):
+    out = []
+    for it in items:
+        fb = it.get("fallback") or {}
+        out += [fb[k] for k in ("symbol", "a", "b") if k in fb]
+    return out
+
+
 def collect_macro(items, yahoo_closes, demo=False):
     """items: config['macro'] 리스트 → {key: pd.Series}"""
     series = {}
+    MACRO_NOTES.clear()
+    if not demo and any(it["source"] == "fred" for it in items):
+        print(f"[안내] FRED_API_KEY: {'등록됨' if os.environ.get('FRED_API_KEY', '').strip() else '없음 (GitHub Secrets 확인)'}")
     sp_closes = None
     for it in items:
         key, src = it["key"], it["source"]
@@ -165,7 +194,17 @@ def collect_macro(items, yahoo_closes, demo=False):
                         sp_closes = sp500_closes()
                     series[key] = breadth_from_closes(sp_closes, int(it.get("ma", 200)))
         except Exception as e:  # noqa: BLE001
-            print(f"[경고] {key}({src}) 수집 실패: {e}")
+            msg = str(e)[:160]
+            print(f"[경고] {key}({src}) 수집 실패: {msg}")
+            fb, label = _fallback(it, yahoo_closes)
+            if fb is not None:
+                series[key] = fb
+                MACRO_NOTES[key] = f"{label}로 대체 (원인: {msg})"
+                print(f"[안내] {key}: {label}로 대체")
+            else:
+                MACRO_NOTES[key] = msg
+        if src == "yahoo" and key not in series:
+            MACRO_NOTES[key] = f"Yahoo {it['symbol']} 시세 없음"
 
     for it in items:  # 파생지표는 마지막에
         if it["source"] != "derived":
@@ -173,6 +212,7 @@ def collect_macro(items, yahoo_closes, demo=False):
         a, b = series.get(it["a"]), series.get(it["b"])
         if a is None or b is None:
             print(f"[경고] {it['key']} 계산 불가 (재료 지표 없음)")
+            MACRO_NOTES[it["key"]] = f"재료 지표({it['a']}, {it['b']}) 없음"
             continue
         j = pd.concat([a, b], axis=1, join="inner").dropna()
         series[it["key"]] = j.iloc[:, 0] / j.iloc[:, 1] if it.get("op") == "ratio" else j.iloc[:, 0] - j.iloc[:, 1]

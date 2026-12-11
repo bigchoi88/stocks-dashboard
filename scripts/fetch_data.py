@@ -32,7 +32,7 @@ from news import collect_news
 from options_data import build as build_options, demo_chains, fetch_options
 from short_data import collect_short, short_volume
 from summary import build_events, build_status
-from sources import collect_macro
+from sources import MACRO_NOTES, collect_macro, fallback_symbols
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "config.json"
@@ -411,6 +411,7 @@ def process_stock(st, cfg, closes, macro_all, infos, sv_all, demo):
         "news": collect_news(st["news_keywords"], demo=demo),
         "short": collect_short([U] + [e["ticker"] for e in etfs], infos, demo=demo, sv=sv_all),
         "mode": "leverage" if etfs else "single",
+        "macro_notes": {k: v for k, v in MACRO_NOTES.items() if k in {it["key"] for it in macro_items}},
     }
     view = {"leveraged": lev, "macro": macro_items}
     data["status"] = build_status(data, view)
@@ -441,6 +442,7 @@ def main():
     for s in cfg["stocks"]:
         tickers += [s["underlying"]] + [t for t, _ in s["leveraged"]]
     tickers += [it["symbol"] for it in macro_all_items if it["source"] == "yahoo"]
+    tickers += fallback_symbols(macro_all_items)
     tickers = list(dict.fromkeys(tickers))
 
     closes = demo_closes(cfg, macro_all_items) if args.demo else download_closes(tickers)
