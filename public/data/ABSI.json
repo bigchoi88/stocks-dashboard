@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 17:04 KST",
+ "generated_at": "2026-12-12 21:32 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -16,25 +16,25 @@
  },
  "outlook": {
   "earnings_date": "2027-03-23",
-  "listed_days": 1254,
-  "price": 10.62,
-  "ma20": 9.34,
-  "ma50": 9.71,
-  "ma200": 7.43,
-  "rsi14": 56.1,
-  "vol20_ann_pct": 108.6,
+  "listed_days": 1255,
+  "price": 10.53,
+  "ma20": 9.41,
+  "ma50": 9.7,
+  "ma200": 7.47,
+  "rsi14": 55.3,
+  "vol20_ann_pct": 101.9,
   "high52": 12.1,
   "low52": 2.3,
-  "pos52_pct": 85.0,
-  "ret_1m_pct": 6.5,
-  "ret_3m_pct": 29.4,
+  "pos52_pct": 84.0,
+  "ret_1m_pct": 4.1,
+  "ret_3m_pct": 30.2,
   "analyst": {
    "target_mean": 15.18,
    "target_high": 20.0,
    "target_low": 10.0,
    "n": 11,
    "recommendation": "strong_buy",
-   "upside_pct": 43.0
+   "upside_pct": 44.2
   },
   "signals": [
    {
@@ -43,20 +43,19 @@
    },
    {
     "tone": "up",
-    "text": "장기 추세: 종가가 200일선 위 (+42.9%)"
+    "text": "장기 추세: 종가가 200일선 위 (+41.0%)"
    },
    {
     "tone": "flat",
-    "text": "RSI 56: 중립 구간"
+    "text": "RSI 55: 중립 구간"
    },
    {
     "tone": "up",
-    "text": "애널리스트 평균 목표가 15.18 (현재가 대비 +43.0%, 11명, 의견: strong_buy)"
+    "text": "애널리스트 평균 목표가 15.18 (현재가 대비 +44.2%, 11명, 의견: strong_buy)"
    }
   ],
   "history": {
    "dates": [
-    "2026-06-08",
     "2026-06-09",
     "2026-06-10",
     "2026-06-11",
@@ -185,10 +184,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "close": [
-    6.55,
     6.83,
     6.38,
     6.51,
@@ -317,10 +316,10 @@
     10.85,
     10.16,
     10.63,
-    10.62
+    10.62,
+    10.53
    ],
    "ma20": [
-    5.71,
     5.76,
     5.81,
     5.87,
@@ -449,10 +448,10 @@
     9.32,
     9.29,
     9.32,
-    9.34
+    9.34,
+    9.41
    ],
    "ma50": [
-    4.65,
     4.73,
     4.8,
     4.87,
@@ -581,7 +580,8 @@
     9.69,
     9.7,
     9.71,
-    9.71
+    9.71,
+    9.7
    ]
   }
  },
@@ -594,7 +594,6 @@
    "symbol": "^TNX",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -683,10 +682,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    4.617,
     4.67,
     4.66,
     4.699,
@@ -775,13 +774,14 @@
     5.004,
     5.004,
     4.937,
-    4.929
+    4.929,
+    4.883
    ],
-   "last": 4.929,
-   "last_date": "2026-12-10",
-   "chg_1d": -0.008,
-   "chg_1d_pct": -0.16,
-   "corr60": 0.13
+   "last": 4.883,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.046,
+   "chg_1d_pct": -0.93,
+   "corr60": 0.17
   },
   {
    "key": "US30Y",
@@ -791,7 +791,6 @@
    "symbol": "^TYX",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -880,10 +879,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    5.174,
     5.213,
     5.211,
     5.243,
@@ -972,13 +971,14 @@
     5.366,
     5.367,
     5.312,
-    5.303
+    5.303,
+    5.267
    ],
-   "last": 5.303,
-   "last_date": "2026-12-10",
-   "chg_1d": -0.009,
-   "chg_1d_pct": -0.17,
-   "corr60": 0.09
+   "last": 5.267,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.036,
+   "chg_1d_pct": -0.68,
+   "corr60": 0.13
   },
   {
    "key": "MOVE",
@@ -988,7 +988,6 @@
    "symbol": "^MOVE",
    "kind": "level",
    "dates": [
-    "2026-08-03",
     "2026-08-04",
     "2026-08-05",
     "2026-08-06",
@@ -1077,10 +1076,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    80.48,
     77.56,
     73.58,
     76.12,
@@ -1169,12 +1168,13 @@
     94.25,
     93.51,
     88.74,
-    86.09
+    86.09,
+    87.59
    ],
-   "last": 86.09,
-   "last_date": "2026-12-10",
-   "chg_1d": -2.65,
-   "chg_1d_pct": -2.99,
+   "last": 87.59,
+   "last_date": "2026-12-11",
+   "chg_1d": 1.5,
+   "chg_1d_pct": 1.74,
    "corr60": -0.39
   },
   {
@@ -1185,7 +1185,6 @@
    "symbol": "^VIX",
    "kind": "level",
    "dates": [
-    "2026-08-07",
     "2026-08-10",
     "2026-08-11",
     "2026-08-12",
@@ -1274,10 +1273,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    14.9,
     15.46,
     15.28,
     14.55,
@@ -1366,13 +1365,14 @@
     23.26,
     21.83,
     20.73,
-    26.23
+    26.23,
+    23.25
    ],
-   "last": 26.23,
-   "last_date": "2026-12-10",
-   "chg_1d": 5.5,
-   "chg_1d_pct": 26.53,
-   "corr60": -0.54
+   "last": 23.25,
+   "last_date": "2026-12-11",
+   "chg_1d": -2.98,
+   "chg_1d_pct": -11.36,
+   "corr60": -0.52
   },
   {
    "key": "VIX3M",
@@ -1382,7 +1382,6 @@
    "symbol": "^VIX3M",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -1471,10 +1470,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    18.95,
     18.69,
     18.72,
     18.98,
@@ -1563,13 +1562,14 @@
     23.8,
     22.82,
     22.08,
-    25.83
+    25.83,
+    24.22
    ],
-   "last": 25.83,
-   "last_date": "2026-12-10",
-   "chg_1d": 3.75,
-   "chg_1d_pct": 16.98,
-   "corr60": -0.51
+   "last": 24.22,
+   "last_date": "2026-12-11",
+   "chg_1d": -1.61,
+   "chg_1d_pct": -6.23,
+   "corr60": -0.5
   },
   {
    "key": "VIXTS",
@@ -1579,7 +1579,6 @@
    "symbol": "",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -1668,10 +1667,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    0.8343,
     0.8106,
     0.7959,
     0.8145,
@@ -1760,13 +1759,14 @@
     0.9773,
     0.9566,
     0.9389,
-    1.0155
+    1.0155,
+    0.96
    ],
-   "last": 1.0155,
-   "last_date": "2026-12-10",
-   "chg_1d": 0.0766,
-   "chg_1d_pct": 8.16,
-   "corr60": -0.59
+   "last": 0.96,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.0555,
+   "chg_1d_pct": -5.47,
+   "corr60": -0.56
   },
   {
    "key": "PCCE",
@@ -1776,7 +1776,6 @@
    "symbol": "",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -1865,10 +1864,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    0.6,
     0.57,
     0.54,
     0.61,
@@ -1957,13 +1956,14 @@
     0.6,
     0.61,
     0.62,
-    0.63
+    0.63,
+    0.58
    ],
-   "last": 0.63,
-   "last_date": "2026-12-10",
-   "chg_1d": 0.01,
-   "chg_1d_pct": 1.61,
-   "corr60": -0.47
+   "last": 0.58,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.05,
+   "chg_1d_pct": -7.94,
+   "corr60": -0.44
   },
   {
    "key": "S5TH",
@@ -1973,7 +1973,6 @@
    "symbol": "",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -2062,10 +2061,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    72.3447,
     71.9439,
     73.9479,
     73.3467,
@@ -2154,13 +2153,14 @@
     60.2,
     59.6,
     58.8,
-    53.4
+    53.4,
+    51.0
    ],
-   "last": 53.4,
-   "last_date": "2026-12-10",
-   "chg_1d": -5.4,
-   "chg_1d_pct": -9.18,
-   "corr60": 0.22
+   "last": 51.0,
+   "last_date": "2026-12-11",
+   "chg_1d": -2.4,
+   "chg_1d_pct": -4.49,
+   "corr60": 0.23
   },
   {
    "key": "S5FI",
@@ -2170,7 +2170,6 @@
    "symbol": "",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -2259,10 +2258,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    67.8,
     64.8703,
     66.4671,
     66.0679,
@@ -2351,13 +2350,14 @@
     61.753,
     60.9562,
     58.7649,
-    42.7435
+    42.7435,
+    41.7495
    ],
-   "last": 42.7435,
-   "last_date": "2026-12-10",
-   "chg_1d": -16.0214,
-   "chg_1d_pct": -27.26,
-   "corr60": 0.25
+   "last": 41.7495,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.994,
+   "chg_1d_pct": -2.33,
+   "corr60": 0.27
   },
   {
    "key": "SPX",
@@ -2367,7 +2367,6 @@
    "symbol": "^GSPC",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -2456,10 +2455,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    7723.5498,
     7709.96,
     7757.6401,
     7753.1099,
@@ -2548,13 +2547,14 @@
     7222.54,
     7257.0801,
     7258.0698,
-    7046.5698
+    7046.5698,
+    7066.1699
    ],
-   "last": 7046.5698,
-   "last_date": "2026-12-10",
-   "chg_1d": -211.5,
-   "chg_1d_pct": -2.91,
-   "corr60": 0.52
+   "last": 7066.1699,
+   "last_date": "2026-12-11",
+   "chg_1d": 19.6001,
+   "chg_1d_pct": 0.28,
+   "corr60": 0.51
   },
   {
    "key": "NDX",
@@ -2564,7 +2564,6 @@
    "symbol": "^NDX",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -2653,10 +2652,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    29487.7891,
     29373.3301,
     29722.3008,
     29621.8008,
@@ -2745,13 +2744,14 @@
     26454.1797,
     26691.3809,
     26852.4395,
-    25980.1191
+    25980.1191,
+    26312.8496
    ],
-   "last": 25980.1191,
-   "last_date": "2026-12-10",
-   "chg_1d": -872.3203,
-   "chg_1d_pct": -3.25,
-   "corr60": 0.56
+   "last": 26312.8496,
+   "last_date": "2026-12-11",
+   "chg_1d": 332.7305,
+   "chg_1d_pct": 1.28,
+   "corr60": 0.55
   },
   {
    "key": "SOX",
@@ -2761,7 +2761,6 @@
    "symbol": "^SOX",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -2850,10 +2849,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    12008.8799,
     12048.6904,
     12356.79,
     11993.8604,
@@ -2942,13 +2941,14 @@
     8991.8496,
     8933.8203,
     9228.1396,
-    8794.9502
+    8794.9502,
+    9167.8398
    ],
-   "last": 8794.9502,
-   "last_date": "2026-12-10",
-   "chg_1d": -433.1895,
-   "chg_1d_pct": -4.69,
-   "corr60": 0.53
+   "last": 9167.8398,
+   "last_date": "2026-12-11",
+   "chg_1d": 372.8896,
+   "chg_1d_pct": 4.24,
+   "corr60": 0.51
   },
   {
    "key": "KOSPI200",
@@ -3336,13 +3336,13 @@
     104.74,
     104.65,
     105.67,
-    105.244
+    105.51
    ],
-   "last": 105.244,
+   "last": 105.51,
    "last_date": "2026-12-11",
-   "chg_1d": -0.426,
-   "chg_1d_pct": -0.4,
-   "corr60": 0.02
+   "chg_1d": -0.16,
+   "chg_1d_pct": -0.15,
+   "corr60": 0.05
   },
   {
    "key": "USDJPY",
@@ -3533,13 +3533,13 @@
     160.332,
     160.734,
     161.094,
-    161.221
+    161.56
    ],
-   "last": 161.221,
+   "last": 161.56,
    "last_date": "2026-12-11",
-   "chg_1d": 0.127,
-   "chg_1d_pct": 0.08,
-   "corr60": 0.13
+   "chg_1d": 0.466,
+   "chg_1d_pct": 0.29,
+   "corr60": 0.09
   },
   {
    "key": "XAUUSD",
@@ -3730,12 +3730,12 @@
     3797.1001,
     3801.8,
     3745.8,
-    3716.8
+    3743.7
    ],
-   "last": 3716.8,
+   "last": 3743.7,
    "last_date": "2026-12-11",
-   "chg_1d": -29.0,
-   "chg_1d_pct": -0.77,
+   "chg_1d": -2.1001,
+   "chg_1d_pct": -0.06,
    "corr60": 0.29
   },
   {
@@ -3927,13 +3927,13 @@
     82.29,
     82.01,
     81.91,
-    78.62
+    77.2
    ],
-   "last": 78.62,
+   "last": 77.2,
    "last_date": "2026-12-11",
-   "chg_1d": -3.29,
-   "chg_1d_pct": -4.02,
-   "corr60": -0.12
+   "chg_1d": -4.71,
+   "chg_1d_pct": -5.75,
+   "corr60": -0.11
   },
   {
    "key": "BTC",
@@ -3943,7 +3943,6 @@
    "symbol": "BTC-USD",
    "kind": "price",
    "dates": [
-    "2026-09-13",
     "2026-09-14",
     "2026-09-15",
     "2026-09-16",
@@ -4032,10 +4031,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ],
    "values": [
-    76838.1562,
     78163.3828,
     75612.5078,
     76150.3203,
@@ -4124,12 +4123,13 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    46335.6016
+    46930.4453,
+    47670.5
    ],
-   "last": 46335.6016,
-   "last_date": "2026-12-11",
-   "chg_1d": -541.0273,
-   "chg_1d_pct": -1.15,
+   "last": 47670.5,
+   "last_date": "2026-12-12",
+   "chg_1d": 740.0547,
+   "chg_1d_pct": 1.58,
    "corr60": 0.26
   },
   {
@@ -4140,7 +4140,6 @@
    "symbol": "ETH-USD",
    "kind": "price",
    "dates": [
-    "2026-09-13",
     "2026-09-14",
     "2026-09-15",
     "2026-09-16",
@@ -4229,10 +4228,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ],
    "values": [
-    2477.0208,
     2514.407,
     2399.0869,
     2416.1199,
@@ -4321,13 +4320,14 @@
     1428.8314,
     1509.6072,
     1448.0616,
-    1434.23
+    1448.6273,
+    1464.01
    ],
-   "last": 1434.23,
-   "last_date": "2026-12-11",
-   "chg_1d": -13.8317,
-   "chg_1d_pct": -0.96,
-   "corr60": 0.33
+   "last": 1464.01,
+   "last_date": "2026-12-12",
+   "chg_1d": 15.3827,
+   "chg_1d_pct": 1.06,
+   "corr60": 0.32
   },
   {
    "key": "XBI",
@@ -4337,7 +4337,6 @@
    "symbol": "XBI",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -4426,10 +4425,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    153.01,
     154.5,
     157.37,
     158.03,
@@ -4518,12 +4517,13 @@
     161.6,
     157.57,
     160.52,
-    156.48
+    156.48,
+    156.33
    ],
-   "last": 156.48,
-   "last_date": "2026-12-10",
-   "chg_1d": -4.04,
-   "chg_1d_pct": -2.52,
+   "last": 156.33,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.15,
+   "chg_1d_pct": -0.1,
    "corr60": 0.78
   },
   {
@@ -4534,7 +4534,6 @@
    "symbol": "IBB",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -4623,10 +4622,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    191.7897,
     192.9596,
     197.6994,
     200.0092,
@@ -4715,13 +4714,14 @@
     226.25,
     224.46,
     225.33,
-    219.05
+    219.05,
+    218.49
    ],
-   "last": 219.05,
-   "last_date": "2026-12-10",
-   "chg_1d": -6.28,
-   "chg_1d_pct": -2.79,
-   "corr60": 0.73
+   "last": 218.49,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.56,
+   "chg_1d_pct": -0.26,
+   "corr60": 0.72
   },
   {
    "key": "RXRX",
@@ -4731,7 +4731,6 @@
    "symbol": "RXRX",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -4820,10 +4819,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    3.17,
     3.18,
     3.22,
     3.29,
@@ -4912,13 +4911,14 @@
     3.11,
     3.12,
     3.12,
-    2.835
+    2.835,
+    2.79
    ],
-   "last": 2.835,
-   "last_date": "2026-12-10",
-   "chg_1d": -0.285,
-   "chg_1d_pct": -9.13,
-   "corr60": 0.7
+   "last": 2.79,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.045,
+   "chg_1d_pct": -1.59,
+   "corr60": 0.68
   },
   {
    "key": "SDGR",
@@ -4928,7 +4928,6 @@
    "symbol": "SDGR",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -5017,10 +5016,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    16.4,
     17.81,
     18.16,
     18.77,
@@ -5109,84 +5108,85 @@
     24.51,
     24.39,
     23.66,
-    23.0
+    23.0,
+    22.65
    ],
-   "last": 23.0,
-   "last_date": "2026-12-10",
-   "chg_1d": -0.66,
-   "chg_1d_pct": -2.79,
-   "corr60": 0.71
+   "last": 22.65,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.35,
+   "chg_1d_pct": -1.52,
+   "corr60": 0.69
   }
  ],
  "forecast": {
-  "base_date": "2026-12-10",
-  "base_close": 10.62,
+  "base_date": "2026-12-11",
+  "base_close": 10.53,
   "technicals": [
    {
     "name": "Supertrend (10, 3)",
     "value": "7.91",
-    "signal": "상승 추세 · 7일째",
+    "signal": "상승 추세 · 8일째",
     "tone": "up",
     "desc": "ATR 기반 추세선. 종가가 선 위면 상승, 아래면 하락 추세"
    },
    {
     "name": "MACD (12, 26, 9)",
-    "value": "+0.179",
+    "value": "+0.146",
     "signal": "시그널 위 (강세)",
     "tone": "up",
     "desc": "MACD − 시그널 (히스토그램)"
    },
    {
     "name": "ADX (14)",
-    "value": "14.6",
+    "value": "14.3",
     "signal": "추세 약함 · +DI 우위",
     "tone": "flat",
     "desc": "25 이상이면 추세장, 방향은 +DI/−DI로 판단"
    },
    {
     "name": "볼린저밴드 (20, 2)",
-    "value": "%b 0.76",
+    "value": "%b 0.72",
     "signal": "밴드 중간",
     "tone": "flat",
-    "desc": "%b: 0=하단, 1=상단 · 밴드폭 52.1%"
+    "desc": "%b: 0=하단, 1=상단 · 밴드폭 52.8%"
    },
    {
     "name": "일목균형표",
     "value": "전환 10.20 / 기준 9.27",
-    "signal": "구름대 위 · 전환선>기준선",
-    "tone": "up",
+    "signal": "구름대 안 · 전환선>기준선",
+    "tone": "flat",
     "desc": "구름대(선행스팬 A·B) 대비 종가 위치"
    },
    {
     "name": "RSI (14)",
-    "value": "56.1",
+    "value": "55.3",
     "signal": "중립",
     "tone": "flat",
     "desc": "70 이상 과매수, 30 이하 과매도"
    }
   ],
   "pivots": {
-   "P": 10.67,
-   "R1": 10.9,
-   "R2": 11.18,
-   "S1": 10.39,
-   "S2": 10.16
+   "P": 10.59,
+   "R1": 10.95,
+   "R2": 11.37,
+   "S1": 10.17,
+   "S2": 9.81
   },
-  "atr": 0.97,
+  "atr": 0.96,
   "ranges": [
    {
     "key": "atr",
     "name": "ATR 밴드 (±1 ATR)",
     "kind": "실무",
     "q": [
-     9.69,
-     10.62,
-     11.64
+     9.61,
+     10.53,
+     11.53
     ],
     "q_ret": [
-     -9.15,
+     -9.1,
      0.0,
-     9.15
+     9.1
     ]
    },
    {
@@ -5194,30 +5194,30 @@
     "name": "GJR-GARCH(1,1)-t",
     "kind": "계량",
     "q": [
-     9.93,
-     10.61,
-     11.33
+     9.86,
+     10.52,
+     11.22
     ],
     "q_ret": [
-     -6.76,
+     -6.6,
      -0.13,
-     6.5
+     6.33
     ],
-    "sigma": 5.651
+    "sigma": 5.509
    },
    {
     "key": "chronos",
     "name": "Chronos-2",
     "kind": "파운데이션 모델",
     "q": [
-     9.77,
-     10.64,
-     11.62
+     9.71,
+     10.52,
+     11.41
     ],
     "q_ret": [
-     -8.38,
-     0.17,
-     9.01
+     -8.06,
+     -0.06,
+     8.06
     ]
    }
   ],
@@ -5225,49 +5225,49 @@
    {
     "key": "atr",
     "name": "ATR 밴드",
-    "coverage": 78.3,
-    "width": 18.51,
-    "mae": 6.127,
-    "mae_rw": 6.127,
+    "coverage": 80.0,
+    "width": 18.58,
+    "mae": 5.904,
+    "mae_rw": 5.904,
     "dir_hit": null,
     "n": 60
    },
    {
     "key": "garch",
     "name": "GJR-GARCH",
-    "coverage": 61.7,
-    "width": 14.71,
-    "mae": 6.141,
-    "mae_rw": 6.127,
-    "dir_hit": 46.7,
+    "coverage": 63.3,
+    "width": 14.72,
+    "mae": 5.912,
+    "mae_rw": 5.904,
+    "dir_hit": 48.3,
     "n": 60
    },
    {
     "key": "chronos",
     "name": "Chronos-2",
-    "coverage": 66.7,
-    "width": 15.21,
-    "mae": 6.126,
-    "mae_rw": 6.127,
+    "coverage": 68.3,
+    "width": 15.32,
+    "mae": 5.904,
+    "mae_rw": 5.904,
     "dir_hit": 53.3,
     "n": 60
    }
   ],
   "st_dir": 1,
-  "st_since": 7,
-  "history_days": 1254,
+  "st_since": 8,
+  "history_days": 1255,
   "bt_days": 60,
   "notes": [],
   "ensemble": {
    "q_ret": [
-    -7.57,
-    0.02,
-    7.75
+    -7.33,
+    -0.1,
+    7.2
    ],
    "q": [
-    9.85,
-    10.62,
-    11.48
+    9.79,
+    10.52,
+    11.32
    ],
    "from": [
     "GJR-GARCH(1,1)-t",
@@ -5275,54 +5275,53 @@
    ]
   },
   "direction": {
-   "p_up": 56.6,
+   "p_up": 61.1,
    "metrics": {
     "hit": 58.3,
-    "base_up": 53.3,
-    "naive_hit": 53.3,
-    "brier": 0.2468,
-    "brier_base": 0.2516,
+    "base_up": 51.7,
+    "naive_hit": 51.7,
+    "brier": 0.2463,
+    "brier_base": 0.251,
     "n": 60
    },
    "importance": [
     {
      "f": "VIX",
-     "v": 7.3
-    },
-    {
-     "f": "1일 수익률",
-     "v": 6.8
+     "v": 7.5
     },
     {
      "f": "전환/기준선",
-     "v": 6.8
-    },
-    {
-     "f": "VIX 변화",
-     "v": 6.3
+     "v": 7.2
     },
     {
      "f": "SOX 5일",
-     "v": 6.1
+     "v": 6.6
     },
     {
-     "f": "10년물 변화",
-     "v": 5.5
+     "f": "1일 수익률",
+     "v": 6.5
+    },
+    {
+     "f": "VIX 변화",
+     "v": 6.0
+    },
+    {
+     "f": "S&P 50일선 상회비율",
+     "v": 5.2
     },
     {
      "f": "달러인덱스 1일",
-     "v": 5.5
+     "v": 5.2
     },
     {
      "f": "ATR(%)",
-     "v": 5.3
+     "v": 5.2
     }
    ],
    "model": "LightGBM (기술지표 + 거시지표 28개 특징)"
   },
   "backtest": {
    "dates": [
-    "2026-09-17",
     "2026-09-18",
     "2026-09-21",
     "2026-09-22",
@@ -5381,10 +5380,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "actual": [
-    9.27,
     9.65,
     9.82,
     10.71,
@@ -5443,12 +5442,12 @@
     10.85,
     10.16,
     10.63,
-    10.62
+    10.62,
+    10.53
    ],
    "bands": {
     "atr": {
      "lo": [
-      7.51,
       8.65,
       9.03,
       9.2,
@@ -5507,10 +5506,10 @@
       10.22,
       9.91,
       9.21,
-      9.67
+      9.67,
+      9.69
      ],
      "hi": [
-      8.61,
       9.93,
       10.31,
       10.48,
@@ -5569,12 +5568,12 @@
       12.19,
       11.88,
       11.21,
-      11.69
+      11.69,
+      11.64
      ]
     },
     "garch": {
      "lo": [
-      7.54,
       8.46,
       8.89,
       9.11,
@@ -5605,7 +5604,7 @@
       8.82,
       9.71,
       10.82,
-      11.16,
+      11.15,
       10.3,
       8.93,
       9.28,
@@ -5633,13 +5632,13 @@
       10.39,
       10.13,
       9.49,
-      9.91
+      9.91,
+      9.93
      ],
      "hi": [
-      8.54,
       10.13,
       10.44,
-      10.54,
+      10.55,
       11.57,
       10.5,
       11.13,
@@ -5666,15 +5665,15 @@
       9.82,
       10.09,
       11.46,
-      12.99,
+      13.0,
       13.08,
       11.98,
       10.47,
       10.74,
       11.24,
       10.09,
-      10.97,
-      11.63,
+      10.98,
+      11.64,
       10.71,
       10.82,
       9.79,
@@ -5695,12 +5694,12 @@
       11.95,
       11.58,
       10.85,
-      11.36
+      11.36,
+      11.32
      ]
     },
     "chronos": {
      "lo": [
-      7.6,
       8.57,
       9.07,
       9.21,
@@ -5759,10 +5758,10 @@
       10.26,
       9.98,
       9.42,
-      9.76
+      9.76,
+      9.77
      ],
      "hi": [
-      8.48,
       9.86,
       10.3,
       10.45,
@@ -5821,7 +5820,8 @@
       12.33,
       11.92,
       11.02,
-      11.61
+      11.61,
+      11.62
      ]
     }
    }
@@ -5829,7 +5829,6 @@
   "leverage": [],
   "supertrend": {
    "dates": [
-    "2026-06-08",
     "2026-06-09",
     "2026-06-10",
     "2026-06-11",
@@ -5958,10 +5957,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "up": [
-    4.84,
     4.84,
     4.84,
     4.84,
@@ -6090,10 +6089,10 @@
     7.91,
     7.91,
     7.91,
+    7.91,
     7.91
    ],
    "down": [
-    null,
     null,
     null,
     null,
@@ -6222,38 +6221,62 @@
     null,
     null,
     null,
+    null,
     null
    ]
   },
   "log": [
    {
-    "base_date": "2026-12-10",
-    "base_close": 10.62,
+    "base_date": "2026-12-11",
+    "base_close": 10.53,
     "target_date": null,
     "actual": null,
     "atr": [
+     9.61,
+     11.53,
+     null
+    ],
+    "garch": [
+     9.86,
+     11.22,
+     null
+    ],
+    "chronos": [
+     9.71,
+     11.41,
+     null
+    ],
+    "p_up": 61.1,
+    "dir_hit": null
+   },
+   {
+    "base_date": "2026-12-10",
+    "base_close": 10.62,
+    "target_date": "2026-12-11",
+    "actual": 10.53,
+    "atr": [
      9.69,
      11.64,
-     null
+     true
     ],
     "garch": [
      9.93,
      11.33,
-     null
+     true
     ],
     "chronos": [
      9.77,
      11.62,
-     null
+     true
     ],
     "p_up": 56.6,
-    "dir_hit": null
+    "dir_hit": false
    }
   ]
  },
  "options": {
   "ticker": "ABSI",
-  "spot": 10.62,
+  "spot": 10.53,
   "band_pct": 30,
   "expiries": [
    {
@@ -6267,7 +6290,7 @@
      13.0
     ],
     "call_oi": [
-     1987.0,
+     1986.0,
      6653.0,
      12781.0,
      4917.0,
@@ -6283,18 +6306,18 @@
      333.0
     ],
     "call_vol": [
-     46.0,
-     4.0,
-     313.0,
-     123.0,
-     91.0,
-     13.0
+     5.0,
+     8.0,
+     2059.0,
+     76.0,
+     3397.0,
+     21.0
     ],
     "put_vol": [
-     700.0,
-     149.0,
-     530.0,
-     76.0,
+     243.0,
+     47.0,
+     716.0,
+     43.0,
      810.0,
      87.0
     ],
@@ -6314,12 +6337,12 @@
      null,
      null
     ],
-    "total_call_oi": 78603,
-    "total_put_oi": 33160,
-    "total_call_vol": 2207,
-    "total_put_vol": 3655,
-    "pcr_oi": 0.42,
-    "pcr_vol": 1.66,
+    "total_call_oi": 78643,
+    "total_put_oi": 36138,
+    "total_call_vol": 10335,
+    "total_put_vol": 3295,
+    "pcr_oi": 0.46,
+    "pcr_vol": 0.32,
     "max_pain": 7.0,
     "atm_strike": 11.0,
     "atm_iv": null,
@@ -6352,46 +6375,46 @@
      94.0
     ],
     "call_vol": [
-     21.0,
      1.0,
-     204.0,
-     52.0,
-     30.0,
-     1.0
+     5.0,
+     12.0,
+     62.0,
+     1072.0,
+     4.0
     ],
     "put_vol": [
-     695.0,
-     19.0,
-     334.0,
+     236.0,
+     14.0,
+     626.0,
      34.0,
      3.0,
      10.0
     ],
     "call_iv": [
-     null,
-     null,
-     null,
-     6.3,
-     25.0,
-     50.0
+     317.6,
+     328.9,
+     247.1,
+     248.8,
+     315.8,
+     283.6
     ],
     "put_iv": [
-     50.0,
-     25.0,
-     12.5,
-     null,
-     null,
-     null
+     312.5,
+     350.0,
+     275.0,
+     258.4,
+     303.9,
+     275.4
     ],
-    "total_call_oi": 21160,
-    "total_put_oi": 12403,
-    "total_call_vol": 873,
-    "total_put_vol": 1895,
-    "pcr_oi": 0.59,
-    "pcr_vol": 2.17,
+    "total_call_oi": 21195,
+    "total_put_oi": 14127,
+    "total_call_vol": 4977,
+    "total_put_vol": 1627,
+    "pcr_oi": 0.67,
+    "pcr_vol": 0.33,
     "max_pain": 10.0,
     "atm_strike": 11.0,
-    "atm_iv": 6.3,
+    "atm_iv": 253.6,
     "label": "2026-12-18"
    },
    {
@@ -6421,46 +6444,46 @@
      239.0
     ],
     "call_vol": [
-     22.0,
      1.0,
-     4.0,
-     62.0,
-     6.0,
-     1.0
+     1.0,
+     2002.0,
+     5.0,
+     56.0,
+     6.0
     ],
     "put_vol": [
-     2.0,
-     100.0,
-     109.0,
+     4.0,
+     3.0,
+     3.0,
      1.0,
      733.0,
      77.0
     ],
     "call_iv": [
-     null,
-     null,
-     null,
-     3.1,
-     12.5,
-     12.5
+     176.6,
+     219.1,
+     204.6,
+     210.7,
+     206.6,
+     212.7
     ],
     "put_iv": [
-     25.0,
-     12.5,
-     6.3,
-     null,
-     null,
-     null
+     200.2,
+     197.1,
+     202.9,
+     199.2,
+     193.6,
+     277.0
     ],
-    "total_call_oi": 30691,
-    "total_put_oi": 16950,
-    "total_call_vol": 652,
-    "total_put_vol": 1200,
-    "pcr_oi": 0.55,
-    "pcr_vol": 1.84,
+    "total_call_oi": 30697,
+    "total_put_oi": 18204,
+    "total_call_vol": 2589,
+    "total_put_vol": 1141,
+    "pcr_oi": 0.59,
+    "pcr_vol": 0.44,
     "max_pain": 7.0,
     "atm_strike": 11.0,
-    "atm_iv": 3.1,
+    "atm_iv": 205.0,
     "label": "2027-01-15"
    },
    {
@@ -6492,44 +6515,44 @@
     "call_vol": [
      2.0,
      1.0,
-     100.0,
+     40.0,
      2.0,
-     50.0,
+     2265.0,
      1.0
     ],
     "put_vol": [
      2.0,
      14.0,
      1.0,
-     41.0,
+     8.0,
      0.0,
      null
     ],
     "call_iv": [
-     null,
-     null,
-     null,
-     3.1,
-     6.3,
-     12.5
+     175.3,
+     166.2,
+     172.9,
+     157.5,
+     223.2,
+     164.1
     ],
     "put_iv": [
-     12.5,
-     12.5,
-     3.1,
-     null,
-     null,
+     157.8,
+     166.5,
+     150.9,
+     155.0,
+     156.1,
      null
     ],
     "total_call_oi": 3544,
     "total_put_oi": 737,
-    "total_call_vol": 505,
-    "total_put_vol": 90,
+    "total_call_vol": 2590,
+    "total_put_vol": 57,
     "pcr_oi": 0.21,
-    "pcr_vol": 0.18,
+    "pcr_vol": 0.02,
     "max_pain": 8.0,
     "atm_strike": 11.0,
-    "atm_iv": 3.1,
+    "atm_iv": 156.3,
     "label": "2027-02-19"
    },
    {
@@ -6543,7 +6566,7 @@
      13.0
     ],
     "call_oi": [
-     275.0,
+     274.0,
      124.0,
      119.0,
      307.0,
@@ -6575,22 +6598,22 @@
      null
     ],
     "call_iv": [
-     null,
-     null,
-     null,
-     1.6,
-     6.3,
-     6.3
+     151.4,
+     139.6,
+     148.4,
+     152.9,
+     138.7,
+     155.8
     ],
     "put_iv": [
-     12.5,
-     6.3,
-     3.1,
+     139.6,
+     134.5,
+     135.3,
      null,
      null,
      null
     ],
-    "total_call_oi": 4562,
+    "total_call_oi": 4561,
     "total_put_oi": 1587,
     "total_call_vol": 48,
     "total_put_vol": 109,
@@ -6598,7 +6621,7 @@
     "pcr_vol": 2.27,
     "max_pain": 10.0,
     "atm_strike": 11.0,
-    "atm_iv": 1.6,
+    "atm_iv": 152.9,
     "label": "2027-05-21"
    },
    {
@@ -6617,29 +6640,29 @@
     ],
     "call_vol": [
      1.0,
-     2.0
+     1.0
     ],
     "put_vol": [
      2.0,
      70.0
     ],
     "call_iv": [
-     null,
-     3.1
+     109.5,
+     116.9
     ],
     "put_iv": [
-     1.6,
-     null
+     99.6,
+     115.1
     ],
     "total_call_oi": 18075,
     "total_put_oi": 1239,
-    "total_call_vol": 36,
+    "total_call_vol": 43,
     "total_put_vol": 243,
     "pcr_oi": 0.07,
-    "pcr_vol": 6.75,
+    "pcr_vol": 5.65,
     "max_pain": 3.0,
     "atm_strike": 10.0,
-    "atm_iv": 1.6,
+    "atm_iv": 104.5,
     "label": "2028-01-21"
    },
    {
@@ -6665,22 +6688,22 @@
      4.0
     ],
     "call_iv": [
-     null,
-     3.1
+     98.2,
+     105.5
     ],
     "put_iv": [
-     103.7,
-     null
+     103.3,
+     85.5
     ],
     "total_call_oi": 571,
     "total_put_oi": 244,
-    "total_call_vol": 93,
+    "total_call_vol": 88,
     "total_put_vol": 118,
     "pcr_oi": 0.43,
-    "pcr_vol": 1.27,
+    "pcr_vol": 1.34,
     "max_pain": 7.0,
     "atm_strike": 10.0,
-    "atm_iv": 103.7,
+    "atm_iv": 100.8,
     "label": "2029-01-19"
    }
   ]
@@ -6694,19 +6717,7 @@
      "title": "Absci Corporation (ABSI) Stock Price, News, Quote & History",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6SXNidk9nR2ZLSENta0xjd2lBMFgzSHhtZ1dWVzhzd2o3OGhFdHFIMVRUZDk0WjRFcU96aXZfZFR6RmhtdTNGU2lpYlhHb3V0eEE?oc=5",
      "source": "Yahoo! Finance Canada",
-     "published": "2026-12-10T21:40:21+00:00"
-    },
-    {
-     "title": "Absci Announces Inducement Grant Under Nasdaq Listing Rule 5635(c)(4)",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUNhY1kyT1NReTF4MUhHLU1yQUpTbXplNl9YQm5iSHBQN2JNQldsRkVWTVBHS2lzbUVxMmM0bHZxT1J5M0NoX21nUGE3VlJiNTRocWNWRDh6cFdjaXh1b0JLSVl1WlVxeWtJdnV4bnlVWFNWM2s2RG1IOUk2d0ZuNVRNZHdBN3VVWm9pYlMzSThjMmc5aldMTHktZXplTzc4?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-04T21:05:00+00:00"
-    },
-    {
-     "title": "Absci (NASDAQ:ABSI) Stock Price Down 8.7% - Time to Sell?",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDZXUHhfcklTV1FqSS1WZ2hjVVh2ZkZNY2RRU1h4dDctX1lIN1NTajB2bWxJX1Jpa21Yd3ZNQThRekhwUXl5aTZVcXUxMUNRVW5JdTkyNTR2QTFhWERYZWJkQkczSEVJQTZtdjBLQkFYUmtGbDFyZHFpbHRMQlRJbVJ6RWpxeWp2NlRjdE94bnZfLTlPOWk5VWVqMHNUS0loSkJPNTVaQk5PY3p2SXlj?oc=5",
-     "source": "MarketBeat",
-     "published": "2026-12-07T18:12:32+00:00"
+     "published": "2026-12-12T01:45:45+00:00"
     },
     {
      "title": "Absci (ABSI) Could Be 30% Undervalued As AI Drug Discovery Buzz Builds",
@@ -6715,10 +6726,28 @@
      "published": "2026-12-09T23:18:37+00:00"
     },
     {
-     "title": "Absci granted Gerry Muhle an option for 395,400 shares as an inducement for joining as chief commercial officer.",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yOVJsZWhqOWdKZEthSGZPV2xJX1dJbnc2Z3FNQ1ZXMG9qNDhRQkVFNHF6SVZxaTFMdmxMcW5kcHY1NVZ3cE51dVVuSU0xbnJ5MktGa3pmMEMwOFd0cElUVVMzenhDMng5VVVWMWs2X05fYmh1a2V0WTJzbw?oc=5",
-     "source": "Pluang",
-     "published": "2026-12-04T21:27:56+00:00"
+     "title": "Oregon & S.W. Washington's Most Admired Companies in Healthcare",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGhrRjBkcEZ5YThQcFZPbGNpdXVxU2YydjlOXzdGUEs0aTdKVWV3aUlJVWg1X21PR0h0UGZweFRFdTVzRWZpTkFDSUhCN1Fzb095OXRnajFLTHBjdllpYzRqOUxNdEdZRXJSQktKNkhiS044ZG1UNkF4YlFYelpXX3VaSUV4QjBUdzl4N1pST2E3QTdCMl93bHRTbDhGTlE?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-10T21:35:00+00:00"
+    },
+    {
+     "title": "Absci Sees Unusually High Options Volume (NASDAQ:ABSI)",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYnV1MUNsYTVhQy1rT0VMX1dPVTUwaVNYa2p6NWxNQ3NWM0lwa3g0UUpXbUFkdjdEMEwyMlhtT3F0YU5sUjlraW9SX3dUUjVnRnVLOGExd2NwTkJGSVVhR1ZrbURGMEVQV3JrY0wzR3Iya01mVU9oV2NzUml4ZlBmWnNkNEk5aGU3TS1GMFh6TDlBTVZIRDJWbnU1dUVQX3VEMjdQWXRIYVIzWEZ1Rmc3U1h2bXo?oc=5",
+     "source": "MarketBeat",
+     "published": "2026-12-12T08:57:18+00:00"
+    },
+    {
+     "title": "Absci to present new AI research on programmable full-length IgG",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmFhRkY3WUtfcE5Hd2pwUHc1OVA3STRxNDdFU0daQmNLUk5vNTJhVWlWSGJCZGMzaXhxcmlyOElEZ1U5aVhfZ3VZNV9PajFUN0VyY283VV8yTEgweU1aRC1OWHpzM3M5bzlPbG1KWjV1QlI3bm12aFQzV284Tkw4YW5iTjVBRTQ?oc=5",
+     "source": "Traders Union",
+     "published": "2026-12-12T00:50:25+00:00"
+    },
+    {
+     "title": "William Blair initiated coverage on AbCellera Biologics",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmdoV3B6NWduVWE1YkVoaUlQQThud2ZvUy13dXZyNURMTzBtY256VVRxN1VCQWdkcld3YVVpTklsZjJOWHdaUUg5eU9ja00tTE9vRi10aWxsRjdVOWhEckhoVHBvSEVxUDZUV1ZTb1A1U2NxUlRHWnlwOWlyejdGR1ExUEtNdWl1OGt6NW00cmpTaUVhdHhqTHhjY1ZQaHc?oc=5",
+     "source": "Quantisnow",
+     "published": "2026-12-11T12:47:27+00:00"
     },
     {
      "title": "Absci (NASDAQ:ABSI) Shares Up 7.9% - What's Next?",
@@ -6727,22 +6756,10 @@
      "published": "2026-12-09T17:24:04+00:00"
     },
     {
-     "title": "BTIG Research Reaffirms Buy Rating for Absci (NASDAQ:ABSI)",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS0xObUVvSFlUdTlsaUcxcWx6bjFBN1Y1YzhzcjA0ZGtNdWJGdW5jWlE4dkJpa2F6YnI0dk9YbDdnQzlpLXIza09QOWQ4X1ZnRVRXbW55cnhNVEU5RkVLZE9oUjVlU1dEbHh4dHdrNmhoQl9UU2ZVX2RCZjJTaXRuT3VjN0g2c1BNNDYxY0xxMjJ6emM1SWI0WVJOeDJGVElhQk9jZWtEVjdwZVQ3ZG44dk02UHBHQkV2cFE?oc=5",
+     "title": "Absci (NASDAQ:ABSI) Stock Price Down 8.7% - Time to Sell?",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDZXUHhfcklTV1FqSS1WZ2hjVVh2ZkZNY2RRU1h4dDctX1lIN1NTajB2bWxJX1Jpa21Yd3ZNQThRekhwUXl5aTZVcXUxMUNRVW5JdTkyNTR2QTFhWERYZWJkQkczSEVJQTZtdjBLQkFYUmtGbDFyZHFpbHRMQlRJbVJ6RWpxeWp2NlRjdE94bnZfLTlPOWk5VWVqMHNUS0loSkJPNTVaQk5PY3p2SXlj?oc=5",
      "source": "MarketBeat",
-     "published": "2026-12-04T13:18:45+00:00"
-    },
-    {
-     "title": "Absci (NASDAQ:ABSI) Upgraded at Wall Street Zen",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPckwxZFNwTlJYSmpHWFBkVUIzM0VtZUFscjBUQk1xaFhkc184cEgyaWg4RXVkLVF4STlHSm1YRllVQm5UY0VjbG1zb3JkNDNPLTNWanl2MmgtNjRfc2c1eXB2eEFZNmlIeEctUzI0Z20yYkFoY0w0VkVJTWlmcVcyOUJMa3U2cm96c2UyYjlIQVBpeGpVMDRlMHU2ZGEtY2xQVTBmQjRGa2piN0E?oc=5",
-     "source": "MarketBeat",
-     "published": "2026-12-05T06:15:29+00:00"
-    },
-    {
-     "title": "Absci Grants Chief Commercial Officer 395,400-Share Option",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHlWX28zVENNbXcySmduc1l4RExOYUtEYU5ES0Z0elZnZjdOZU1BbTFOUGlGaVRKX1pOaEROREUtNmozUE8zSnZlWXNwTG1UaDFyeE1vc0NadGFmRGhKSHpUU2Z3XzBmM1dJZDlOUFEtUEEta09wLXVsckxJZklaUFRWNHlKMDMxM3NVLWE4ODNWa3NzRTBB?oc=5",
-     "source": "Wisevoter",
-     "published": "2026-12-04T21:38:00+00:00"
+     "published": "2026-12-07T18:12:32+00:00"
     }
    ]
   },
@@ -6754,128 +6771,7 @@
   {
    "q": "AI 신약개발",
    "lang": "ko",
-   "items": [
-    {
-     "title": "온코크로스, 에이프릴바이오와 이중표적 ADC 개발…AI 신약개발 사업 확대",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sak1KcmNrMFpwbGcySmRjN1dQSUdMWUJYb1FfZ3A5QktRT0Q5OV90STYyczBVZXRLMGQ0b0RNM2ZiTWl5TjFmMHUzdEd6amZyUzYxMXVyQ0dGTVpVY29TNFBMOVBPSVI1d0Y1V2hR?oc=5",
-     "source": "팜이데일리",
-     "published": "2026-12-11T01:57:46+00:00"
-    },
-    {
-     "title": "AI 신약 개발에 26개 연구사업 연계…‘K-문샷’ 협의회 출범",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LTkRHUjBQY2JDVVVENkZiZzdiWmIxZG5rTDBEU21Ca1Q0MEE5Q0J4SnpzWTNJdFF6QUJHYlYwMWduYmN3YTRUT0RNVk5QSDYzMWlrRG81QVBCbjg?oc=5",
-     "source": "KBS 뉴스",
-     "published": "2026-12-08T05:05:00+00:00"
-    },
-    {
-     "title": "AI 설계 신약 해외선 임상3상…국내 제약사 ‘전주기 지원’ 필요성 제기",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DSFVJWFlXZGJqUkZJX2VIOW4wUE90Qk5WWjhGTWh2MGpwQ0tRcm9RazFfWU95bzlDS21mUWFORS1RdFY5RlZhZ2kzNDc0aVBkU09tT002TlQ5bW40TTRHcWVCakpuc19iUjB3dEhmWjY?oc=5",
-     "source": "https://www.medicalworldnews.co.kr/",
-     "published": "2026-12-09T01:04:30+00:00"
-    },
-    {
-     "title": "\"AI 신약개발, 찾는 데서 '만드는 시대'로…글로벌 빅파마도 관심 커\"",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxZndtdWJPZ3hSQnVmRk8xMC1QcTc3LW5yQUlqeC1ON0FHaDc1c3FlSml6c0x2MXJNMVExYUlpWGJkMl9pRU83RWNTS2liOS1TN253YkM3WENZN1hENTk5V3Y4UURia3RUYUHSAW9BVV95cUxQTE1Nc0FKdHdHM2psaFZBY1RuRV9MMUJlY250MjF1a1RhYmZBWVRjbHR6VmtVelVkTno3SmduOXFCdm84dXBRa2d6ZzNZNDhZM0NvZXZ5WGxlbUd5N3doeUx4TWtsVUJ2WHVCVGpCZHc?oc=5",
-     "source": "머니투데이",
-     "published": "2026-12-07T06:08:07+00:00"
-    },
-    {
-     "title": "알지노믹스, 아론티어와 AI 기반 RNA 치료제 개발 MOU",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDWERjd3U3a2VkZ2RPamUyVXQ3eFplMWJMVWM4YjAtQ2tidHVramp6MEpoTUNLN1kxckR2R0J1bW10TkNveFVwMjJoeTYyNXYwUm5UUm9BamxFbmlHLTRmWjN0cjhJM0h1UHZv?oc=5",
-     "source": "히트뉴스",
-     "published": "2026-12-10T23:47:34+00:00"
-    },
-    {
-     "title": "서울대 연구팀, 'AI신약개발' 국제대회 1위 달성",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UeEMwcHV6MnJDZThoekVudmlCaktpMEZrdHA2WWFkaW1lZk9zRHFoZGFGeGpQc1hHd1NFc0cwWVUwQlJPbEtaNHFESkpPcE92VXZQNEozSlltOFdvVEwtWtIBeEFVX3lxTE1MSko4WE9TV0dSQWRYT1FhRlJSWFVldWxNMWZzZGZRQ3U0emlDV09yLUlmNXpEWlNNX0ljbW9VX3lQQ0kwT2YxbGJFc0NYMG5UTG9sNHR0TjVzN1hKNV9HNWMyLTl2a1RBc3YzWkMtaWI5czNJem5fbw?oc=5",
-     "source": "뉴시스",
-     "published": "2026-12-09T00:32:51+00:00"
-    },
-    {
-     "title": "내년 1월 JP모건 , '특허절벽 돌파구-AI 신약개발' 최대 화두",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wNEtBbWtBNjQ2WHY3MTZUb3ZiUTd4WnNKRW1GUl95MnJSZVJzLUR2bXdVUVBJMlJzY0wxOUxEYlUxNVlCbG5sbXI1elk0Vi1BTEF6SDdrSjFFbHpqWmRqWDQtWjdSdzZrOTlJ?oc=5",
-     "source": "메디파나뉴스",
-     "published": "2026-12-11T03:10:00+00:00"
-    },
-    {
-     "title": "신약개발 연구 데이터 뭉친다…정부, 26개 AI 연구사업 연계",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91d2xCd3RyUjJHY0taNDUtVXVKczBQaTlnNDhsS0tYQlY2UGFlMFYxcTdISkVlLVBmd0d4NWVEUGt5NXhUN0RBVWFFbGRqeWF3cVBsaUE2eG12RmgwaTdFTzluMnA?oc=5",
-     "source": "디지털데일리",
-     "published": "2026-12-08T05:00:00+00:00"
-    },
-    {
-     "title": "알지노믹스, 아론티어와 RNA 치료제 개발 협력…AI 설계 기술 적용",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tUGdtUElRS3R4SXczNThUTGJwSUJLUGE1c0laU0FsMW1XNm9HTUFYMHFRcXE3NUk0MmVxZjlpSkxCV2ppTnlGME02RkdEVXhkRF9Yb3ZYRUR2QQ?oc=5",
-     "source": "한국경제",
-     "published": "2026-12-10T23:28:38+00:00"
-    },
-    {
-     "title": "서울대, 세계 단백질 구조 예측 대회 2개 분야 석권…AI 신약 개발 기술 경쟁력 입증",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45OEw3MUhHZFlVWjlqSG5xdWxpYk82SFYyeEdHTkI1RlVVMkJLYmZJWkRxY0RvOXRkVXpZd2kxaVhMTE00TVcxemtnWTdDQk45Z2pjRlFGSFh4SDhwa2FmR1V6OHUyb1E?oc=5",
-     "source": "인공지능신문",
-     "published": "2026-12-07T04:18:06+00:00"
-    },
-    {
-     "title": "'K-문샷' AI 신약개발 본격 가동…사업 협의회 출범",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aWGsyVlBhRjJiRkJYM1BOaWFsSDl0X09jT3FBVnJlVFgtUVNnY1JNb0xJOFpWVERRRkdvbUxWMTlUZHY0ZlpIcjJpR3FlVHZFLXctVm9R?oc=5",
-     "source": "바이오북미디어",
-     "published": "2026-12-08T05:08:00+00:00"
-    },
-    {
-     "title": "K-문샷 AI 신약 미션 사업 협의회 출범…연구 역량 결집 본격화",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0SEdSQUotbXBFRF9lTHFLak90UEtKdGk4bGp5NkUzaERTb19JcTJUUmlRbnhqZWpidTUxb3FpX1RfOXZWMXRNZVlXQkdOZw?oc=5",
-     "source": "전자신문",
-     "published": "2026-12-08T05:24:01+00:00"
-    },
-    {
-     "title": "AI 신약개발 26개 사업 연계…내년 암 면역 AI·자율실험 거점 추진",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMOE1Ha2g3V012QXYyM3VseGl4WTdOUUVJY2x1cHNabURTcVFzZTNHYzNUZzZZT29tdG10RURqd253YXZvYm51YnNmaUFyTk9JeW14dFZmeHlOdDNNNC1mcg?oc=5",
-     "source": "아시아경제",
-     "published": "2026-12-08T05:00:00+00:00"
-    },
-    {
-     "title": "[모닝 리포트] \"쓰리빌리언, 미국 시장 진출·AI 신약 개발로 성장동력 다변화\"",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xWFY5Ql9RMU94UnBOTmpNWDl4c0c2eWRfQXNSS3RGbHg2SWJBanRKM1lOcF9PMkE1WWpvdWppX19NN2hvNEFnd2VzNkpHVXpVNGFRclR0RlMyVHpk?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-10T23:32:00+00:00"
-    },
-    {
-     "title": "AI 신약개발, GPU 확보만큼 운영도 중요하다…아크릴이 제시한 연산 인프라 전략",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12bXBwT1JSUjB1VkdXM1R0T05YUi1jdV9tUXQ5OTdNTHpEXzBBeVlPZlctTjMtcGdJVUN1Vnk3b2diWHNReUFwVDdROWwwYXBoQ0FBWW9MM1VPYjJjWlRYX0J5N0pobmFvWTd1Q2JHdw?oc=5",
-     "source": "약업신문",
-     "published": "2026-12-09T05:46:00+00:00"
-    },
-    {
-     "title": "AI가 신약을 설계해도…빅파마가 기초과학에 주목하는 이유",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05UHFVYkZoblVWN2w1YWlLSnBBSU1WQUYtbkp0UUtacFZBQTFzbEtpVEd3ZkFZNVhTT0F5bFF2dHdtSEV3ZVlMajhBX2g1Ni1NbnluQ1dFRkRrZXV4cFRSZU9oUUotU01UQUxn?oc=5",
-     "source": "메디파나뉴스",
-     "published": "2026-12-10T02:50:00+00:00"
-    },
-    {
-     "title": "오믹인사이트 \"AI 신약개발, 승부처는 데이터…공간생물학으로 노화 신약 도전\"",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uc3BQZWh5bkV6ODJQSEJNc0ZIM0FwV0lCMWVqelItOHd6RHMzT003QzNHYjlCNDVIOVRFcElsclhiQWRqVUE4UGFlTkZWeElyZEd0RURlR05WS2E0dkk3UVkzTG1oUkZPQWfSAW9BVV95cUxQV3Y5dllCQ01hZlBzaWRndVlocG5KWWhmcWI3YmFqSkJDNzJNZEtiWmJQTVFtZlZ5ZzlLM2RvX21SYV80ckJnbDRRTzZ1czZBbG1Tb05uS3Q2WmhBYm1lcU1CdmJjZGhwUnQ4WnFWSjQ?oc=5",
-     "source": "머니투데이",
-     "published": "2026-12-08T05:50:50+00:00"
-    },
-    {
-     "title": "AI로 혁신신약 개발 앞당긴다…'K-문샷' 26개 연구사업 역량 결집",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YVFdkMHQycWFoa1FqQ1FISjdOWm9vTEwwNmhERlptMFA1NFI3RldZXzRvTkN5TlU2X3ZmS1J2RUNWbUw0blBiZ1NhcmJld0pqX0h0V3BUNU93UjFLSU01VdIBeEFVX3lxTE5yS2VJMjlneHB2c18wZ2xZcFhFbmpNLVJIQ0lWNFB5dDg3eHJyUXJUZ2pTNEpNTWVzTGFmRER5QlJQWlNLTHRvQzg0SGdGYWo3RTY2RXZVM1NqQkltTkNsTTFWa1FhRlhkcUlCbXc2c05RaGkwRlFkMA?oc=5",
-     "source": "뉴시스",
-     "published": "2026-12-08T05:00:00+00:00"
-    },
-    {
-     "title": "서울대 연구진, AI 신약개발 국제대회 두 분야 세계 1위",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KRnp5aDd2ajMxT1NPY1VFUmFxNVVRaXJDajlENU91SzduNF9PUzZjdTgtOGxOVm9lbHlQeGtUX3l5RnNOZzF2cTZ4TWoyeXkwcTJySWtWVUxwOHVMNmhtTQ?oc=5",
-     "source": "아시아경제",
-     "published": "2026-12-08T23:30:17+00:00"
-    },
-    {
-     "title": "오믹인사이트, AI·공간생물학 기술로 노화 신약개발 나선다",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUWhxLU9mYUJuUXk5QkRhRUN5WkxUalA2VUZkU3FvN082ZEhRMHdBc2VSRVdnTWJ3UGk1WmplWG9VOTNXVW1kaTVlQ1N4Ym9sWG4zM201cGNJUQ?oc=5",
-     "source": "한국경제",
-     "published": "2026-12-07T01:24:23+00:00"
-    }
-   ]
+   "items": []
   }
  ],
  "short": {
@@ -6941,7 +6837,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "ratio": [
       70.47,
@@ -7001,7 +6898,8 @@
       65.61,
       54.52,
       56.57,
-      58.23
+      58.23,
+      52.13
      ],
      "short": [
       996570,
@@ -7061,7 +6959,8 @@
       962783,
       710740,
       682823,
-      642976
+      642976,
+      693476
      ],
      "total": [
       1414210,
@@ -7121,7 +7020,8 @@
       1467533,
       1303637,
       1207033,
-      1104155
+      1104155,
+      1330327
      ]
     },
     "interest": [
@@ -7162,13 +7062,13 @@
    "name": "시세 (Yahoo)",
    "level": "ok",
    "detail": "ABSI 종가",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "경제지표 (Yahoo)",
    "level": "ok",
    "detail": "19/19개",
-   "last": "2026-12-11"
+   "last": "2026-12-12"
   },
   {
    "name": "경제지표 (FRED)",
@@ -7180,19 +7080,19 @@
    "name": "파생지표",
    "level": "ok",
    "detail": "1/1개",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "주식 풋콜비율 (CBOE)",
    "level": "ok",
    "detail": "1/1개",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "S&P500 시장폭 (자체계산)",
    "level": "ok",
    "detail": "2/2개",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "옵션 (Yahoo)",
@@ -7204,7 +7104,7 @@
    "name": "공매도 일별 (FINRA)",
    "level": "ok",
    "detail": "일별 공매도 거래 비율",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "공매도 잔고 (Yahoo)",
@@ -7216,35 +7116,14 @@
    "name": "예측 모델",
    "level": "ok",
    "detail": "범위: ATR 밴드 (±1 ATR), GJR-GARCH(1,1)-t, Chronos-2 · 방향 확률",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "뉴스 (Google News)",
    "level": "ok",
-   "detail": "기본 키워드 3개 · 29건",
+   "detail": "기본 키워드 3개 · 8건",
    "last": null
   }
  ],
- "events": [
-  {
-   "tone": "down",
-   "text": "VIX/VIX3M 1.02: 변동성 기간구조 역전",
-   "cat": "거시"
-  },
-  {
-   "tone": "flat",
-   "text": "S&P500 50일선 상회 비율(%) 급변 -16.02 (평소의 4.1배)",
-   "cat": "거시"
-  },
-  {
-   "tone": "flat",
-   "text": "VIX3M 급변 +3.75 (평소의 2.7배)",
-   "cat": "거시"
-  },
-  {
-   "tone": "flat",
-   "text": "S&P 500 급변 -2.91% (평소의 2.7배)",
-   "cat": "거시"
-  }
- ]
+ "events": []
 }

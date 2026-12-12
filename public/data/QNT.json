@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11 17:04 KST",
+ "generated_at": "2026-12-12 21:32 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -16,25 +16,25 @@
  },
  "outlook": {
   "earnings_date": "2027-03-24",
-  "listed_days": 132,
-  "price": 51.75,
-  "ma20": 39.46,
-  "ma50": 38.77,
+  "listed_days": 133,
+  "price": 50.62,
+  "ma20": 40.12,
+  "ma50": 38.85,
   "ma200": null,
-  "rsi14": 62.9,
-  "vol20_ann_pct": 147.6,
+  "rsi14": 61.1,
+  "vol20_ann_pct": 144.3,
   "high52": 83.17,
   "low52": 27.74,
-  "pos52_pct": 43.0,
-  "ret_1m_pct": 20.3,
-  "ret_3m_pct": 5.5,
+  "pos52_pct": 41.0,
+  "ret_1m_pct": 24.8,
+  "ret_3m_pct": 3.1,
   "analyst": {
    "target_mean": 71.15,
    "target_high": 155.0,
    "target_low": 50.0,
    "n": 13,
    "recommendation": "strong_buy",
-   "upside_pct": 37.5
+   "upside_pct": 40.6
   },
   "signals": [
    {
@@ -43,16 +43,15 @@
    },
    {
     "tone": "flat",
-    "text": "RSI 63: 중립 구간"
+    "text": "RSI 61: 중립 구간"
    },
    {
     "tone": "up",
-    "text": "애널리스트 평균 목표가 71.15 (현재가 대비 +37.5%, 13명, 의견: strong_buy)"
+    "text": "애널리스트 평균 목표가 71.15 (현재가 대비 +40.6%, 13명, 의견: strong_buy)"
    }
   ],
   "history": {
    "dates": [
-    "2026-06-08",
     "2026-06-09",
     "2026-06-10",
     "2026-06-11",
@@ -181,10 +180,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "close": [
-    58.4,
     54.94,
     51.4,
     56.49,
@@ -313,10 +312,10 @@
     50.47,
     51.96,
     54.97,
-    51.75
+    51.75,
+    50.62
    ],
    "ma20": [
-    null,
     null,
     null,
     null,
@@ -445,10 +444,10 @@
     37.7,
     38.3,
     38.9,
-    39.46
+    39.46,
+    40.12
    ],
    "ma50": [
-    null,
     null,
     null,
     null,
@@ -577,7 +576,8 @@
     38.52,
     38.58,
     38.7,
-    38.77
+    38.77,
+    38.85
    ]
   }
  },
@@ -590,7 +590,6 @@
    "symbol": "^TNX",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -679,10 +678,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    4.617,
     4.67,
     4.66,
     4.699,
@@ -771,13 +770,14 @@
     5.004,
     5.004,
     4.937,
-    4.929
+    4.929,
+    4.883
    ],
-   "last": 4.929,
-   "last_date": "2026-12-10",
-   "chg_1d": -0.008,
-   "chg_1d_pct": -0.16,
-   "corr60": 0.14
+   "last": 4.883,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.046,
+   "chg_1d_pct": -0.93,
+   "corr60": 0.16
   },
   {
    "key": "US30Y",
@@ -787,7 +787,6 @@
    "symbol": "^TYX",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -876,10 +875,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    5.174,
     5.213,
     5.211,
     5.243,
@@ -968,13 +967,14 @@
     5.366,
     5.367,
     5.312,
-    5.303
+    5.303,
+    5.267
    ],
-   "last": 5.303,
-   "last_date": "2026-12-10",
-   "chg_1d": -0.009,
-   "chg_1d_pct": -0.17,
-   "corr60": 0.08
+   "last": 5.267,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.036,
+   "chg_1d_pct": -0.68,
+   "corr60": 0.1
   },
   {
    "key": "MOVE",
@@ -984,7 +984,6 @@
    "symbol": "^MOVE",
    "kind": "level",
    "dates": [
-    "2026-08-03",
     "2026-08-04",
     "2026-08-05",
     "2026-08-06",
@@ -1073,10 +1072,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    80.48,
     77.56,
     73.58,
     76.12,
@@ -1165,12 +1164,13 @@
     94.25,
     93.51,
     88.74,
-    86.09
+    86.09,
+    87.59
    ],
-   "last": 86.09,
-   "last_date": "2026-12-10",
-   "chg_1d": -2.65,
-   "chg_1d_pct": -2.99,
+   "last": 87.59,
+   "last_date": "2026-12-11",
+   "chg_1d": 1.5,
+   "chg_1d_pct": 1.74,
    "corr60": -0.24
   },
   {
@@ -1181,7 +1181,6 @@
    "symbol": "^VIX",
    "kind": "level",
    "dates": [
-    "2026-08-07",
     "2026-08-10",
     "2026-08-11",
     "2026-08-12",
@@ -1270,10 +1269,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    14.9,
     15.46,
     15.28,
     14.55,
@@ -1362,13 +1361,14 @@
     23.26,
     21.83,
     20.73,
-    26.23
+    26.23,
+    23.25
    ],
-   "last": 26.23,
-   "last_date": "2026-12-10",
-   "chg_1d": 5.5,
-   "chg_1d_pct": 26.53,
-   "corr60": -0.45
+   "last": 23.25,
+   "last_date": "2026-12-11",
+   "chg_1d": -2.98,
+   "chg_1d_pct": -11.36,
+   "corr60": -0.44
   },
   {
    "key": "VIX3M",
@@ -1378,7 +1378,6 @@
    "symbol": "^VIX3M",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -1467,10 +1466,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    18.95,
     18.69,
     18.72,
     18.98,
@@ -1559,13 +1558,14 @@
     23.8,
     22.82,
     22.08,
-    25.83
+    25.83,
+    24.22
    ],
-   "last": 25.83,
-   "last_date": "2026-12-10",
-   "chg_1d": 3.75,
-   "chg_1d_pct": 16.98,
-   "corr60": -0.45
+   "last": 24.22,
+   "last_date": "2026-12-11",
+   "chg_1d": -1.61,
+   "chg_1d_pct": -6.23,
+   "corr60": -0.43
   },
   {
    "key": "VIXTS",
@@ -1575,7 +1575,6 @@
    "symbol": "",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -1664,10 +1663,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    0.8343,
     0.8106,
     0.7959,
     0.8145,
@@ -1756,13 +1755,14 @@
     0.9773,
     0.9566,
     0.9389,
-    1.0155
+    1.0155,
+    0.96
    ],
-   "last": 1.0155,
-   "last_date": "2026-12-10",
-   "chg_1d": 0.0766,
-   "chg_1d_pct": 8.16,
-   "corr60": -0.47
+   "last": 0.96,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.0555,
+   "chg_1d_pct": -5.47,
+   "corr60": -0.45
   },
   {
    "key": "PCCE",
@@ -1772,7 +1772,6 @@
    "symbol": "",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -1861,10 +1860,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    0.6,
     0.57,
     0.54,
     0.61,
@@ -1953,13 +1952,14 @@
     0.6,
     0.61,
     0.62,
-    0.63
+    0.63,
+    0.58
    ],
-   "last": 0.63,
-   "last_date": "2026-12-10",
-   "chg_1d": 0.01,
-   "chg_1d_pct": 1.61,
-   "corr60": -0.39
+   "last": 0.58,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.05,
+   "chg_1d_pct": -7.94,
+   "corr60": -0.38
   },
   {
    "key": "S5TH",
@@ -1969,7 +1969,6 @@
    "symbol": "",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -2058,10 +2057,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    72.3447,
     71.9439,
     73.9479,
     73.3467,
@@ -2150,12 +2149,13 @@
     60.2,
     59.6,
     58.8,
-    53.4
+    53.4,
+    51.0
    ],
-   "last": 53.4,
-   "last_date": "2026-12-10",
-   "chg_1d": -5.4,
-   "chg_1d_pct": -9.18,
+   "last": 51.0,
+   "last_date": "2026-12-11",
+   "chg_1d": -2.4,
+   "chg_1d_pct": -4.49,
    "corr60": 0.26
   },
   {
@@ -2166,7 +2166,6 @@
    "symbol": "",
    "kind": "level",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -2255,10 +2254,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    67.8,
     64.8703,
     66.4671,
     66.0679,
@@ -2347,12 +2346,13 @@
     61.753,
     60.9562,
     58.7649,
-    42.7435
+    42.7435,
+    41.7495
    ],
-   "last": 42.7435,
-   "last_date": "2026-12-10",
-   "chg_1d": -16.0214,
-   "chg_1d_pct": -27.26,
+   "last": 41.7495,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.994,
+   "chg_1d_pct": -2.33,
    "corr60": 0.29
   },
   {
@@ -2363,7 +2363,6 @@
    "symbol": "^GSPC",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -2452,10 +2451,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    7723.5498,
     7709.96,
     7757.6401,
     7753.1099,
@@ -2544,13 +2543,14 @@
     7222.54,
     7257.0801,
     7258.0698,
-    7046.5698
+    7046.5698,
+    7066.1699
    ],
-   "last": 7046.5698,
-   "last_date": "2026-12-10",
-   "chg_1d": -211.5,
-   "chg_1d_pct": -2.91,
-   "corr60": 0.43
+   "last": 7066.1699,
+   "last_date": "2026-12-11",
+   "chg_1d": 19.6001,
+   "chg_1d_pct": 0.28,
+   "corr60": 0.42
   },
   {
    "key": "NDX",
@@ -2560,7 +2560,6 @@
    "symbol": "^NDX",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -2649,10 +2648,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    29487.7891,
     29373.3301,
     29722.3008,
     29621.8008,
@@ -2741,13 +2740,14 @@
     26454.1797,
     26691.3809,
     26852.4395,
-    25980.1191
+    25980.1191,
+    26312.8496
    ],
-   "last": 25980.1191,
-   "last_date": "2026-12-10",
-   "chg_1d": -872.3203,
-   "chg_1d_pct": -3.25,
-   "corr60": 0.48
+   "last": 26312.8496,
+   "last_date": "2026-12-11",
+   "chg_1d": 332.7305,
+   "chg_1d_pct": 1.28,
+   "corr60": 0.47
   },
   {
    "key": "SOX",
@@ -2757,7 +2757,6 @@
    "symbol": "^SOX",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -2846,10 +2845,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    12008.8799,
     12048.6904,
     12356.79,
     11993.8604,
@@ -2938,13 +2937,14 @@
     8991.8496,
     8933.8203,
     9228.1396,
-    8794.9502
+    8794.9502,
+    9167.8398
    ],
-   "last": 8794.9502,
-   "last_date": "2026-12-10",
-   "chg_1d": -433.1895,
-   "chg_1d_pct": -4.69,
-   "corr60": 0.5
+   "last": 9167.8398,
+   "last_date": "2026-12-11",
+   "chg_1d": 372.8896,
+   "chg_1d_pct": 4.24,
+   "corr60": 0.49
   },
   {
    "key": "KOSPI200",
@@ -3332,13 +3332,13 @@
     104.74,
     104.65,
     105.67,
-    105.244
+    105.51
    ],
-   "last": 105.244,
+   "last": 105.51,
    "last_date": "2026-12-11",
-   "chg_1d": -0.426,
-   "chg_1d_pct": -0.4,
-   "corr60": 0.09
+   "chg_1d": -0.16,
+   "chg_1d_pct": -0.15,
+   "corr60": 0.1
   },
   {
    "key": "USDJPY",
@@ -3529,13 +3529,13 @@
     160.332,
     160.734,
     161.094,
-    161.221
+    161.56
    ],
-   "last": 161.221,
+   "last": 161.56,
    "last_date": "2026-12-11",
-   "chg_1d": 0.127,
-   "chg_1d_pct": 0.08,
-   "corr60": -0.1
+   "chg_1d": 0.466,
+   "chg_1d_pct": 0.29,
+   "corr60": -0.12
   },
   {
    "key": "XAUUSD",
@@ -3726,12 +3726,12 @@
     3797.1001,
     3801.8,
     3745.8,
-    3716.8
+    3743.7
    ],
-   "last": 3716.8,
+   "last": 3743.7,
    "last_date": "2026-12-11",
-   "chg_1d": -29.0,
-   "chg_1d_pct": -0.77,
+   "chg_1d": -2.1001,
+   "chg_1d_pct": -0.06,
    "corr60": 0.35
   },
   {
@@ -3923,13 +3923,13 @@
     82.29,
     82.01,
     81.91,
-    78.62
+    77.2
    ],
-   "last": 78.62,
+   "last": 77.2,
    "last_date": "2026-12-11",
-   "chg_1d": -3.29,
-   "chg_1d_pct": -4.02,
-   "corr60": -0.12
+   "chg_1d": -4.71,
+   "chg_1d_pct": -5.75,
+   "corr60": -0.1
   },
   {
    "key": "BTC",
@@ -3939,7 +3939,6 @@
    "symbol": "BTC-USD",
    "kind": "price",
    "dates": [
-    "2026-09-13",
     "2026-09-14",
     "2026-09-15",
     "2026-09-16",
@@ -4028,10 +4027,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ],
    "values": [
-    76838.1562,
     78163.3828,
     75612.5078,
     76150.3203,
@@ -4120,13 +4119,14 @@
     47297.5195,
     50420.1289,
     46876.6289,
-    46335.6016
+    46930.4453,
+    47670.5
    ],
-   "last": 46335.6016,
-   "last_date": "2026-12-11",
-   "chg_1d": -541.0273,
-   "chg_1d_pct": -1.15,
-   "corr60": 0.08
+   "last": 47670.5,
+   "last_date": "2026-12-12",
+   "chg_1d": 740.0547,
+   "chg_1d_pct": 1.58,
+   "corr60": 0.07
   },
   {
    "key": "ETH",
@@ -4136,7 +4136,6 @@
    "symbol": "ETH-USD",
    "kind": "price",
    "dates": [
-    "2026-09-13",
     "2026-09-14",
     "2026-09-15",
     "2026-09-16",
@@ -4225,10 +4224,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
    ],
    "values": [
-    2477.0208,
     2514.407,
     2399.0869,
     2416.1199,
@@ -4317,13 +4316,14 @@
     1428.8314,
     1509.6072,
     1448.0616,
-    1434.23
+    1448.6273,
+    1464.01
    ],
-   "last": 1434.23,
-   "last_date": "2026-12-11",
-   "chg_1d": -13.8317,
-   "chg_1d_pct": -0.96,
-   "corr60": 0.24
+   "last": 1464.01,
+   "last_date": "2026-12-12",
+   "chg_1d": 15.3827,
+   "chg_1d_pct": 1.06,
+   "corr60": 0.23
   },
   {
    "key": "IONQ",
@@ -4333,7 +4333,6 @@
    "symbol": "IONQ",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -4422,10 +4421,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    39.93,
     39.72,
     44.43,
     42.53,
@@ -4514,12 +4513,13 @@
     31.21,
     31.05,
     32.17,
-    30.02
+    30.02,
+    29.0
    ],
-   "last": 30.02,
-   "last_date": "2026-12-10",
-   "chg_1d": -2.15,
-   "chg_1d_pct": -6.68,
+   "last": 29.0,
+   "last_date": "2026-12-11",
+   "chg_1d": -1.02,
+   "chg_1d_pct": -3.4,
    "corr60": 0.85
   },
   {
@@ -4530,7 +4530,6 @@
    "symbol": "RGTI",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -4619,10 +4618,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    16.78,
     16.53,
     17.94,
     17.65,
@@ -4711,12 +4710,13 @@
     10.88,
     10.94,
     11.3,
-    10.66
+    10.66,
+    10.27
    ],
-   "last": 10.66,
-   "last_date": "2026-12-10",
-   "chg_1d": -0.64,
-   "chg_1d_pct": -5.66,
+   "last": 10.27,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.39,
+   "chg_1d_pct": -3.66,
    "corr60": 0.8
   },
   {
@@ -4727,7 +4727,6 @@
    "symbol": "QBTS",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -4816,10 +4815,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    21.39,
     19.405,
     20.76,
     20.19,
@@ -4908,12 +4907,13 @@
     9.86,
     9.72,
     9.97,
-    9.24
+    9.24,
+    8.64
    ],
-   "last": 9.24,
-   "last_date": "2026-12-10",
-   "chg_1d": -0.73,
-   "chg_1d_pct": -7.32,
+   "last": 8.64,
+   "last_date": "2026-12-11",
+   "chg_1d": -0.6,
+   "chg_1d_pct": -6.49,
    "corr60": 0.78
   },
   {
@@ -4924,7 +4924,6 @@
    "symbol": "HON",
    "kind": "price",
    "dates": [
-    "2026-08-05",
     "2026-08-06",
     "2026-08-07",
     "2026-08-10",
@@ -5013,10 +5012,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "values": [
-    246.6028,
     239.2679,
     244.7045,
     241.4445,
@@ -5105,84 +5104,85 @@
     230.25,
     231.7,
     235.83,
-    227.16
+    227.16,
+    227.76
    ],
-   "last": 227.16,
-   "last_date": "2026-12-10",
-   "chg_1d": -8.67,
-   "chg_1d_pct": -3.68,
+   "last": 227.76,
+   "last_date": "2026-12-11",
+   "chg_1d": 0.6,
+   "chg_1d_pct": 0.26,
    "corr60": 0.45
   }
  ],
  "forecast": {
-  "base_date": "2026-12-10",
-  "base_close": 51.75,
+  "base_date": "2026-12-11",
+  "base_close": 50.62,
   "technicals": [
    {
     "name": "Supertrend (10, 3)",
     "value": "40.45",
-    "signal": "상승 추세 · 8일째",
+    "signal": "상승 추세 · 9일째",
     "tone": "up",
     "desc": "ATR 기반 추세선. 종가가 선 위면 상승, 아래면 하락 추세"
    },
    {
     "name": "MACD (12, 26, 9)",
-    "value": "+2.184",
+    "value": "+1.756",
     "signal": "시그널 위 (강세)",
     "tone": "up",
     "desc": "MACD − 시그널 (히스토그램)"
    },
    {
     "name": "ADX (14)",
-    "value": "26.8",
+    "value": "27.1",
     "signal": "추세 강함 · +DI 우위",
     "tone": "up",
     "desc": "25 이상이면 추세장, 방향은 +DI/−DI로 판단"
    },
    {
     "name": "볼린저밴드 (20, 2)",
-    "value": "%b 0.81",
-    "signal": "상단 근접",
+    "value": "%b 0.76",
+    "signal": "밴드 중간",
     "tone": "flat",
-    "desc": "%b: 0=하단, 1=상단 · 밴드폭 99.2%"
+    "desc": "%b: 0=하단, 1=상단 · 밴드폭 100.5%"
    },
    {
     "name": "일목균형표",
-    "value": "전환 48.32 / 기준 44.86",
+    "value": "전환 49.98 / 기준 44.86",
     "signal": "구름대 위 · 전환선>기준선",
     "tone": "up",
     "desc": "구름대(선행스팬 A·B) 대비 종가 위치"
    },
    {
     "name": "RSI (14)",
-    "value": "62.9",
+    "value": "61.1",
     "signal": "중립",
     "tone": "flat",
     "desc": "70 이상 과매수, 30 이하 과매도"
    }
   ],
   "pivots": {
-   "P": 53.13,
-   "R1": 54.59,
-   "R2": 57.42,
-   "S1": 50.3,
-   "S2": 48.84
+   "P": 50.26,
+   "R1": 52.75,
+   "R2": 54.87,
+   "S1": 48.14,
+   "S2": 45.65
   },
-  "atr": 5.2,
+  "atr": 5.16,
   "ranges": [
    {
     "key": "atr",
     "name": "ATR 밴드 (±1 ATR)",
     "kind": "실무",
     "q": [
-     46.81,
-     51.75,
-     57.22
+     45.72,
+     50.62,
+     56.05
     ],
     "q_ret": [
-     -10.04,
+     -10.18,
      0.0,
-     10.04
+     10.18
     ]
    },
    {
@@ -5190,14 +5190,14 @@
     "name": "Chronos-2",
     "kind": "파운데이션 모델",
     "q": [
-     49.7,
-     54.51,
-     61.18
+     47.88,
+     52.44,
+     58.67
     ],
     "q_ret": [
-     -4.04,
-     5.19,
-     16.74
+     -5.56,
+     3.53,
+     14.75
     ]
    }
   ],
@@ -5205,42 +5205,42 @@
    {
     "key": "atr",
     "name": "ATR 밴드",
-    "coverage": 78.8,
-    "width": 17.78,
-    "mae": 5.951,
-    "mae_rw": 5.951,
+    "coverage": 79.2,
+    "width": 17.82,
+    "mae": 5.88,
+    "mae_rw": 5.88,
     "dir_hit": null,
-    "n": 52
+    "n": 53
    },
    {
     "key": "chronos",
     "name": "Chronos-2",
-    "coverage": 73.1,
-    "width": 16.18,
-    "mae": 5.937,
-    "mae_rw": 5.951,
-    "dir_hit": 69.2,
-    "n": 52
+    "coverage": 73.6,
+    "width": 16.27,
+    "mae": 5.965,
+    "mae_rw": 5.88,
+    "dir_hit": 67.9,
+    "n": 53
    }
   ],
   "st_dir": 1,
-  "st_since": 8,
-  "history_days": 132,
-  "bt_days": 52,
+  "st_since": 9,
+  "history_days": 133,
+  "bt_days": 53,
   "notes": [
-   "GJR-GARCH 생략: 상장 이력 132거래일 < 200일",
-   "방향 확률(LightGBM) 생략: 학습 표본 부족 (상장 이력 132거래일)"
+   "GJR-GARCH 생략: 상장 이력 133거래일 < 200일",
+   "방향 확률(LightGBM) 생략: 학습 표본 부족 (상장 이력 133거래일)"
   ],
   "ensemble": {
    "q_ret": [
-    -4.04,
-    5.19,
-    16.74
+    -5.56,
+    3.53,
+    14.75
    ],
    "q": [
-    49.7,
-    54.51,
-    61.18
+    47.88,
+    52.44,
+    58.67
    ],
    "from": [
     "Chronos-2"
@@ -5299,7 +5299,8 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "actual": [
     48.73,
@@ -5353,7 +5354,8 @@
     50.47,
     51.96,
     54.97,
-    51.75
+    51.75,
+    50.62
    ],
    "bands": {
     "atr": {
@@ -5409,7 +5411,8 @@
       46.81,
       45.64,
       47.03,
-      49.95
+      49.95,
+      46.81
      ],
      "hi": [
       52.82,
@@ -5463,7 +5466,8 @@
       56.71,
       55.81,
       57.4,
-      60.5
+      60.5,
+      57.22
      ]
     },
     "chronos": {
@@ -5519,7 +5523,8 @@
       47.13,
       46.44,
       47.92,
-      50.81
+      50.81,
+      49.7
      ],
      "hi": [
       51.94,
@@ -5573,7 +5578,8 @@
       59.48,
       58.6,
       58.75,
-      61.91
+      61.91,
+      61.18
      ]
     }
    }
@@ -5581,7 +5587,6 @@
   "leverage": [],
   "supertrend": {
    "dates": [
-    "2026-06-08",
     "2026-06-09",
     "2026-06-10",
     "2026-06-11",
@@ -5710,10 +5715,10 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
    ],
    "up": [
-    null,
     null,
     null,
     null,
@@ -5842,10 +5847,10 @@
     40.45,
     40.45,
     40.45,
+    40.45,
     40.45
    ],
    "down": [
-    null,
     null,
     null,
     null,
@@ -5974,19 +5979,43 @@
     null,
     null,
     null,
+    null,
     null
    ]
   },
   "log": [
    {
-    "base_date": "2026-12-10",
-    "base_close": 51.75,
+    "base_date": "2026-12-11",
+    "base_close": 50.62,
     "target_date": null,
     "actual": null,
     "atr": [
+     45.72,
+     56.05,
+     null
+    ],
+    "garch": [
+     null,
+     null,
+     null
+    ],
+    "chronos": [
+     47.88,
+     58.67,
+     null
+    ],
+    "p_up": null,
+    "dir_hit": null
+   },
+   {
+    "base_date": "2026-12-10",
+    "base_close": 51.75,
+    "target_date": "2026-12-11",
+    "actual": 50.62,
+    "atr": [
      46.81,
      57.22,
-     null
+     true
     ],
     "garch": [
      null,
@@ -5996,7 +6025,7 @@
     "chronos": [
      49.7,
      61.18,
-     null
+     true
     ],
     "p_up": null,
     "dir_hit": null
@@ -6005,12 +6034,13 @@
  },
  "options": {
   "ticker": "QNT",
-  "spot": 51.75,
+  "spot": 50.62,
   "band_pct": 30,
   "expiries": [
    {
     "expiry": "전체",
     "strikes": [
+     36.0,
      37.0,
      38.0,
      39.0,
@@ -6030,6 +6060,7 @@
      65.0
     ],
     "call_oi": [
+     123.0,
      127.0,
      70.0,
      150.0,
@@ -6049,13 +6080,14 @@
      803.0
     ],
     "put_oi": [
+     364.0,
      96.0,
      423.0,
-     47.0,
+     48.0,
      4729.0,
-     61.0,
+     71.0,
      81.0,
-     35.0,
+     36.0,
      148.0,
      4757.0,
      119.0,
@@ -6068,44 +6100,47 @@
      183.0
     ],
     "call_vol": [
+     9.0,
      5.0,
-     34.0,
-     29.0,
-     21.0,
-     81.0,
+     9.0,
+     32.0,
+     19.0,
+     11.0,
      5.0,
      37.0,
      20.0,
-     44.0,
+     173.0,
      4.0,
-     6.0,
-     3.0,
-     51.0,
-     72.0,
-     85.0,
-     270.0,
-     652.0
+     21.0,
+     53.0,
+     18.0,
+     242.0,
+     277.0,
+     284.0,
+     368.0
     ],
     "put_vol": [
+     9.0,
      23.0,
      4.0,
+     7.0,
+     44.0,
+     6.0,
+     9.0,
+     6.0,
+     21.0,
+     230.0,
+     7.0,
      4.0,
-     156.0,
-     10.0,
-     35.0,
-     26.0,
-     43.0,
-     315.0,
-     5.0,
-     4.0,
-     167.0,
-     10.0,
-     549.0,
-     134.0,
-     52.0,
-     6.0
+     122.0,
+     61.0,
+     407.0,
+     28.0,
+     55.0,
+     7.0
     ],
     "call_iv": [
+     null,
      null,
      null,
      null,
@@ -6141,14 +6176,15 @@
      null,
      null,
      null,
+     null,
      null
     ],
-    "total_call_oi": 25787,
-    "total_put_oi": 31572,
-    "total_call_vol": 4009,
-    "total_put_vol": 2470,
+    "total_call_oi": 25805,
+    "total_put_oi": 31584,
+    "total_call_vol": 2563,
+    "total_put_vol": 1887,
     "pcr_oi": 1.22,
-    "pcr_vol": 0.62,
+    "pcr_vol": 0.74,
     "max_pain": 45.0,
     "atm_strike": 50.0,
     "atm_iv": null,
@@ -6157,6 +6193,7 @@
    {
     "expiry": "2026-12-18",
     "strikes": [
+     36.0,
      37.0,
      38.0,
      39.0,
@@ -6176,6 +6213,7 @@
      65.0
     ],
     "call_oi": [
+     113.0,
      114.0,
      58.0,
      111.0,
@@ -6195,6 +6233,7 @@
      179.0
     ],
     "put_oi": [
+     113.0,
      19.0,
      339.0,
      42.0,
@@ -6214,95 +6253,100 @@
      15.0
     ],
     "call_vol": [
+     2.0,
      1.0,
-     27.0,
-     1.0,
-     6.0,
+     2.0,
+     4.0,
+     4.0,
      10.0,
      3.0,
      5.0,
      6.0,
-     2.0,
+     149.0,
      1.0,
-     5.0,
-     2.0,
-     1.0,
-     27.0,
-     34.0,
-     249.0,
-     39.0
+     20.0,
+     52.0,
+     17.0,
+     165.0,
+     149.0,
+     199.0,
+     135.0
     ],
     "put_vol": [
+     2.0,
      1.0,
      1.0,
      3.0,
-     124.0,
-     5.0,
-     30.0,
-     25.0,
-     41.0,
-     19.0,
-     4.0,
-     2.0,
-     2.0,
      9.0,
-     197.0,
-     64.0,
+     1.0,
+     4.0,
+     5.0,
+     19.0,
+     18.0,
+     6.0,
+     2.0,
+     13.0,
+     11.0,
+     53.0,
+     15.0,
      40.0,
-     2.0
+     3.0
     ],
     "call_iv": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     12.5,
-     25.0,
-     25.0
+     244.6,
+     230.4,
+     216.4,
+     209.0,
+     189.2,
+     192.7,
+     118.5,
+     69.1,
+     114.9,
+     110.7,
+     90.8,
+     87.7,
+     81.7,
+     80.8,
+     105.5,
+     97.7,
+     101.5,
+     119.9
     ],
     "put_iv": [
-     50.0,
-     50.0,
-     50.0,
-     50.0,
-     50.0,
-     25.0,
-     25.0,
-     25.0,
-     25.0,
-     25.0,
-     12.5,
-     12.5,
-     12.5,
-     6.3,
-     null,
-     null,
-     null
+     127.0,
+     134.0,
+     128.3,
+     144.5,
+     115.6,
+     102.9,
+     96.3,
+     109.0,
+     121.6,
+     106.6,
+     108.5,
+     105.9,
+     128.9,
+     111.6,
+     97.2,
+     123.4,
+     142.6,
+     150.6
     ],
-    "total_call_oi": 7770,
+    "total_call_oi": 7786,
     "total_put_oi": 12295,
-    "total_call_vol": 723,
-    "total_put_vol": 729,
+    "total_call_vol": 1169,
+    "total_put_vol": 365,
     "pcr_oi": 1.58,
-    "pcr_vol": 1.01,
+    "pcr_vol": 0.31,
     "max_pain": 45.0,
     "atm_strike": 50.0,
-    "atm_iv": 6.3,
+    "atm_iv": 101.3,
     "label": "2026-12-18"
    },
    {
     "expiry": "2027-01-15",
     "strikes": [
+     36.0,
      37.0,
      38.0,
      39.0,
@@ -6322,6 +6366,7 @@
      65.0
     ],
     "call_oi": [
+     5.0,
      13.0,
      11.0,
      15.0,
@@ -6341,13 +6386,14 @@
      332.0
     ],
     "put_oi": [
+     150.0,
      60.0,
      82.0,
-     5.0,
+     6.0,
      1056.0,
      9.0,
      3.0,
-     4.0,
+     5.0,
      17.0,
      1082.0,
      80.0,
@@ -6360,95 +6406,100 @@
      8.0
     ],
     "call_vol": [
+     2.0,
      4.0,
      7.0,
      4.0,
      6.0,
-     71.0,
+     1.0,
      2.0,
      32.0,
      14.0,
-     15.0,
+     18.0,
      2.0,
      1.0,
      1.0,
-     50.0,
-     4.0,
-     18.0,
-     9.0,
-     118.0
+     1.0,
+     28.0,
+     99.0,
+     41.0,
+     9.0
     ],
     "put_vol": [
+     3.0,
      5.0,
      1.0,
-     1.0,
-     7.0,
+     4.0,
+     20.0,
      5.0,
      5.0,
      1.0,
      2.0,
-     256.0,
+     185.0,
      1.0,
      1.0,
-     165.0,
-     1.0,
-     308.0,
-     27.0,
+     109.0,
+     50.0,
+     174.0,
+     2.0,
      5.0,
      2.0
     ],
     "call_iv": [
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     6.3,
-     12.5,
-     12.5
+     102.8,
+     96.7,
+     101.1,
+     102.8,
+     102.3,
+     99.1,
+     94.6,
+     95.1,
+     97.9,
+     92.4,
+     94.9,
+     102.8,
+     100.6,
+     92.2,
+     100.7,
+     103.4,
+     96.4,
+     95.1
     ],
     "put_iv": [
-     25.0,
-     25.0,
-     25.0,
-     25.0,
-     12.5,
-     12.5,
-     12.5,
-     12.5,
-     12.5,
-     12.5,
-     6.3,
-     6.3,
-     6.3,
-     3.1,
-     null,
-     null,
-     null
+     106.8,
+     104.4,
+     101.0,
+     101.4,
+     122.4,
+     101.9,
+     96.6,
+     100.5,
+     101.6,
+     107.6,
+     102.4,
+     98.9,
+     99.2,
+     104.1,
+     102.7,
+     102.1,
+     97.7,
+     96.6
     ],
-    "total_call_oi": 8550,
-    "total_put_oi": 8645,
-    "total_call_vol": 724,
-    "total_put_vol": 1033,
+    "total_call_oi": 8551,
+    "total_put_oi": 8647,
+    "total_call_vol": 570,
+    "total_put_vol": 800,
     "pcr_oi": 1.01,
-    "pcr_vol": 1.43,
+    "pcr_vol": 1.4,
     "max_pain": 49.0,
     "atm_strike": 50.0,
-    "atm_iv": 3.1,
+    "atm_iv": 101.7,
     "label": "2027-01-15"
    },
    {
     "expiry": "2027-04-16",
     "strikes": [
+     36.0,
      40.0,
      45.0,
      50.0,
@@ -6457,6 +6508,7 @@
      65.0
     ],
     "call_oi": [
+     5.0,
      405.0,
      217.0,
      508.0,
@@ -6465,6 +6517,7 @@
      50.0
     ],
     "put_oi": [
+     101.0,
      2216.0,
      976.0,
      184.0,
@@ -6473,46 +6526,50 @@
      146.0
     ],
     "call_vol": [
+     5.0,
      1.0,
      2.0,
-     5.0,
-     6.0,
-     1.0,
-     315.0
+     23.0,
+     3.0,
+     29.0,
+     44.0
     ],
     "put_vol": [
-     15.0,
-     30.0,
-     28.0,
-     38.0,
-     1.0,
+     4.0,
+     5.0,
+     17.0,
+     164.0,
+     6.0,
+     4.0,
      1.0
     ],
     "call_iv": [
-     null,
-     null,
-     null,
-     3.1,
-     6.3,
-     6.3
+     103.8,
+     102.3,
+     101.2,
+     98.3,
+     100.6,
+     98.7,
+     98.1
     ],
     "put_iv": [
-     12.5,
-     6.3,
-     1.6,
-     null,
-     null,
-     null
+     99.1,
+     97.7,
+     96.2,
+     96.3,
+     95.7,
+     93.8,
+     92.8
     ],
     "total_call_oi": 5388,
     "total_put_oi": 8278,
-    "total_call_vol": 1923,
-    "total_put_vol": 334,
+    "total_call_vol": 202,
+    "total_put_vol": 358,
     "pcr_oi": 1.54,
-    "pcr_vol": 0.17,
+    "pcr_vol": 1.77,
     "max_pain": 45.0,
     "atm_strike": 50.0,
-    "atm_iv": 1.6,
+    "atm_iv": 97.3,
     "label": "2027-04-16"
    },
    {
@@ -6550,7 +6607,7 @@
      2.0,
      null,
      24.0,
-     0.0,
+     10.0,
      null,
      0.0,
      1.0,
@@ -6568,8 +6625,8 @@
      1.0,
      1.0,
      null,
-     3.0,
-     10.0,
+     20.0,
+     16.0,
      9.0,
      2.0
     ],
@@ -6589,41 +6646,41 @@
     ],
     "call_iv": [
      null,
+     98.6,
+     101.4,
+     100.0,
      null,
+     99.5,
+     97.7,
      null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     null,
-     1.6,
-     6.3,
-     6.3
+     98.5,
+     100.7,
+     99.4,
+     98.0
     ],
     "put_iv": [
-     12.5,
-     12.5,
+     92.5,
+     92.7,
      null,
-     6.3,
+     92.8,
+     92.7,
      null,
+     92.8,
+     92.8,
+     93.1,
      null,
-     null,
-     3.1,
-     1.6,
-     null,
-     null,
+     91.4,
      null
     ],
     "total_call_oi": 207,
-    "total_put_oi": 526,
-    "total_call_vol": 103,
+    "total_put_oi": 536,
+    "total_call_vol": 126,
     "total_put_vol": 230,
-    "pcr_oi": 2.54,
-    "pcr_vol": 2.23,
+    "pcr_oi": 2.59,
+    "pcr_vol": 1.83,
     "max_pain": 50.0,
     "atm_strike": 50.0,
-    "atm_iv": 1.6,
+    "atm_iv": 95.8,
     "label": "2027-07-16"
    },
    {
@@ -6654,9 +6711,9 @@
     ],
     "call_vol": [
      1.0,
-     22.0,
-     31.0,
-     15.0,
+     1.0,
+     3.0,
+     1.0,
      1.0,
      168.0
     ],
@@ -6669,30 +6726,30 @@
      1.0
     ],
     "call_iv": [
-     null,
-     null,
-     null,
-     1.6,
-     3.1,
-     6.3
+     98.8,
+     98.9,
+     98.4,
+     96.4,
+     94.7,
+     94.9
     ],
     "put_iv": [
-     6.3,
-     3.1,
-     null,
-     null,
-     null,
-     null
+     87.9,
+     88.5,
+     85.0,
+     85.1,
+     84.8,
+     81.6
     ],
-    "total_call_oi": 2645,
+    "total_call_oi": 2646,
     "total_put_oi": 853,
-    "total_call_vol": 495,
-    "total_put_vol": 105,
+    "total_call_vol": 442,
+    "total_put_vol": 107,
     "pcr_oi": 0.32,
-    "pcr_vol": 0.21,
+    "pcr_vol": 0.24,
     "max_pain": 35.0,
     "atm_strike": 50.0,
-    "atm_iv": null,
+    "atm_iv": 91.7,
     "label": "2028-01-21"
    },
    {
@@ -6724,9 +6781,9 @@
     "call_vol": [
      1.0,
      2.0,
-     2.0,
-     2.0,
-     1.0,
+     3.0,
+     9.0,
+     5.0,
      10.0
     ],
     "put_vol": [
@@ -6738,30 +6795,30 @@
      0.0
     ],
     "call_iv": [
-     null,
-     null,
-     null,
-     null,
-     3.1,
-     3.1
+     96.5,
+     95.0,
+     95.4,
+     95.5,
+     95.4,
+     95.2
     ],
     "put_iv": [
-     3.1,
-     92.5,
-     null,
-     91.9,
-     92.8,
-     null
+     81.7,
+     91.4,
+     81.8,
+     90.7,
+     91.6,
+     78.3
     ],
     "total_call_oi": 1227,
     "total_put_oi": 975,
-    "total_call_vol": 41,
-    "total_put_vol": 39,
+    "total_call_vol": 54,
+    "total_put_vol": 27,
     "pcr_oi": 0.79,
-    "pcr_vol": 0.95,
+    "pcr_vol": 0.5,
     "max_pain": 40.0,
     "atm_strike": 50.0,
-    "atm_iv": null,
+    "atm_iv": 88.6,
     "label": "2029-01-19"
    }
   ]
@@ -6778,28 +6835,10 @@
      "published": "2026-12-06T08:29:00+00:00"
     },
     {
-     "title": "영국, 양자컴퓨터 11개사 1억4천만 파운드 투입…오류 정정 테스트베드 구축",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OSXRtY2RUeXJZbHpmYnRRcnFNS3dianJhZW16WERTYV9OUUpWTGxYZ3MtLXpmOEhqZExsclA5emRRQ1lucXRWd2RFb2RoY3JCNEY3aGpiYlExMGptUEQtRW1KbWI5a09f0gFsQVVfeXFMUEFGbHBOcjZMMVRnNUEzYnFVbXBzdGJ0M0tXV2VCdEhJUzM5aTFuOXh5ZlNQWnJwV0s4V1ZibWI2SWhQUDdpaklKNHFMSFZaLTcycVNJVUFXM0VtUVkwTGo1eDh2TUNBTXRoWlM5?oc=5",
-     "source": "하이테크정보",
-     "published": "2026-12-07T12:04:55+00:00"
-    },
-    {
-     "title": "퀀티넘, 임원 퇴직금 규정 채택…경영권 변동 전후 해고 시 CEO에 기본급 24개월 치 지급",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DdlhXWktOT21WSHhTVnBwbDRzcEZoaWM2X2FTMF9BOGNUMzk3ZTdjN1dkRGJwU0RhUlRJN3dFbUp5ZW9ZWFQyV3ZOSHBKMzl6c2FOeXNmUHY2RmV3MHg0N2YybndEX0dJbzVKNHM3eEt2amM?oc=5",
-     "source": "데이터투자",
-     "published": "2026-12-04T21:19:23+00:00"
-    },
-    {
-     "title": "퀀티넘($QNT), 신약 후보 500개서 5개 선별 구상",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CbE9GZDJPcU5HTVEzTVpvX2daY3dfcWg5SzJDYnVTZmtOVEN0Y3lYZjlzRXg5QjRjT2dzZGxJbE82LUpYM2pja2FCNVVqbF93elhzeExn0gFWQVVfeXFMTkJsT0ZkMk9xTkdNUTNNWm9fZ1pjd19xaDlLMkNidVNma05UQ3RjeVhmOXNFeDlCNGNPZ3NkbElsTzYtSlgzamNrYUI1VWpsX3d6WHN4TGc?oc=5",
-     "source": "토큰포스트",
-     "published": "2026-12-08T01:20:06+00:00"
-    },
-    {
-     "title": "영국 정부, 20억 파운드 양자 프로젝트 사업자로 퀀티넘 선정",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZWFBuR3Y4UnFTNl80YTFacXAwUWlhZUtPd3ZDVFpwQmxKTDlNa3BCOUtZdGtLZmZMZkJqTWVFem12Qy1qOXdzNXRWZUdpd1NlRDJ6b0UxYTUzRjNGVmhNWEY0WFU?oc=5",
-     "source": "Dosya Haber",
-     "published": "2026-12-06T11:18:00+00:00"
+     "title": "퀀티넘과 소프트뱅크, 내결함성 시대를 향한 실용적 양자 컴퓨팅 활용 사례 확장 공동 백서 발간",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14dUdyMWhpTnRZanBsUnhpZlV2ZFIwaGVCVl9ZQ1pCbG9OakM5NHZNa0lEVzRRLUZVVWpJdGxCQUJPaVhyYk81UkVYMUI5MUV3c2NVRjZ0N29tV3NvNjRIWXFvcVBHTTlmVmZ6ag?oc=5",
+     "source": "일간제주",
+     "published": "2026-12-11T20:16:37+00:00"
     },
     {
      "title": "퀀티넘, 英 양자컴퓨터 시험대 구축 지원 대상 선정",
@@ -6808,10 +6847,34 @@
      "published": "2026-12-05T22:09:35+00:00"
     },
     {
-     "title": "퀀티넘, 실험 발표 다음 날 주가 27.64% 상승",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wa25rWmwzVmJUTEVIZEtjcUNJcHY5SW40SmNqNEwyWk1mRll6d3UtUG52RWg1a0Z2ekE4ZG5BOVZpRE5rczV0UEZBSkN5Snlxdkw1V2530gFbQVVfeXFMTUF4enlXd1d0T3E4MTJ2ZTJPeDlKWnRTN2NuZ1F6OXNLc2pab1hrbm9ISmZWdlRzaHhacVM3QjlOTnJLaW9GNXhLZTRfSEJDQnBCMlltQllYczFHcw?oc=5",
-     "source": "토큰포스트",
-     "published": "2026-12-04T18:26:19+00:00"
+     "title": "영국, 양자컴퓨터 11개사 1억4천만 파운드 투입…오류 정정 테스트베드 구축",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBRmxwTnI2TDFUZzVBM2JxVW1wc3RidDNLV1dlQnRISVMzOWkxbjl4eWZTUFpycFdLOFdWYm1iNkloUFA3aWpJSjRxTEhWWi03MnFTSVVBVzNFbVFZMExqNXg4dk1DQU10aFpTOdIBbEFVX3lxTFBBRmxwTnI2TDFUZzVBM2JxVW1wc3RidDNLV1dlQnRISVMzOWkxbjl4eWZTUFpycFdLOFdWYm1iNkloUFA3aWpJSjRxTEhWWi03MnFTSVVBVzNFbVFZMExqNXg4dk1DQU10aFpTOQ?oc=5",
+     "source": "하이테크정보",
+     "published": "2026-12-07T12:48:15+00:00"
+    },
+    {
+     "title": "한투·맥쿼리도 뛰어든 데이터센터…'지엔씨에너지' 수주 기대감 ↑",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KSklPeUV3OUg4cXljRXJmR3lxVXZQcHhVTjZwamE3TTY4RDkzb3pjb08yNHk0RnFONGhyUnZON2xYekgxV0xQUVUzZWZTbk5qblhOZlp6TXl0cjh1?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-10T01:51:00+00:00"
+    },
+    {
+     "title": "비트코인 폭락에...'양자컴' IBM 수혜주 부상",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TYzctNnJVLVRkTWhGWDBvdnZGaWhKaDdjMDl6TjBjNlFIOHFHcG5KcTEwd0VINWl3MnVXMFNLQUpleGJHT1Y5ckNIdmtkWmpKWWY00gFYQVVfeXFMT0M2Q0d2aXB6ZUNTNUlaM3RrWHZ4X0FJYnBFeWZacERhUkhrQl9QbEEySnhjckpTYUhHN1BNWlFwYUhnNl9CeGlJcWlkS0hzcllpYWtJYW5EYw?oc=5",
+     "source": "SBS Biz",
+     "published": "2026-12-06T19:21:00+00:00"
+    },
+    {
+     "title": "영국 정부, 20억 파운드 양자 프로젝트 사업자로 퀀티넘 선정",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZWFBuR3Y4UnFTNl80YTFacXAwUWlhZUtPd3ZDVFpwQmxKTDlNa3BCOUtZdGtLZmZMZkJqTWVFem12Qy1qOXdzNXRWZUdpd1NlRDJ6b0UxYTUzRjNGVmhNWEY0WFU?oc=5",
+     "source": "Dosya Haber",
+     "published": "2026-12-06T11:18:00+00:00"
+    },
+    {
+     "title": "한은 내년 성장률 4.1% 상향…글로벌 IB는 2%대 신중론",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BY19RcFlJbE5QenRwQlp1TlFMejZEWTB6OXpvSUtSWVVhYnF2eXJHRFFGU2lPTmtzQldqVXZGNWRGV18wUVhPTURrTEhmcmNRdGlNRmpJYWR6WjRtZ3p1bFRVSVpFcHowUVh5Sg?oc=5",
+     "source": "Dosya Haber",
+     "published": "2026-12-06T11:20:00+00:00"
     }
    ]
   },
@@ -6819,12 +6882,6 @@
    "q": "Quantinuum",
    "lang": "en",
    "items": [
-    {
-     "title": "Quantinuum Inc. (QNT) Stock Price, News, Quote & History",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0OUptUzdJVVBPVFJpYzVRZTRoUjgtNGVQWVhCcHJFTHNfemxlZ19yUXlfMzIxZzZ1TmE5QWdUQUpxMWYyWURYSEFuRHZZUXBu?oc=5",
-     "source": "Yahoo! Finance Canada",
-     "published": "2026-12-08T23:20:02+00:00"
-    },
     {
      "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXlTa2hMamx0cHl5WjVXdmNQa2l2Z25teDN5SjhmSE1ZT2R3a0V6eldENWVqR0VCNDktX3hEMGZkSzdwVV9pMk9xWkdmUWpvazM2eFRPVlN5bHFjUXotZnlpMjY0RkN1S08zU3ljTjVhdUN4dEY3elpGLUZ4cFQ4aTFOcnpEZ2M1blctN25LLXoxM3YyaWRHNXpVS3dId2h1QVc1RGpzNTdxUHhoNzVFemMtemV2M1ZrUFE?oc=5",
@@ -6838,10 +6895,10 @@
      "published": "2026-12-06T09:31:34+00:00"
     },
     {
-     "title": "1 Reason Quantinuum Could Be the Best Quantum Computing Stock to Buy Before 2027",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUtQR3N2QU5DS3hJY0tjaFZvYkl2aHBxOWdXcmlrNUtZZE5NLXNuSV8zRWdTek1kTDF6Ml9VMzY4U3B6cklKVVNPVmtmRHV4Z01BUWpmNWVkZzRacHdzYmE5TlJSMFZVNy04MFBnOEtUSEZsek0zTVpqZUhrNUE0QWtmUUNiNkduaDNuelRtcGlNR1hQRm5BOFpoV0VILU9aYU02WWdSdWI?oc=5",
-     "source": "The Motley Fool",
-     "published": "2026-12-04T17:28:50+00:00"
+     "title": "Quantinuum Secures UK Government Contract to Develop Quantum Computing Platform",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORXlYVnNySGE5Zk9GQ1RyZGFZY3BCVE8zUGlvVFVMMEttVzhqTkhrOTVod2xlZ1JsUllCdmk5Y2hmRkE4Sm5uOTZMd2U4RTNiWG84aXNUdWFBOFpWSUdQTDlYZEhBMzZ0SnBxV2RjVlo2QmRtRndPNXlXM0tzamJNQTY4c01GRU1WcGxzQXV2Ry1oMTZzT3pLQ0w2WnpwNHBQSjBpb3VzOUY?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-07T11:32:06+00:00"
     },
     {
      "title": "A quantum CEO says AI gets 10,000 drug candidates down to 500, and his machines get them down to five",
@@ -6856,46 +6913,10 @@
      "published": "2026-12-09T20:30:01+00:00"
     },
     {
-     "title": "Scaling Superconducting Qubits Is Harder, Quantinuum Analysis Shows",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSnZMZm5oZ2swbkNnUF94NHdTSjBPZzlOUFpoNlZGdXdraUh2bmc3NXF0VTlRYVd3b3VEelJEY1BqZktrZm5rLWtMdkZSTzBTc3dFZ29uNXI4NFlrbnlONnd1WnN4ZTJVSDhNMHFQYnZ5dEtvQ1BHdE1DQy00RzlUU1dteS0?oc=5",
-     "source": "Quantum Zeitgeist",
-     "published": "2026-12-07T21:33:48+00:00"
-    },
-    {
-     "title": "Quantinuum Wins UK Contract to Build Quantum Development Platform",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbENoXy1SU2U5S3p4VENGWFBfZHJzRXU0RzVvMlo0UTRaT01ERktEZXB3ZEZMRENMN2o4cmZHX3VPaGJlOXNNNzZ5QzM3QmF3ZENIdTBNRmxYMkxaajhieFNWM1pFQ0ZHT0o2ajJBUXlNLXktbTAwak5vcE1yMV9sR1JVcjR0bzVMV2dxdFE1em9PUQ?oc=5",
-     "source": "Briefs Finance",
-     "published": "2026-12-06T03:16:00+00:00"
-    },
-    {
-     "title": "What's Going On With Quantinuum Stock Monday?",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWhMM2NDRUNYeVRDYk1JOHc0UVJPcWFzTWJPNWRyYWxoeVZNQ0ZxbGdqZll6ZndkZlllVUgzbzJYcGhDX3FzNDRvZndhWVhhanlVREhRcjQ5R2pCQlpNVWg5SVh0dDdYTUZsQU5hQXM2NHNBUW1FYTdjUHEybHpvV0plX1lIYnpjN3RtTXRnZjFLdGd6ZFpjZnJxcFM?oc=5",
-     "source": "Benzinga",
-     "published": "2026-12-07T12:25:52+00:00"
-    },
-    {
-     "title": "QNT News | QUANTINUUM INC-A (NASDAQ:QNT)",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05VmJPT3hkazRvMHB4NlVIUDAyMXAzTGZSTFJCWnc4VGIwQ0Q2YzcwSXFFLTRVd3pxMktHeDhYbE1wWnNLMmFBQmJmd3hFUE9WMGFXZkNITTZJQQ?oc=5",
-     "source": "ChartMill",
-     "published": "2026-12-08T19:47:02+00:00"
-    },
-    {
-     "title": "Quantinuum Secures UK Government Contract to Develop Quantum Computing Platform",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORXlYVnNySGE5Zk9GQ1RyZGFZY3BCVE8zUGlvVFVMMEttVzhqTkhrOTVod2xlZ1JsUllCdmk5Y2hmRkE4Sm5uOTZMd2U4RTNiWG84aXNUdWFBOFpWSUdQTDlYZEhBMzZ0SnBxV2RjVlo2QmRtRndPNXlXM0tzamJNQTY4c01GRU1WcGxzQXV2Ry1oMTZzT3pLQ0w2WnpwNHBQSjBpb3VzOUY?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-07T11:32:06+00:00"
-    },
-    {
-     "title": "Quantinuum Details Fault-Tolerance Scaling Benchmarks Comparing Helios Trapped-Ion Architecture Against Superconducting and Neutral-Atom Systems",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaHpnTHpQa0VjYWhLamdFN3plQWpmZnltcURxb29PMV9GdXdTRGtUOVVFNG5Wd3otRmgwdFE4RXZsb3loWi12MUt4U2NjNnRnYjR5QzU3TFpKVU1Ec2VxYXBUUjF1dlJtU05xdUhBTlE0ZDhNNDQxbWdLc2k4Y3dqRDBfbXlhRWp0VmUtVnZTR2xURkIzcnJKOExZazlGZW5JYzhYSWVfMFNYNHhwN05uWURzdWo1WXR1NVctNkdEeEttYmxpQUZ2RDNSYllEQVZCaFNyQzhjVTJOMW5QczFUNnplUEtPR3dqV3kxakJrNUo4Ymp4Y0QzSGhCdFlvanhFaVF2dWlTWTNkcE5R0gGSAkFVX3lxTE1tdTdUVjl2YkFtOVdjdmpZU0NVWlpKLUlJNFpDak1JWFBaSEI3V2ctOFVOcU1MaGp6U0l1dV9hSmJZQmpORHlBdlBpVGt4djNpWU91YjZzRnY1UC1MUEthYkM0dktlUms4QWVZWmI1ZFk0U1A4VmNqOHEtZXc2SHRXYzVNdDVxWTBtR3drXzF2NlVNQ0xfU1QydXBhUVBPRzlsdDZaZ3hjaVM4ZXZvUUZoSHdHRnY5NnVIMmxzT2hFdU95bjJQREhVR1FGV29iSHBQLUhqaUo0SlhPS0p5clZDMmc4ZXZpMnNGemwwZG8zNzBBb1lNX0dOZzdqMFFNZHppS1dlYXZ4XzAzTmFoNDZmNkE?oc=5",
-     "source": "Quantum Computing Report",
-     "published": "2026-12-09T20:30:01+00:00"
-    },
-    {
-     "title": "Why Quantinuum Stock Surged 65% This Week",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUg1MDZXSHJzMmFpM3hzT3J0bzNMU2hfempWMko1NzNHckRxMGgyeWZPRFF1M2V4dm9DcWlBTzY5UE1aZHRiaEJzaTlxUVFsTDc3RWs4RmF3cnlTX2VzRzB1ZlNBU2JteV85S0VrQ20xVFQ2eE10TzRRQmxaM1ZrbldCcDZpOUs0bUdwVHpGVUFOUVctVlgwR0JEWDM?oc=5",
-     "source": "The Motley Fool",
-     "published": "2026-12-04T17:30:02+00:00"
+     "title": "Quantinuum’s $14.6 Billion Price Tag On $29 Million Sales",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUhOZjdZaElsQUxfWU92d2w5ZWN5R1BMS19tT1FVSnRZaFg2RDVsM3VLM2ZwWTBHQjJWSUdrRE1JMjU5R0RyR3ptSDNvdVZ0a1BKY3lvWTh2WkJyaWxWV01Dano4V1ZhbUpsVUtRR1lWZDh1U2NuLWF3Mkk1a2JDakRGRHJQU3dpeGNhdFdaQV9LYUlodVJPSlNNdk83MkFDMFZYRkFGaVM5eUhEZUE1SEw1MA?oc=5",
+     "source": "Trefis",
+     "published": "2026-12-10T15:17:02+00:00"
     },
     {
      "title": "UK Commits £2 Billion To Quantum, Starting With Quantinuum",
@@ -6904,22 +6925,64 @@
      "published": "2026-12-07T14:51:20+00:00"
     },
     {
+     "title": "Quantinuum Wins UK Contract to Build Quantum Development Platform",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbENoXy1SU2U5S3p4VENGWFBfZHJzRXU0RzVvMlo0UTRaT01ERktEZXB3ZEZMRENMN2o4cmZHX3VPaGJlOXNNNzZ5QzM3QmF3ZENIdTBNRmxYMkxaajhieFNWM1pFQ0ZHT0o2ajJBUXlNLXktbTAwak5vcE1yMV9sR1JVcjR0bzVMV2dxdFE1em9PUQ?oc=5",
+     "source": "Briefs Finance",
+     "published": "2026-12-06T03:16:00+00:00"
+    },
+    {
+     "title": "QNT News | QUANTINUUM INC-A (NASDAQ:QNT)",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05VmJPT3hkazRvMHB4NlVIUDAyMXAzTGZSTFJCWnc4VGIwQ0Q2YzcwSXFFLTRVd3pxMktHeDhYbE1wWnNLMmFBQmJmd3hFUE9WMGFXZkNITTZJQQ?oc=5",
+     "source": "ChartMill",
+     "published": "2026-12-08T19:47:02+00:00"
+    },
+    {
+     "title": "What's Going On With Quantinuum Stock Monday?",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWhMM2NDRUNYeVRDYk1JOHc0UVJPcWFzTWJPNWRyYWxoeVZNQ0ZxbGdqZll6ZndkZlllVUgzbzJYcGhDX3FzNDRvZndhWVhhanlVREhRcjQ5R2pCQlpNVWg5SVh0dDdYTUZsQU5hQXM2NHNBUW1FYTdjUHEybHpvV0plX1lIYnpjN3RtTXRnZjFLdGd6ZFpjZnJxcFM?oc=5",
+     "source": "Benzinga",
+     "published": "2026-12-07T12:25:52+00:00"
+    },
+    {
+     "title": "Quantinuum: The Best Technology In The Industry Is Already Priced In, Hold",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaFVpZmlUTEtzSTBGVTE1WXl5R0I0WkdVelVmYXhhSnU4QmI3UjM4ajB3ekx6WUhTOE0xMVZ1emI5SGh5dnhNY0dzaXg2M3JPZGRHSnVJNGRTeGk3cURxdENiUmlxTVc5SDdiLXlua0NGbGFvSkI4NWdoeDdMV3QxSFNTcElsUllPTWZSZTVHOWQ3TEV6cGtyZjEtZVh6U0lJNWFydTRWV2YtY29WZWRCS2RrZzItMkZ4?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-06T07:23:34+00:00"
+    },
+    {
+     "title": "Quantinuum LLC (QNT) Selected for UK Quantum Computing Platform Contract",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTRtWmF6Xzc5SGJObnNTLTRVVHI5TjZLMWlFZUxoYlUtdUJSMVRPTkstdUpZZzZyd2ttdXIzMm1DV0dyRF9wNDJfTk1hZ1BjODVVeDI1a2Qtdmw1cTNoc0I5SXU5MHRlcU1DeFJjc2pzZ0hrQ3ZoWWFyWklLZG9lRlFWX0hVTzZEWWxQaTRoaFVqNWw1T3NJSjJiYndRVFlOVE84THhyQkNVaDA3NlVObUlMcVJoTXkzSHduZkFHUnVOSzNSbW5kUUN6b1E?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-05T20:24:00+00:00"
+    },
+    {
      "title": "Quantinuum (QNT) Lands UK Government Contract For Fault Tolerant Quantum Platform",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbk9DWHVFRVZGMWNsQ0FYLVdjLTBhc3VtRF8xc0hFdG1pZzN4M2lGRVh4Tm9iRzl3UU9IaEo2b3JzemJMelFMRl8zQk4xMzFEbjNGT09FQ2tDTzg0UjBrV0VLS3VlUXFTeWw4NzlCOU16Z09tUGlfc1pBZ3BGbzNYeVlUYjJ0Rm43TUo4eWlnOHFUUC1XMnh1TzYwa0NSdWs?oc=5",
      "source": "Yahoo Finance",
      "published": "2026-12-06T02:08:00+00:00"
     },
     {
-     "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUVQ4OXJqZ1hISkt3WlVzQndZVl9RUjNTdlN1SVNRanBqZWRhaElPQTFRaEtEY1VuM0JfQk1fUi1BdjNFbUZtdXhyb1VBY0NzbXF5WGlCMnNLQ21Za1BhME9VTklXbzZ2ZHRMZW1MaUdMYXFzd1JrSGJ0MHluRnNYa3UzNkVxTW9nb1RmNU1vcU93Rm1oTGEzTy1HSjJNMUhhNDlicXZES3g2U0xRTlVHc0JaN3M0Uzc1Mm1EVEphTXdMQjFiNnVHLUo0UjZhVjhLOVJUbTZkZXJIcVpIMmfSAeMBQVVfeXFMTW9JY3V2VzdSWDlaYkpPS0lzdTkwanV4d05RSlV1LUlfLTZvNkdHSUZNcHg0UmhLYmVLUGJFR0hUU2h4VjlNWmR5dTRyemlIOVRLRUloMnM0SjktTUZEbGowNXJIeHNKOHpPaE9icVVSd1ZoQ2ExUGNwTHRoSkZXZ2tha3dVTERwekFWekRIdWpRaDM5TW1QV2lYRFpuVnphWFVmcjJnV0cydVk0alJLZTRFTzFBWDlHQ0dQelF4SU53NTBvQWNBd3lXakhybUZ0aEp1Q1Q4clZXanFDWmlNRlVBLWs?oc=5",
+     "title": "Quantinuum Details Fault-Tolerance Scaling Benchmarks Comparing Helios Trapped-Ion Architecture Against Superconducting and Neutral-Atom Systems",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaHpnTHpQa0VjYWhLamdFN3plQWpmZnltcURxb29PMV9GdXdTRGtUOVVFNG5Wd3otRmgwdFE4RXZsb3loWi12MUt4U2NjNnRnYjR5QzU3TFpKVU1Ec2VxYXBUUjF1dlJtU05xdUhBTlE0ZDhNNDQxbWdLc2k4Y3dqRDBfbXlhRWp0VmUtVnZTR2xURkIzcnJKOExZazlGZW5JYzhYSWVfMFNYNHhwN05uWURzdWo1WXR1NVctNkdEeEttYmxpQUZ2RDNSYllEQVZCaFNyQzhjVTJOMW5QczFUNnplUEtPR3dqV3kxakJrNUo4Ymp4Y0QzSGhCdFlvanhFaVF2dWlTWTNkcE5R0gGSAkFVX3lxTE1tdTdUVjl2YkFtOVdjdmpZU0NVWlpKLUlJNFpDak1JWFBaSEI3V2ctOFVOcU1MaGp6U0l1dV9hSmJZQmpORHlBdlBpVGt4djNpWU91YjZzRnY1UC1MUEthYkM0dktlUms4QWVZWmI1ZFk0U1A4VmNqOHEtZXc2SHRXYzVNdDVxWTBtR3drXzF2NlVNQ0xfU1QydXBhUVBPRzlsdDZaZ3hjaVM4ZXZvUUZoSHdHRnY5NnVIMmxzT2hFdU95bjJQREhVR1FGV29iSHBQLUhqaUo0SlhPS0p5clZDMmc4ZXZpMnNGemwwZG8zNzBBb1lNX0dOZzdqMFFNZHppS1dlYXZ4XzAzTmFoNDZmNkE?oc=5",
      "source": "Quantum Computing Report",
-     "published": "2026-12-06T02:12:10+00:00"
+     "published": "2026-12-09T20:30:01+00:00"
     },
     {
      "title": "UK Government Backs Quantinuum’s Trapped-ion Quantum Platform",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbE41ZXE5R1lJVk9JaVNldUhCOGlyRzhxY2tlSlFvSGtqWkpqNW9UWW1aLU9vZjZRZl9ndzFwUHU1Z0lzOEFqbFNWb0VweTBxeWFuSUlQQUVmUkNlRnhNTXllQXJkQnRnMW1uS19DeDVzSjRyUlVCN2xNMm5maGROMWtRbFJJT2c?oc=5",
      "source": "Quantum Zeitgeist",
      "published": "2026-12-07T21:49:39+00:00"
+    },
+    {
+     "title": "What's Going On With Quantinuum Stock Monday?",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDJiWUZfaF9zbGtsSUpqdl84Qjh5ZXJCaU1uYlBvazFubEphQjlwVDhfVFQ2RF9UZDBsU1VFbWpyX2lRLVJyV0YwdmpQajJzdFA4aFotRlVEd1Q5UmNxNl9heHUzUjBvdU84R0FKRVB5YXJSMzBmQUhsT3FDYTZpUHhJT1d4cTlxLUpiTTFzdVN4Rmt1bTVmRWNQNWplZEZNRmhWaXVR?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-07T12:25:52+00:00"
+    },
+    {
+     "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUVQ4OXJqZ1hISkt3WlVzQndZVl9RUjNTdlN1SVNRanBqZWRhaElPQTFRaEtEY1VuM0JfQk1fUi1BdjNFbUZtdXhyb1VBY0NzbXF5WGlCMnNLQ21Za1BhME9VTklXbzZ2ZHRMZW1MaUdMYXFzd1JrSGJ0MHluRnNYa3UzNkVxTW9nb1RmNU1vcU93Rm1oTGEzTy1HSjJNMUhhNDlicXZES3g2U0xRTlVHc0JaN3M0Uzc1Mm1EVEphTXdMQjFiNnVHLUo0UjZhVjhLOVJUbTZkZXJIcVpIMmfSAeMBQVVfeXFMTW9JY3V2VzdSWDlaYkpPS0lzdTkwanV4d05RSlV1LUlfLTZvNkdHSUZNcHg0UmhLYmVLUGJFR0hUU2h4VjlNWmR5dTRyemlIOVRLRUloMnM0SjktTUZEbGowNXJIeHNKOHpPaE9icVVSd1ZoQ2ExUGNwTHRoSkZXZ2tha3dVTERwekFWekRIdWpRaDM5TW1QV2lYRFpuVnphWFVmcjJnV0cydVk0alJLZTRFTzFBWDlHQ0dQelF4SU53NTBvQWNBd3lXakhybUZ0aEp1Q1Q4clZXanFDWmlNRlVBLWs?oc=5",
+     "source": "Quantum Computing Report",
+     "published": "2026-12-06T02:12:10+00:00"
     },
     {
      "title": "Quantinuum Says Tracking 50 Qubits Needs A Quadrillion Numbers, An AI Limit",
@@ -6934,10 +6997,10 @@
      "published": "2026-12-08T21:14:00+00:00"
     },
     {
-     "title": "Quantinuum’s $14.6 Billion Price Tag On $29 Million Sales",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaG5iSjdhMXNQTC1WZUdrMEVSZW9SbXctMzAxQl9KaXhyNFFqNHhRM1pyWGl2aTVSZVNxcWtkWXhsU3k4bWxkQmhHU253RExwdWxPY0tnRXgxbGozdkh1eU90V3BvOGRjLU42YzVIUlZISHlnX2lHaUtVdExObEdfWmJJYl9jeFQ1R1RYdklaZkg1aXF0NF9ITDRR?oc=5",
+     "title": "The Zacks Analyst Blog Highlights FormFactor, Qnity, D-Wave and Quantinuum",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGlUTDdJSkt2bHdma1BsRkVxV05uZ0tQLXpMbmF1YzhYOHpQTVRvRkVBU1NhWjc0bjFnQkpiSDRGUS1UaE0wU003Q0UtcnhSeF96Q0VJZnJSQzllZS1qYXFvWmZBd1hmek1TOFlJVnh1QlRLeGtsWUg3aVVCd0JGaEhSM21KUFhBbEdNTlRwUW1iRENXal9EaTBjeVM1SGk4RHdmR0l6MA?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-10T15:24:49+00:00"
+     "published": "2026-12-11T06:24:00+00:00"
     }
    ]
   },
@@ -6946,16 +7009,10 @@
    "lang": "ko",
    "items": [
     {
-     "title": "비트코인 한 달 새 반토막…AI·양자컴퓨터 공포에 4만달러 턱밑 [VISUAL]",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ycWFEQVRRZFBtcDhPYUxnUXg0U1pDSng2bkVQU2RnLXM2aFVESVBnLTMtRElYYlBRVnNwejRWRGNjMG85VUpZZXNQSEc5Q0cwOXc?oc=5",
-     "source": "매일경제",
-     "published": "2026-12-05T23:46:30+00:00"
-    },
-    {
-     "title": "양자컴퓨터 보안 위협에 은행권도 비상…양자내성암호 도입 준비",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fdHpobXA2Y1BFaVNPNzAzZUIzb0h5eFpTaXl2Q3hKV3Jyc2F1SXR4REZfd1VHNEgtLVBoTzJUM2UzUTcwbXBJV09oYktmTkJ3Nzcza09BYjlqSjjSAWBBVV95cUxQemhIaEhqbVAwRG02Nm9OM1dWdlFyZVZqUmJHZ1ZqWnVWU2VxektsZHJ3LTBjbTFKU2tRaUxMVFRCaS1NTm56SllNZHR0VngxNHF6X1RPR0xrSWJlYkE1YzU?oc=5",
-     "source": "연합뉴스",
-     "published": "2026-12-08T21:11:01+00:00"
+     "title": "\"양자컴퓨터가 암호 다 뚫는다\"…美, 양자 기술 전 세계 수출 빗장 걸었다",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUGRsZ1NFNEkzTHdHMXp1RlQ5dWM1V0g1RlcxcGY4N21pV25JbjdveTV6ZFhHN3pBdVQ2b2ZKR3pwYU9aWjJtLVZPMHBRQXdCYkVXcXIyVXU2akNQdnBzVkFkU2RLaExTcVVoYk5Gc2tPR015V2FtWlA1cndhRThPQllR?oc=5",
+     "source": "글로벌이코노믹",
+     "published": "2026-12-11T22:44:49+00:00"
     },
     {
      "title": "구글 연구진 \"양자컴퓨터 연결하면 21초 만에 비트코인 암호 해독\"",
@@ -6964,22 +7021,28 @@
      "published": "2026-12-10T01:46:40+00:00"
     },
     {
-     "title": "비트코인 4만달러선까지 급락…양자컴퓨터發 보안 공포 확산",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44S3dyUkF5bTRTY1JoVnJyX0JXN3pxR0lGMU5SeUxxa2JxUHJydy1QUXFTZVBLWkthOThMUDkyZEo4OEdlZFgtQm9sRzJyUQ?oc=5",
-     "source": "전자신문",
-     "published": "2026-12-06T03:55:26+00:00"
+     "title": "양자컴퓨터 보안 위협에 은행권도 비상…양자내성암호 도입 준비",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fdHpobXA2Y1BFaVNPNzAzZUIzb0h5eFpTaXl2Q3hKV3Jyc2F1SXR4REZfd1VHNEgtLVBoTzJUM2UzUTcwbXBJV09oYktmTkJ3Nzcza09BYjlqSjjSAWBBVV95cUxQemhIaEhqbVAwRG02Nm9OM1dWdlFyZVZqUmJHZ1ZqWnVWU2VxektsZHJ3LTBjbTFKU2tRaUxMVFRCaS1NTm56SllNZHR0VngxNHF6X1RPR0xrSWJlYkE1YzU?oc=5",
+     "source": "연합뉴스",
+     "published": "2026-12-08T21:11:01+00:00"
     },
     {
-     "title": "비트코인, 6천만원 밑까지 추락…AI·양자컴의 가상자산 암호 해독 공포",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44SHd3V2FRTU9JaktlWEZhSmlPaGVybTBSQVc5cldKbFVPdlNDOEJwRmN3VURPTE5KZ3JZTG9mN1M5d3JxQXo4RGVZOUtnLTRNZUcxdWw5NXNpLXVqY19EV2NyaDk2aEU?oc=5",
-     "source": "한겨레",
-     "published": "2026-12-05T06:59:00+00:00"
+     "title": "양자 이슈에 비트코인 창시자가 움직였다?",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CR0JpdWlpRGRoVW5CbXdoeGEwYUJGbDRSb0RWLW5xMnRHNFB3a0h3cy11WllrWE9MQXhGRlZxaXFuSnVnR2dHRGlGWllMZlNJTThIbkZlMGw0enc?oc=5",
+     "source": "네이버페이 머니스토리",
+     "published": "2026-12-08T01:23:31+00:00"
     },
     {
-     "title": "[AI 이슈] \"양자컴퓨터만이 위협은 아니었다\"…AI, 인터넷 암호기술의 수학적 취약점 찾아냈다",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQd0pSTWdUWWJrNnFwczl0Zl83UzNqa0doSWN3VkZHRnJvcjYtU1VydGl4cmszOFA2T3YzOENGOEFQb0xhaDZlamhscHpMWjZVUXB2TUpGWG5jN1Noc1p1cHU0djhpT2s?oc=5",
-     "source": "인공지능신문",
-     "published": "2026-12-06T00:55:25+00:00"
+     "title": "중성원자 양자컴퓨터 아톰컴퓨팅, 3억5,500만 달러 시리즈D 투자유치",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wWnFMTmJXMXlJOXphSGcyR29OYkplVnVhd2pPWkhwRDZranBTbWktT1lhaHJUTnhaMThZWnNGVnJhc2ctYTV2eFY4MG1Uenc?oc=5",
+     "source": "와우테일",
+     "published": "2026-12-11T22:13:03+00:00"
+    },
+    {
+     "title": "정찰위성 영상, 군이 직접 받고 AI·양자컴퓨터로 읽는다",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GRmNHbnN2VmVrZUUwa29lRW1zQ3E4Zk1fX3h5WUc1TGtkT05lY2hHamlkbUJCR2tyTlpzaVhZSzJFaUZ1WG43M2Jfa2F0eVB6WGxYZ3ZjUE1EVlFEMkJ4VkhfdVdoYmM?oc=5",
+     "source": "교수신문",
+     "published": "2026-12-10T01:30:42+00:00"
     },
     {
      "title": "양자컴퓨터發 보안 위협…국내 가상자산 거래소, 양자내성암호 도입 모색",
@@ -6994,28 +7057,28 @@
      "published": "2026-12-09T15:43:52+00:00"
     },
     {
+     "title": "빗썸, 양자컴퓨터 위협에 비트코인 지갑 교체…내년 1월까지 이전",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8wbXUxOHF3Z25QS0pvOGY3Q0JYZHdONDFBQnFHZlJoZ1hKQUxNN245dllwbHl3NWtNUk1KTGR1S0JXN2t5bUFYTDNuU3VlUQ?oc=5",
+     "source": "전자신문",
+     "published": "2026-12-11T09:10:39+00:00"
+    },
+    {
      "title": "AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vNTVZd2c0ZmN5YW14RnB5TWhlb3dKbW5xeVFDOTdBSlNRYmNmZE9qVW4yOTdBajdMbE5hcUVaRUxOMnJBWERRMkdyZkplcHk3YjJiUVcxQ09hWjBrcWdYZzFRZXJtN003U0E?oc=5",
      "source": "AI타임스",
      "published": "2026-12-08T23:52:47+00:00"
     },
     {
-     "title": "양자 이슈에 비트코인 창시자가 움직였다?",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CR0JpdWlpRGRoVW5CbXdoeGEwYUJGbDRSb0RWLW5xMnRHNFB3a0h3cy11WllrWE9MQXhGRlZxaXFuSnVnR2dHRGlGWllMZlNJTThIbkZlMGw0enc?oc=5",
-     "source": "네이버페이 머니스토리",
-     "published": "2026-12-08T01:23:31+00:00"
+     "title": "양자컴퓨터 시대 성큼, 의료기기 설계·인허가 판도 바꿀까?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkNDQtLUlyMVlTSWpqaG9JX3ZUVVFlZ1F6WC12ZE82LWN2cWt0QXg3STZFdWFtbjhMVlVuazRFVXFwUF8xYnFzOXJxcnZ5QlNwRVl6cHNpRWl3bTl5cDlPaG8ybmpKSEhzRnc?oc=5",
+     "source": "의학신문",
+     "published": "2026-12-08T20:50:00+00:00"
     },
     {
-     "title": "정찰위성 영상, 군이 직접 받고 AI·양자컴퓨터로 읽는다",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GRmNHbnN2VmVrZUUwa29lRW1zQ3E4Zk1fX3h5WUc1TGtkT05lY2hHamlkbUJCR2tyTlpzaVhZSzJFaUZ1WG43M2Jfa2F0eVB6WGxYZ3ZjUE1EVlFEMkJ4VkhfdVdoYmM?oc=5",
-     "source": "교수신문",
-     "published": "2026-12-10T01:30:42+00:00"
-    },
-    {
-     "title": "비트코인, 4만6000달러 추락에 양자컴퓨터 위협도... 겹악재에 '극도의 공포'",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNFIzNTdFYTRqYUZJZHotR0p4NmQzc0FjbHBjX0hSUDh2WFBlQjktbE9udDN3NTlpMTcyb0tibmdQV2g0aGFzU0lMcjI3UTNKYWg0OWRJWk9SWUppdVUyX0pPTHV5TVV6VldEWU9yZnNJZw?oc=5",
-     "source": "한양경제",
-     "published": "2026-12-11T01:56:52+00:00"
+     "title": "인플렉션, 스트래스클라이드대 교수와 차세대 양자컴퓨터 ‘스케일’ 개발 협력",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PVzVXUTd6NUtXaXhwa01OMjJrSUxIMU14Mkltb2dubjVWT3V1d1hpS0NObGR4OEM0dV9COUt4VGRQd3VUSHZ3S0RicFlMLTI2U2tYTlU4ampTRmdZYS1KVDNaXzNSMmkzOHN4OXJ1RQ?oc=5",
+     "source": "양자신문",
+     "published": "2026-12-09T23:00:00+00:00"
     },
     {
      "title": "클라우드플레어 CEO “비트코인 암호, 양자컴퓨터 없이도 뚫릴 수 있어”",
@@ -7024,34 +7087,16 @@
      "published": "2026-12-08T20:14:40+00:00"
     },
     {
+     "title": "비트코인, 4만6000달러 추락에 양자컴퓨터 위협도... 겹악재에 '극도의 공포'",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNFIzNTdFYTRqYUZJZHotR0p4NmQzc0FjbHBjX0hSUDh2WFBlQjktbE9udDN3NTlpMTcyb0tibmdQV2g0aGFzU0lMcjI3UTNKYWg0OWRJWk9SWUppdVUyX0pPTHV5TVV6VldEWU9yZnNJZw?oc=5",
+     "source": "한양경제",
+     "published": "2026-12-11T01:56:52+00:00"
+    },
+    {
      "title": "양자컴퓨터 보안 위협에…은행권 ’양자내성암호’ 도입 준비",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDdHMwaEVKRTd2YXNkM1ZzbzFfc0RlS25hZVRSR3FtSHZDOFNoclFtRlYzRENUMFAxVlhxVVFONjhicFhsYXdYQ2ZLRGlPN1l5NnZpU0tkX09YQ2dBcGhhZlZwYWplZXM?oc=5",
      "source": "연합뉴스TV",
      "published": "2026-12-09T04:02:00+00:00"
-    },
-    {
-     "title": "AI·양자컴퓨터發 보안 위협에 비트코인 한 달 새 반토막",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RTGRJOThnZnI2UlIzU2NZWFlHUWlqYWM2OEM1R3ZfRjNqckprMnVRVHVrem1jQ0M4SzNnSEstc19yUjZjZmNIVVh5Ym91eUZWV3d5czlDSjBWQVI4dnNOaEZJYmNmQ2dWVkhPa3Z0Q3lZSW02VnNuQUhBRdIBgAFBVV95cUxOT01OZTgybDEydFdTWF9KWEg3cVNJZnBzU0t4TkNzMk9fVjFnQ0gxVFNwY0pHaEF2NFJmM1c0SWwxTllYV1dwOV9qT25lcExkU2hqLVRfbmd5V01oS3E2cG0tVHEtaHd4bVhmcW93S0VTelNkMG1LajZoVV90YUtCcw?oc=5",
-     "source": "뉴데일리 경제",
-     "published": "2026-12-06T01:21:31+00:00"
-    },
-    {
-     "title": "비트코인, 양자컴퓨터 암호 해독 우려 완화에 5만달러 회복",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRk5EcFIybTRRbWd1TFllRWc0ZDRVbmZUWEQzeTRaUlhXcUNqMy1acW93S2w1NGxJMDF0RUZ0NUVaOGJ1Y1NJRHdoNVFzdVl5bFNSSGE2ZjJqRGhUelZISkVieWZIa0J6UVQ5TENoaVBRdDFrRTIwRkg5REw3bXg5MtIBlAFBVV95cUxNVGFXVmtMS1V4NGFpNE5TcUpLenNDbjh0Y1dKdmpPTHdZWWZCSWR0bWYzeEdlT1FIVzlTMjJ4T0VSVmpMazZDSUk4aE9BUFJiamR2ZFVwb3VUUmw4MWdUcnoxMEJOWHhZeFFEbTVxbDRSMUdOMlN0YUhFSVh0UUt6Y2FjTkt1Vm9tdUNUcHBFMTRkZmMy?oc=5",
-     "source": "Chosunbiz",
-     "published": "2026-12-09T23:49:00+00:00"
-    },
-    {
-     "title": "사이버 보안 위협에 보안주·양자컴퓨터주 동반 급등",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5weHlHOFZjYThpcUVTTnBuUTkxeUJ4LVZnTUp5WmEzZDhXSnpwb1NlWHNwWV9OM2Y1OUZ1THB1aEYyUGFoLTJIX2RKZVF3MU1NTHJOMFE1eWNDcWRWbHYtMW81cURpdzRv0gFuQVVfeXFMTW40ZG15ZzFKVlp3SmpIOGhLRkdDWUE4cUVzY0stZ0RNTHUwUE5haERaVmN0elFsLUtHWnUxSk9iRlFSODdFYXMzN1UxTkpDc2RyTzVIajRvYUl6N2N6N2lIVFhrdk1UU2Qyak9xQnc?oc=5",
-     "source": "머니투데이",
-     "published": "2026-12-07T00:15:19+00:00"
-    },
-    {
-     "title": "양자컴도 못 여는 암호, AI가 뚫나…코인株 와르르",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SQmpseGZDM21obzByR1FBYXRueTloSG54d185dWdqaXN4OF9TQ25WQWowSUlTQ1lFaWdDRU5jRkN0eDBfTmc4ZjB5NE1EMFFkanc?oc=5",
-     "source": "매일경제",
-     "published": "2026-12-04T08:35:31+00:00"
     },
     {
      "title": "피델리티 \"양자컴퓨터 위협 대비해 비트코인 새 주소로 옮겨야\"",
@@ -7064,6 +7109,24 @@
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SV1pkRnNKNVNtLTZoNWpSVjUzaWZFVmRVSVpyVE9ISWJSUDlxNzBERG8wdUNVbkVRT1l4N3VFSE5pS1VvdXNnZ0o1RE1wQQ?oc=5",
      "source": "전자신문",
      "published": "2026-12-10T02:09:11+00:00"
+    },
+    {
+     "title": "인플렉션, 1400만 파운드 규모 계약 수주…1,000큐비트 양자컴퓨터 개발",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xWUFObjFPeG1MOXpLWHM2TGZLS1pwVmtLcVY2U1hDNm9XMzZBMDNPS1NBQWEyX2E2cDVpWWFJWV80OTlmLUU0Wm5GYTRpOHhxODI1WWpxaFlTMTZGQ3l3Zm0xX0pPOWhnZlVPVldrcw?oc=5",
+     "source": "양자신문",
+     "published": "2026-12-07T23:10:00+00:00"
+    },
+    {
+     "title": "바이낸스, 양자컴퓨터 위협에 선제 대응…132억원 투입",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KQUdVTVRPZVVDcnY5bVNqMmFjeVpHSVhjSlJCZjBmdGRNcDlsMU1fSHhocVRDNThUbDFIVmVjVzNrNlBCWmNLWnNIYWMwb2RPT2tuQ2FR?oc=5",
+     "source": "지디넷코리아",
+     "published": "2026-12-07T00:11:05+00:00"
+    },
+    {
+     "title": "코인베이스, 양자컴퓨터 위협 선제 대응…내년 1월까지 비트코인 지갑 전환",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JRUJjQ0ptdEpUSXhLcE56OUVMcGpyUWRsalI1UTVpZXVTX1ZmNWs4Qi1nSGo4dG5ScFJya1dyUm1zb0RGQ3JfRlNkdUJVb0pfbDF3aE1n?oc=5",
+     "source": "지디넷코리아",
+     "published": "2026-12-11T01:28:20+00:00"
     }
    ]
   }
@@ -7131,7 +7194,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
      ],
      "ratio": [
       62.46,
@@ -7191,7 +7255,8 @@
       61.02,
       58.65,
       57.54,
-      60.28
+      60.28,
+      47.93
      ],
      "short": [
       497140,
@@ -7251,7 +7316,8 @@
       1271441,
       1112923,
       917933,
-      867570
+      867570,
+      551253
      ],
      "total": [
       795939,
@@ -7311,7 +7377,8 @@
       2083652,
       1897504,
       1595249,
-      1439206
+      1439206,
+      1150009
      ]
     },
     "interest": [
@@ -7352,13 +7419,13 @@
    "name": "시세 (Yahoo)",
    "level": "ok",
    "detail": "QNT 종가",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "경제지표 (Yahoo)",
    "level": "ok",
    "detail": "19/19개",
-   "last": "2026-12-11"
+   "last": "2026-12-12"
   },
   {
    "name": "경제지표 (FRED)",
@@ -7370,19 +7437,19 @@
    "name": "파생지표",
    "level": "ok",
    "detail": "1/1개",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "주식 풋콜비율 (CBOE)",
    "level": "ok",
    "detail": "1/1개",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "S&P500 시장폭 (자체계산)",
    "level": "ok",
    "detail": "2/2개",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "옵션 (Yahoo)",
@@ -7394,7 +7461,7 @@
    "name": "공매도 일별 (FINRA)",
    "level": "ok",
    "detail": "일별 공매도 거래 비율",
-   "last": "2026-12-10"
+   "last": "2026-12-11"
   },
   {
    "name": "공매도 잔고 (Yahoo)",
@@ -7405,13 +7472,13 @@
   {
    "name": "예측 모델",
    "level": "ok",
-   "detail": "범위: ATR 밴드 (±1 ATR), Chronos-2 · GJR-GARCH 생략: 상장 이력 132거래일 < 200일 / 방향 확률(LightGBM) 생략: 학습 표본 부족 (상장 이력 132거래일)",
-   "last": "2026-12-10"
+   "detail": "범위: ATR 밴드 (±1 ATR), Chronos-2 · GJR-GARCH 생략: 상장 이력 133거래일 < 200일 / 방향 확률(LightGBM) 생략: 학습 표본 부족 (상장 이력 133거래일)",
+   "last": "2026-12-11"
   },
   {
    "name": "뉴스 (Google News)",
    "level": "ok",
-   "detail": "기본 키워드 3개 · 47건",
+   "detail": "기본 키워드 3개 · 48건",
    "last": null
   }
  ],
@@ -7420,26 +7487,6 @@
    "tone": "down",
    "text": "근월물(2026-12-18) 풋콜비율 1.58",
    "cat": "옵션"
-  },
-  {
-   "tone": "down",
-   "text": "VIX/VIX3M 1.02: 변동성 기간구조 역전",
-   "cat": "거시"
-  },
-  {
-   "tone": "flat",
-   "text": "S&P500 50일선 상회 비율(%) 급변 -16.02 (평소의 4.1배)",
-   "cat": "거시"
-  },
-  {
-   "tone": "flat",
-   "text": "VIX3M 급변 +3.75 (평소의 2.7배)",
-   "cat": "거시"
-  },
-  {
-   "tone": "flat",
-   "text": "S&P 500 급변 -2.91% (평소의 2.7배)",
-   "cat": "거시"
   }
  ]
 }
