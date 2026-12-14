@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12 21:32 KST",
+ "generated_at": "2026-12-14 09:46 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -2958,7 +2958,6 @@
    "symbol": "069500.KS",
    "kind": "price",
    "dates": [
-    "2026-08-03",
     "2026-08-04",
     "2026-08-05",
     "2026-08-06",
@@ -3047,10 +3046,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "values": [
-    98964.0859,
     100187.3438,
     104151.6953,
     98759.375,
@@ -3139,12 +3138,13 @@
     83250.0,
     82025.0,
     83695.0,
-    78885.0
+    78885.0,
+    80085.0
    ],
-   "last": 78885.0,
-   "last_date": "2026-12-11",
-   "chg_1d": -4810.0,
-   "chg_1d_pct": -5.75,
+   "last": 80085.0,
+   "last_date": "2026-12-14",
+   "chg_1d": 1200.0,
+   "chg_1d_pct": 1.52,
    "corr60": 0.26
   },
   {
@@ -3155,7 +3155,6 @@
    "symbol": "DX-Y.NYB",
    "kind": "price",
    "dates": [
-    "2026-08-06",
     "2026-08-07",
     "2026-08-10",
     "2026-08-11",
@@ -3244,10 +3243,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-13"
    ],
    "values": [
-    99.97,
     99.6,
     99.81,
     99.82,
@@ -3336,12 +3335,13 @@
     104.74,
     104.65,
     105.67,
-    105.51
+    105.51,
+    105.461
    ],
-   "last": 105.51,
-   "last_date": "2026-12-11",
-   "chg_1d": -0.16,
-   "chg_1d_pct": -0.15,
+   "last": 105.461,
+   "last_date": "2026-12-13",
+   "chg_1d": -0.049,
+   "chg_1d_pct": -0.05,
    "corr60": 0.05
   },
   {
@@ -3352,7 +3352,6 @@
    "symbol": "JPY=X",
    "kind": "price",
    "dates": [
-    "2026-08-10",
     "2026-08-11",
     "2026-08-12",
     "2026-08-13",
@@ -3441,10 +3440,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
    ],
    "values": [
-    157.891,
     159.156,
     159.265,
     159.328,
@@ -3533,12 +3532,13 @@
     160.332,
     160.734,
     161.094,
-    161.56
+    161.56,
+    161.4
    ],
-   "last": 161.56,
-   "last_date": "2026-12-11",
-   "chg_1d": 0.466,
-   "chg_1d_pct": 0.29,
+   "last": 161.4,
+   "last_date": "2026-12-14",
+   "chg_1d": -0.16,
+   "chg_1d_pct": -0.1,
    "corr60": 0.09
   },
   {
@@ -3549,7 +3549,6 @@
    "symbol": "GC=F",
    "kind": "price",
    "dates": [
-    "2026-08-06",
     "2026-08-07",
     "2026-08-10",
     "2026-08-11",
@@ -3638,10 +3637,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-13"
    ],
    "values": [
-    4299.6001,
     4399.7002,
     4419.7002,
     4441.1001,
@@ -3730,12 +3729,13 @@
     3797.1001,
     3801.8,
     3745.8,
-    3743.7
+    3743.7,
+    3767.8
    ],
-   "last": 3743.7,
-   "last_date": "2026-12-11",
-   "chg_1d": -2.1001,
-   "chg_1d_pct": -0.06,
+   "last": 3767.8,
+   "last_date": "2026-12-13",
+   "chg_1d": 24.1001,
+   "chg_1d_pct": 0.64,
    "corr60": 0.29
   },
   {
@@ -3746,7 +3746,6 @@
    "symbol": "CL=F",
    "kind": "price",
    "dates": [
-    "2026-08-06",
     "2026-08-07",
     "2026-08-10",
     "2026-08-11",
@@ -3835,10 +3834,10 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-13"
    ],
    "values": [
-    77.29,
     78.18,
     82.13,
     83.2,
@@ -3927,12 +3926,13 @@
     82.29,
     82.01,
     81.91,
-    77.2
+    77.2,
+    77.52
    ],
-   "last": 77.2,
-   "last_date": "2026-12-11",
-   "chg_1d": -4.71,
-   "chg_1d_pct": -5.75,
+   "last": 77.52,
+   "last_date": "2026-12-13",
+   "chg_1d": 0.32,
+   "chg_1d_pct": 0.41,
    "corr60": -0.11
   },
   {
@@ -3943,7 +3943,6 @@
    "symbol": "BTC-USD",
    "kind": "price",
    "dates": [
-    "2026-09-14",
     "2026-09-15",
     "2026-09-16",
     "2026-09-17",
@@ -4032,10 +4031,10 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-14"
    ],
    "values": [
-    78163.3828,
     75612.5078,
     76150.3203,
     76403.7734,
@@ -4124,12 +4123,13 @@
     50420.1289,
     46876.6289,
     46930.4453,
-    47670.5
+    47602.0625,
+    47699.7695
    ],
-   "last": 47670.5,
-   "last_date": "2026-12-12",
-   "chg_1d": 740.0547,
-   "chg_1d_pct": 1.58,
+   "last": 47699.7695,
+   "last_date": "2026-12-14",
+   "chg_1d": 97.707,
+   "chg_1d_pct": 0.21,
    "corr60": 0.26
   },
   {
@@ -4140,7 +4140,6 @@
    "symbol": "ETH-USD",
    "kind": "price",
    "dates": [
-    "2026-09-14",
     "2026-09-15",
     "2026-09-16",
     "2026-09-17",
@@ -4229,10 +4228,10 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-14"
    ],
    "values": [
-    2514.407,
     2399.0869,
     2416.1199,
     2447.1067,
@@ -4321,12 +4320,13 @@
     1509.6072,
     1448.0616,
     1448.6273,
-    1464.01
+    1457.7064,
+    1475.96
    ],
-   "last": 1464.01,
-   "last_date": "2026-12-12",
-   "chg_1d": 15.3827,
-   "chg_1d_pct": 1.06,
+   "last": 1475.96,
+   "last_date": "2026-12-14",
+   "chg_1d": 18.2535,
+   "chg_1d_pct": 1.25,
    "corr60": 0.32
   },
   {
@@ -6391,20 +6391,20 @@
      10.0
     ],
     "call_iv": [
-     317.6,
-     328.9,
-     247.1,
-     248.8,
-     315.8,
-     283.6
+     375.8,
+     389.1,
+     292.2,
+     294.5,
+     373.8,
+     335.5
     ],
     "put_iv": [
-     312.5,
-     350.0,
-     275.0,
-     258.4,
-     303.9,
-     275.4
+     369.9,
+     414.1,
+     325.4,
+     305.9,
+     359.4,
+     325.8
     ],
     "total_call_oi": 21195,
     "total_put_oi": 14127,
@@ -6414,7 +6414,7 @@
     "pcr_vol": 0.33,
     "max_pain": 10.0,
     "atm_strike": 11.0,
-    "atm_iv": 253.6,
+    "atm_iv": 300.2,
     "label": "2026-12-18"
    },
    {
@@ -6460,20 +6460,20 @@
      77.0
     ],
     "call_iv": [
-     176.6,
-     219.1,
-     204.6,
+     181.8,
+     225.6,
      210.7,
-     206.6,
-     212.7
+     217.0,
+     212.9,
+     219.1
     ],
     "put_iv": [
-     200.2,
-     197.1,
+     206.3,
      202.9,
-     199.2,
-     193.6,
-     277.0
+     209.0,
+     205.3,
+     199.4,
+     285.2
     ],
     "total_call_oi": 30697,
     "total_put_oi": 18204,
@@ -6483,7 +6483,7 @@
     "pcr_vol": 0.44,
     "max_pain": 7.0,
     "atm_strike": 11.0,
-    "atm_iv": 205.0,
+    "atm_iv": 211.1,
     "label": "2027-01-15"
    },
    {
@@ -6529,19 +6529,19 @@
      null
     ],
     "call_iv": [
-     175.3,
-     166.2,
-     172.9,
-     157.5,
-     223.2,
-     164.1
+     177.8,
+     168.6,
+     175.4,
+     159.8,
+     226.6,
+     166.4
     ],
     "put_iv": [
-     157.8,
-     166.5,
-     150.9,
-     155.0,
-     156.1,
+     160.1,
+     168.9,
+     153.1,
+     157.2,
+     158.3,
      null
     ],
     "total_call_oi": 3544,
@@ -6552,7 +6552,7 @@
     "pcr_vol": 0.02,
     "max_pain": 8.0,
     "atm_strike": 11.0,
-    "atm_iv": 156.3,
+    "atm_iv": 158.5,
     "label": "2027-02-19"
    },
    {
@@ -6598,17 +6598,17 @@
      null
     ],
     "call_iv": [
-     151.4,
+     152.2,
+     140.5,
+     149.4,
+     153.9,
      139.6,
-     148.4,
-     152.9,
-     138.7,
-     155.8
+     156.7
     ],
     "put_iv": [
-     139.6,
-     134.5,
-     135.3,
+     140.4,
+     135.4,
+     136.1,
      null,
      null,
      null
@@ -6621,7 +6621,7 @@
     "pcr_vol": 2.27,
     "max_pain": 10.0,
     "atm_strike": 11.0,
-    "atm_iv": 152.9,
+    "atm_iv": 153.9,
     "label": "2027-05-21"
    },
    {
@@ -6647,12 +6647,12 @@
      70.0
     ],
     "call_iv": [
-     109.5,
-     116.9
+     109.8,
+     117.2
     ],
     "put_iv": [
-     99.6,
-     115.1
+     99.8,
+     115.4
     ],
     "total_call_oi": 18075,
     "total_put_oi": 1239,
@@ -6662,7 +6662,7 @@
     "pcr_vol": 5.65,
     "max_pain": 3.0,
     "atm_strike": 10.0,
-    "atm_iv": 104.5,
+    "atm_iv": 104.8,
     "label": "2028-01-21"
    },
    {
@@ -6688,12 +6688,12 @@
      4.0
     ],
     "call_iv": [
-     98.2,
-     105.5
+     98.3,
+     105.6
     ],
     "put_iv": [
-     103.3,
-     85.5
+     103.4,
+     85.6
     ],
     "total_call_oi": 571,
     "total_put_oi": 244,
@@ -6703,7 +6703,7 @@
     "pcr_vol": 1.34,
     "max_pain": 7.0,
     "atm_strike": 10.0,
-    "atm_iv": 100.8,
+    "atm_iv": 100.9,
     "label": "2029-01-19"
    }
   ]
@@ -6717,7 +6717,7 @@
      "title": "Absci Corporation (ABSI) Stock Price, News, Quote & History",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6SXNidk9nR2ZLSENta0xjd2lBMFgzSHhtZ1dWVzhzd2o3OGhFdHFIMVRUZDk0WjRFcU96aXZfZFR6RmhtdTNGU2lpYlhHb3V0eEE?oc=5",
      "source": "Yahoo! Finance Canada",
-     "published": "2026-12-12T01:45:45+00:00"
+     "published": "2026-12-12T15:54:39+00:00"
     },
     {
      "title": "Absci (ABSI) Could Be 30% Undervalued As AI Drug Discovery Buzz Builds",
@@ -6726,16 +6726,16 @@
      "published": "2026-12-09T23:18:37+00:00"
     },
     {
-     "title": "Oregon & S.W. Washington's Most Admired Companies in Healthcare",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGhrRjBkcEZ5YThQcFZPbGNpdXVxU2YydjlOXzdGUEs0aTdKVWV3aUlJVWg1X21PR0h0UGZweFRFdTVzRWZpTkFDSUhCN1Fzb095OXRnajFLTHBjdllpYzRqOUxNdEdZRXJSQktKNkhiS044ZG1UNkF4YlFYelpXX3VaSUV4QjBUdzl4N1pST2E3QTdCMl93bHRTbDhGTlE?oc=5",
-     "source": "The Business Journals",
-     "published": "2026-12-10T21:35:00+00:00"
-    },
-    {
      "title": "Absci Sees Unusually High Options Volume (NASDAQ:ABSI)",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYnV1MUNsYTVhQy1rT0VMX1dPVTUwaVNYa2p6NWxNQ3NWM0lwa3g0UUpXbUFkdjdEMEwyMlhtT3F0YU5sUjlraW9SX3dUUjVnRnVLOGExd2NwTkJGSVVhR1ZrbURGMEVQV3JrY0wzR3Iya01mVU9oV2NzUml4ZlBmWnNkNEk5aGU3TS1GMFh6TDlBTVZIRDJWbnU1dUVQX3VEMjdQWXRIYVIzWEZ1Rmc3U1h2bXo?oc=5",
      "source": "MarketBeat",
      "published": "2026-12-12T08:57:18+00:00"
+    },
+    {
+     "title": "Oregon & S.W. Washington's Most Admired Companies in Healthcare",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGhrRjBkcEZ5YThQcFZPbGNpdXVxU2YydjlOXzdGUEs0aTdKVWV3aUlJVWg1X21PR0h0UGZweFRFdTVzRWZpTkFDSUhCN1Fzb095OXRnajFLTHBjdllpYzRqOUxNdEdZRXJSQktKNkhiS044ZG1UNkF4YlFYelpXX3VaSUV4QjBUdzl4N1pST2E3QTdCMl93bHRTbDhGTlE?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-10T21:35:00+00:00"
     },
     {
      "title": "Absci to present new AI research on programmable full-length IgG",
@@ -6744,16 +6744,16 @@
      "published": "2026-12-12T00:50:25+00:00"
     },
     {
+     "title": "Absci (ABSI) Short Interest & Short Float | Updated Dec 2026",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91QTBDdlJTR0t2WHpNNjk4bG0tZ3F3YklaLUlueHNsVk1BbmFGeUplVFpKZElHUWZFOGJKVkdTazRTWFIxc1IzVUVPYkFMWWpvLWRvQmlVT2ZOVm1EeGlJZlVHMXU4bG5uUHY3cUJR?oc=5",
+     "source": "MarketBeat",
+     "published": "2026-12-09T08:00:00+00:00"
+    },
+    {
      "title": "William Blair initiated coverage on AbCellera Biologics",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmdoV3B6NWduVWE1YkVoaUlQQThud2ZvUy13dXZyNURMTzBtY256VVRxN1VCQWdkcld3YVVpTklsZjJOWHdaUUg5eU9ja00tTE9vRi10aWxsRjdVOWhEckhoVHBvSEVxUDZUV1ZTb1A1U2NxUlRHWnlwOWlyejdGR1ExUEtNdWl1OGt6NW00cmpTaUVhdHhqTHhjY1ZQaHc?oc=5",
      "source": "Quantisnow",
      "published": "2026-12-11T12:47:27+00:00"
-    },
-    {
-     "title": "Absci (NASDAQ:ABSI) Shares Up 7.9% - What's Next?",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORTlNYWdrNm9fQjdxeXhieHRwSXY2Y1U0NEJWT1Y1S29MTVVlTGlHSWJqLXRKbDB0a1E3SnA3N3FGaXphcUtWN0pOa1dMc1lZek5xWFN2STZGbl96bTRzN0FNN0hGTFRWczhhNFhXbS1FX3pIOVlyVzNoakRiRFByVlh6QVlXRUszOHc2RE02X3FWUS10U0RObmVodkNnZGpxeWEw?oc=5",
-     "source": "MarketBeat",
-     "published": "2026-12-09T17:24:04+00:00"
     },
     {
      "title": "Absci (NASDAQ:ABSI) Stock Price Down 8.7% - Time to Sell?",
@@ -6771,7 +6771,128 @@
   {
    "q": "AI 신약개발",
    "lang": "ko",
-   "items": []
+   "items": [
+    {
+     "title": "AI 신약개발 뛰어든 국내 제약사들…실제 성과는 어디까지",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12TXpidDI3eG5VQlRoUE9rVERyZDE5bXRJOUdxT2ZlVHFpeDVzcVBZUkkzRDdMVDA1cFh6NjAzam16LUhOQ09pdkxqS2lTMy0yd19KMzhqWmRFczZvYS12aVVJQm43Rnp5eURj?oc=5",
+     "source": "메디파나뉴스",
+     "published": "2026-12-07T09:05:24+00:00"
+    },
+    {
+     "title": "AI 신약 개발에 26개 연구사업 연계…‘K-문샷’ 협의회 출범",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LTkRHUjBQY2JDVVVENkZiZzdiWmIxZG5rTDBEU21Ca1Q0MEE5Q0J4SnpzWTNJdFF6QUJHYlYwMWduYmN3YTRUT0RNVk5QSDYzMWlrRG81QVBCbjg?oc=5",
+     "source": "KBS 뉴스",
+     "published": "2026-12-08T05:05:00+00:00"
+    },
+    {
+     "title": "\"AI 신약개발, 찾는 데서 '만드는 시대'로…글로벌 빅파마도 관심 커\"",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxZndtdWJPZ3hSQnVmRk8xMC1QcTc3LW5yQUlqeC1ON0FHaDc1c3FlSml6c0x2MXJNMVExYUlpWGJkMl9pRU83RWNTS2liOS1TN253YkM3WENZN1hENTk5V3Y4UURia3RUYUHSAW9BVV95cUxQTE1Nc0FKdHdHM2psaFZBY1RuRV9MMUJlY250MjF1a1RhYmZBWVRjbHR6VmtVelVkTno3SmduOXFCdm84dXBRa2d6ZzNZNDhZM0NvZXZ5WGxlbUd5N3doeUx4TWtsVUJ2WHVCVGpCZHc?oc=5",
+     "source": "머니투데이",
+     "published": "2026-12-07T06:08:07+00:00"
+    },
+    {
+     "title": "알지노믹스, 아론티어와 AI 기반 RNA 치료제 개발 MOU",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDWERjd3U3a2VkZ2RPamUyVXQ3eFplMWJMVWM4YjAtQ2tidHVramp6MEpoTUNLN1kxckR2R0J1bW10TkNveFVwMjJoeTYyNXYwUm5UUm9BamxFbmlHLTRmWjN0cjhJM0h1UHZv?oc=5",
+     "source": "히트뉴스",
+     "published": "2026-12-10T23:47:34+00:00"
+    },
+    {
+     "title": "신약개발 연구 데이터 뭉친다…정부, 26개 AI 연구사업 연계",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOLVhpTFFPSXhUMXUybEUtVGx2eXVidFM0UVR4THkyalJDLV8yRlZZNkJ1bGVaSmtlSGs1S1QxTDR5MlZfM0dlVHU2MjB1M0p0OTdpRnU2YnEzU2dYQktZY0tn?oc=5",
+     "source": "디지털데일리",
+     "published": "2026-12-08T05:00:00+00:00"
+    },
+    {
+     "title": "CES 2027 - AI 신약개발·디지털 바이오마커 전면에… ‘가전쇼’ 넘어 ‘바이오·제약 혁신 각축장’으로",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyX09QTTR1RmZxbmJOaWZRbXU0N0xsUXoyMjJxMUwxdGZPTVUtMWJTa0duYnpjcENTOFYxb2NrUWhBWmpTVDJjNHVKUmZVY0M4ajNnaEc0cDRITmMyaUFVdlBmYURKYWlLdlJ3?oc=5",
+     "source": "한국의약통신",
+     "published": "2026-12-13T15:00:00+00:00"
+    },
+    {
+     "title": "[모닝 리포트] \"쓰리빌리언, 미국 시장 진출·AI 신약 개발로 성장동력 다변화\"",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xWFY5Ql9RMU94UnBOTmpNWDl4c0c2eWRfQXNSS3RGbHg2SWJBanRKM1lOcF9PMkE1WWpvdWppX19NN2hvNEFnd2VzNkpHVXpVNGFRclR0RlMyVHpk?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-10T23:32:00+00:00"
+    },
+    {
+     "title": "식약처, AI 신약 개발 가이드라인 제정… 규제 불확실성 낮춘다",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZNE1sdS1hcUp4bXJYYWNHQlpGbVQ3Rld1aHNqRVB3cm9Ga1dzNTUtSEdmMmlEOVF0LU1RS1NMZVlzQ0xCMmxvSnpybjRnZUJxUnRpem9adURmbGFTdEZZRFg4UURLbG1CeXRrcllMbndWS1l60gF0QVVfeXFMTVk0TWx1LWFxSnhtclhhY0dCWkZtVDdGV3Voc2pFUHdyb0ZrV3M1NS1IR2YyaUQ5UXQtTVFLU0xlWXNDTEIybG9KenJuNGdlQnFSdGl6b1p1RGZsYVN0RllEWDhRREtsbUJ5dGtyWUxud1ZLWXo?oc=5",
+     "source": "IT조선",
+     "published": "2026-12-13T23:20:53+00:00"
+    },
+    {
+     "title": "K-문샷 AI 신약 미션 사업 협의회 출범…연구 역량 결집 본격화",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0SEdSQUotbXBFRF9lTHFLak90UEtKdGk4bGp5NkUzaERTb19JcTJUUmlRbnhqZWpidTUxb3FpX1RfOXZWMXRNZVlXQkdOZw?oc=5",
+     "source": "전자신문",
+     "published": "2026-12-08T05:24:01+00:00"
+    },
+    {
+     "title": "서울대, 세계 단백질 구조 예측 대회 2개 분야 석권…AI 신약 개발 기술 경쟁력 입증",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45OEw3MUhHZFlVWjlqSG5xdWxpYk82SFYyeEdHTkI1RlVVMkJLYmZJWkRxY0RvOXRkVXpZd2kxaVhMTE00TVcxemtnWTdDQk45Z2pjRlFGSFh4SDhwa2FmR1V6OHUyb1E?oc=5",
+     "source": "인공지능신문",
+     "published": "2026-12-07T04:18:06+00:00"
+    },
+    {
+     "title": "AI로 혁신신약 개발 앞당긴다…'K-문샷' 26개 연구사업 역량 결집",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YVFdkMHQycWFoa1FqQ1FISjdOWm9vTEwwNmhERlptMFA1NFI3RldZXzRvTkN5TlU2X3ZmS1J2RUNWbUw0blBiZ1NhcmJld0pqX0h0V3BUNU93UjFLSU01VdIBeEFVX3lxTE5yS2VJMjlneHB2c18wZ2xZcFhFbmpNLVJIQ0lWNFB5dDg3eHJyUXJUZ2pTNEpNTWVzTGFmRER5QlJQWlNLTHRvQzg0SGdGYWo3RTY2RXZVM1NqQkltTkNsTTFWa1FhRlhkcUlCbXc2c05RaGkwRlFkMA?oc=5",
+     "source": "뉴시스",
+     "published": "2026-12-08T05:00:00+00:00"
+    },
+    {
+     "title": "서울대 연구진, AI 신약개발 국제대회 두 분야 세계 1위",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KRnp5aDd2ajMxT1NPY1VFUmFxNVVRaXJDajlENU91SzduNF9PUzZjdTgtOGxOVm9lbHlQeGtUX3l5RnNOZzF2cTZ4TWoyeXkwcTJySWtWVUxwOHVMNmhtTQ?oc=5",
+     "source": "아시아경제",
+     "published": "2026-12-08T23:30:17+00:00"
+    },
+    {
+     "title": "알지노믹스, 아론티어와 RNA 치료제 개발 협력…AI 설계 기술 적용",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tUGdtUElRS3R4SXczNThUTGJwSUJLUGE1c0laU0FsMW1XNm9HTUFYMHFRcXE3NUk0MmVxZjlpSkxCV2ppTnlGME02RkdEVXhkRF9Yb3ZYRUR2QQ?oc=5",
+     "source": "한국경제",
+     "published": "2026-12-10T23:28:38+00:00"
+    },
+    {
+     "title": "신약 개발 속도 높이는 AI 에이전트 발카이, 2.5억 달러 투자유치",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1xN19Ka0tjTVZNWVNkODdTWWNtU2ZQTlowc2lpdGw0WVhURG5KWFZtaUhjT0ZHeXRranNCYjAySGhSVEdrSEQ3ZmF0ZDZkc0k?oc=5",
+     "source": "와우테일",
+     "published": "2026-12-11T21:54:28+00:00"
+    },
+    {
+     "title": "복합질환 신약 후보물질 설계 효율 높이는 생성형 AI 개발",
+     "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxNZldMOG12V212WVhkdGNVY3ViT2dfNXpYZnI1UVozWFZna0JyQ3I4a0g0Zm42Tjh0TVRQdEVtQ0dMeFJfRmg2QlNVTldCUlZmeEgwRzBwV2N6LTl4cmVia00zNHBKbFdUXzFoY2dLVFhzYnpSUnBNT2h2czU5N0xubzZiYjhLMHlkOC1RWGhlZnNRTXI4UDBxMm5ydGkxUURsaE5GS0lxQTFsZGVKbVNIQTBBc0tQU3NTa09MQkRhdmVSdndLREUwczJqVWlGUVAtUTQ2VmlJdXVDQTVJMWczVmJuaHB4ZFJlWDhrNEtDWDYyVjZsTjJkRTdhZUlDNHJNM180ejZNTFhvZWUzc1NqQkd5UU1hZ1dlaEI5LWdFSDVfU3Q2Z0hGR0h6THd2WDZGODBLa0daMFZHendMMWt6N3Y0RVczRXI0VjdfLWhqNnJ2UG9LbjZZTG9HbGdVNnU3bmRtMUswWmY2NGFZSjRJODR4OHpEbC15V3NiSWg4UE5EdmtjUlJVMXJMOVRvRU9xUlA0aVhNSDNyZWNs?oc=5",
+     "source": "BRIC",
+     "published": "2026-12-11T04:17:57+00:00"
+    },
+    {
+     "title": "AI 신약개발 확산에 커지는 ‘바이오 소부장’⋯K바이오 기회 잡나",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BYzg0TUs3akVEYnE5UjhtckQ1WTJXbVk0QzA2YW9jd2p5RmMtaFo0VlVoTlF0NGxaTWJxbTFEcC1ZQ0VLaVRJZUVqbndRcHF6cmdrbQ?oc=5",
+     "source": "이투데이",
+     "published": "2026-12-13T02:00:00+00:00"
+    },
+    {
+     "title": "내년 1월 JP모건 , '특허절벽 돌파구-AI 신약개발' 최대 화두",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wNEtBbWtBNjQ2WHY3MTZUb3ZiUTd4WnNKRW1GUl95MnJSZVJzLUR2bXdVUVBJMlJzY0wxOUxEYlUxNVlCbG5sbXI1elk0Vi1BTEF6SDdrSjFFbHpqWmRqWDQtWjdSdzZrOTlJ?oc=5",
+     "source": "메디파나뉴스",
+     "published": "2026-12-11T03:10:00+00:00"
+    },
+    {
+     "title": "오믹인사이트 \"AI 신약개발, 승부처는 데이터…공간생물학으로 노화 신약 도전\"",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uc3BQZWh5bkV6ODJQSEJNc0ZIM0FwV0lCMWVqelItOHd6RHMzT003QzNHYjlCNDVIOVRFcElsclhiQWRqVUE4UGFlTkZWeElyZEd0RURlR05WS2E0dkk3UVkzTG1oUkZPQWfSAW9BVV95cUxQV3Y5dllCQ01hZlBzaWRndVlocG5KWWhmcWI3YmFqSkJDNzJNZEtiWmJQTVFtZlZ5ZzlLM2RvX21SYV80ckJnbDRRTzZ1czZBbG1Tb05uS3Q2WmhBYm1lcU1CdmJjZGhwUnQ4WnFWSjQ?oc=5",
+     "source": "머니투데이",
+     "published": "2026-12-08T05:50:50+00:00"
+    },
+    {
+     "title": "오믹인사이트, AI·공간생물학 기술로 노화 신약개발 나선다",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rUWhxLU9mYUJuUXk5QkRhRUN5WkxUalA2VUZkU3FvN082ZEhRMHdBc2VSRVdnTWJ3UGk1WmplWG9VOTNXVW1kaTVlQ1N4Ym9sWG4zM201cGNJUQ?oc=5",
+     "source": "한국경제",
+     "published": "2026-12-07T01:24:23+00:00"
+    },
+    {
+     "title": "K-문샷 AI신약 개발 앞당긴다…산·학·연 협력체계 가동",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjSndIYXd2YlhfYjh2bS1BdXFHM2RpbDFGQWJKSFlBcnF4eWlFaGlWR09jd2sxM3JKQmJUM204VmhQMWhfQlJWQm1pcWI2eER0Y2RPVEtSMC1YRnFVZlRSWHlyTmh1d1XSAWxBVV95cUxOMFpZWDJUUFk1dmFXYmNCVDlBMzkwWXFjWnhhYzVGXzh0eW41YnNuM19fN1BhVmNvNEhLNUpIb0tOUU84Qy0zbnp2OE4xdmRiTDFNN0VKSGRiZFE0eUdSNEp5bEpBMlRZdjk2MmI?oc=5",
+     "source": "머니투데이",
+     "published": "2026-12-08T05:00:00+00:00"
+    }
+   ]
   }
  ],
  "short": {
@@ -7053,9 +7174,9 @@
  },
  "mode": "single",
  "macro_notes": {
-  "US02Y": "Yahoo 2YY=F로 대체 (원인: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30))",
-  "T10Y2Y": "Yahoo ^TNX−2YY=F로 대체 (원인: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30))",
-  "HYOAS": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)"
+  "US02Y": "FRED_API_KEY가 전달되지 않아 키 없는 CSV 경로를 시도했으나 응답 없음. 워크플로 env 설정과 Secret 이름을 확인하세요 · Yahoo 2YY=F 대체도 실패(시세 1개)",
+  "T10Y2Y": "FRED_API_KEY가 전달되지 않아 키 없는 CSV 경로를 시도했으나 응답 없음. 워크플로 env 설정과 Secret 이름을 확인하세요 · Yahoo ^TNX−2YY=F 대체도 실패(시세 1개)",
+  "HYOAS": "FRED_API_KEY가 전달되지 않아 키 없는 CSV 경로를 시도했으나 응답 없음. 워크플로 env 설정과 Secret 이름을 확인하세요 · 대체 없음"
  },
  "status": [
   {
@@ -7068,12 +7189,12 @@
    "name": "경제지표 (Yahoo)",
    "level": "ok",
    "detail": "19/19개",
-   "last": "2026-12-12"
+   "last": "2026-12-14"
   },
   {
    "name": "경제지표 (FRED)",
    "level": "fail",
-   "detail": "0/3개 · 누락 US02Y, T10Y2Y, HYOAS (Yahoo 2YY=F로 대체 (원인: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)))",
+   "detail": "0/3개 · 누락 US02Y, T10Y2Y, HYOAS (FRED_API_KEY가 전달되지 않아 키 없는 CSV 경로를 시도했으나 응답 없음. 워크플로 env 설정과 Secret 이름을 확인하세요 · Yahoo 2YY=F 대체도 실패(시세 1개))",
    "last": null
   },
   {
@@ -7121,7 +7242,7 @@
   {
    "name": "뉴스 (Google News)",
    "level": "ok",
-   "detail": "기본 키워드 3개 · 8건",
+   "detail": "기본 키워드 3개 · 28건",
    "last": null
   }
  ],
