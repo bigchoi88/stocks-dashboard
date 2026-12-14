@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 09:47 KST",
+ "generated_at": "2026-12-14 10:27 KST",
  "demo": false,
  "stocks": [
   {
@@ -11,7 +11,7 @@
    "chg_pct": -12.23,
    "events": 6,
    "date": "2026-12-11",
-   "warn": 1
+   "warn": 0
   },
   {
    "ticker": "ABSI",
@@ -22,7 +22,7 @@
    "chg_pct": -0.85,
    "events": 0,
    "date": "2026-12-11",
-   "warn": 1
+   "warn": 0
   },
   {
    "ticker": "QNT",
@@ -33,7 +33,7 @@
    "chg_pct": -2.18,
    "events": 1,
    "date": "2026-12-11",
-   "warn": 1
+   "warn": 0
   }
  ]
 }
