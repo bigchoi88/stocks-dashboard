@@ -42,6 +42,10 @@ jobs:
           key: hf-chronos-2-v1
 
       - name: 데이터 수집·계산
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          FINRA_CLIENT_ID: ${{ secrets.FINRA_CLIENT_ID }}
+          FINRA_CLIENT_SECRET: ${{ secrets.FINRA_CLIENT_SECRET }}
         run: |
           mkdir -p data
           python scripts/fetch_data.py
