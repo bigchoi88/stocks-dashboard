@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 12:32 KST",
+ "generated_at": "2026-12-18 11:44 KST",
  "demo": false,
  "stocks": [
   {
@@ -9,9 +9,9 @@
    "mode": "leverage",
    "close": 12.29,
    "chg_pct": 3.8,
-   "events": 5,
+   "events": 4,
    "date": "2026-12-16",
-   "warn": 2
+   "warn": 0
   },
   {
    "ticker": "ABSI",
@@ -31,9 +31,9 @@
    "mode": "single",
    "close": 54.01,
    "chg_pct": -0.72,
-   "events": 1,
+   "events": 2,
    "date": "2026-12-16",
-   "warn": 2
+   "warn": 0
   }
  ]
 }
