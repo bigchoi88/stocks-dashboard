@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 12:23 KST",
+ "generated_at": "2026-12-26 12:22 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -29,9 +29,9 @@
    "profile": {
     "expense_pct": 1.35,
     "aum": 56560704,
-    "avg_volume": 702800,
-    "nav": 15.4448,
-    "premium_pct": 16.8,
+    "avg_volume": 709510,
+    "nav": 18.0316,
+    "premium_pct": 0.05,
     "inception": "2025-10-20"
    }
   },
@@ -56,9 +56,9 @@
    "profile": {
     "expense_pct": 0.75,
     "aum": 11538856,
-    "avg_volume": 287029,
-    "nav": 6.8099,
-    "premium_pct": 16.74,
+    "avg_volume": 291554,
+    "nav": 7.9696,
+    "premium_pct": -0.25,
     "inception": "2025-12-15"
    }
   },
@@ -83,9 +83,9 @@
    "profile": {
     "expense_pct": 1.3,
     "aum": 15342351,
-    "avg_volume": 695879,
-    "nav": 9.4348,
-    "premium_pct": 17.23,
+    "avg_volume": 707280,
+    "nav": 11.0511,
+    "premium_pct": 0.08,
     "inception": "2025-10-22"
    }
   }
@@ -2950,12 +2950,12 @@
     86.93,
     86.89,
     85.05,
-    82.7331
+    82.73
    ],
-   "last": 82.7331,
+   "last": 82.73,
    "last_date": "2026-12-24",
-   "chg_1d": -2.3169,
-   "chg_1d_pct": -2.72,
+   "chg_1d": -2.32,
+   "chg_1d_pct": -2.73,
    "corr60": -0.45
   },
   {
@@ -4526,11 +4526,11 @@
     27897.9199,
     27528.2598,
     27865.0391,
-    28003.5117
+    28003.5098
    ],
-   "last": 28003.5117,
+   "last": 28003.5098,
    "last_date": "2026-12-24",
-   "chg_1d": 138.4727,
+   "chg_1d": 138.4707,
    "chg_1d_pct": 0.5,
    "corr60": 0.77
   },
@@ -4723,11 +4723,11 @@
     10125.6201,
     9662.6396,
     9831.2695,
-    9743.2529
+    9743.25
    ],
-   "last": 9743.2529,
+   "last": 9743.25,
    "last_date": "2026-12-24",
-   "chg_1d": -88.0166,
+   "chg_1d": -88.0195,
    "chg_1d_pct": -0.9,
    "corr60": 0.79
   },
@@ -5117,11 +5117,11 @@
     106.16,
     106.11,
     106.37,
-    106.064
+    106.06
    ],
-   "last": 106.064,
+   "last": 106.06,
    "last_date": "2026-12-24",
-   "chg_1d": -0.306,
+   "chg_1d": -0.31,
    "chg_1d_pct": -0.29,
    "corr60": 0.29
   },
@@ -5133,6 +5133,7 @@
    "symbol": "JPY=X",
    "kind": "price",
    "dates": [
+    "2026-08-21",
     "2026-08-24",
     "2026-08-25",
     "2026-08-26",
@@ -5221,10 +5222,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24",
-    "2026-12-25"
+    "2026-12-24"
    ],
    "values": [
+    158.883,
     158.904,
     159.139,
     159.223,
@@ -5313,13 +5314,12 @@
     161.691,
     161.692,
     161.609,
-    161.809,
-    161.879
+    161.809
    ],
-   "last": 161.879,
-   "last_date": "2026-12-25",
-   "chg_1d": 0.07,
-   "chg_1d_pct": 0.04,
+   "last": 161.809,
+   "last_date": "2026-12-24",
+   "chg_1d": 0.2,
+   "chg_1d_pct": 0.12,
    "corr60": -0.11
   },
   {
@@ -5724,7 +5724,6 @@
    "symbol": "BTC-USD",
    "kind": "price",
    "dates": [
-    "2026-09-26",
     "2026-09-27",
     "2026-09-28",
     "2026-09-29",
@@ -5813,10 +5812,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-25"
+    "2026-12-24",
+    "2026-12-26"
    ],
    "values": [
-    84406.4531,
     84458.0859,
     83502.6094,
     83622.4297,
@@ -5905,13 +5904,14 @@
     44984.3203,
     47983.5195,
     46998.7852,
-    49302.7812
+    49187.4961,
+    49452.3008
    ],
-   "last": 49302.7812,
-   "last_date": "2026-12-25",
-   "chg_1d": 2303.9961,
-   "chg_1d_pct": 4.9,
-   "corr60": 0.33
+   "last": 49452.3008,
+   "last_date": "2026-12-26",
+   "chg_1d": 264.8047,
+   "chg_1d_pct": 0.54,
+   "corr60": 0.35
   },
   {
    "key": "ETH",
@@ -5921,7 +5921,6 @@
    "symbol": "ETH-USD",
    "kind": "price",
    "dates": [
-    "2026-09-26",
     "2026-09-27",
     "2026-09-28",
     "2026-09-29",
@@ -6010,10 +6009,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-25"
+    "2026-12-24",
+    "2026-12-26"
    ],
    "values": [
-    2695.2131,
     2686.9268,
     2688.6687,
     2676.7222,
@@ -6102,13 +6101,14 @@
     1485.674,
     1545.0103,
     1524.1122,
-    1562.09
+    1559.9957,
+    1571.58
    ],
-   "last": 1562.09,
-   "last_date": "2026-12-25",
-   "chg_1d": 37.9778,
-   "chg_1d_pct": 2.49,
-   "corr60": 0.44
+   "last": 1571.58,
+   "last_date": "2026-12-26",
+   "chg_1d": 11.5842,
+   "chg_1d_pct": 0.74,
+   "corr60": 0.45
   },
   {
    "key": "CIFR",
@@ -8487,40 +8487,40 @@
      14.0
     ],
     "call_iv": [
-     178.1,
-     114.1,
-     144.5,
+     193.0,
      123.4,
-     89.1,
-     84.4,
-     84.2,
-     84.8,
-     84.4,
-     84.8,
-     87.1,
-     88.7,
-     91.4,
+     156.3,
+     133.2,
+     96.5,
+     91.0,
+     91.0,
+     91.6,
+     91.2,
+     91.8,
      93.8,
-     95.3,
-     96.9
+     96.1,
+     98.8,
+     101.6,
+     103.1,
+     104.7
     ],
     "put_iv": [
-     106.3,
-     103.1,
+     115.6,
+     112.5,
+     98.4,
+     97.7,
      92.2,
+     91.0,
+     90.2,
+     89.5,
      90.6,
-     85.2,
-     84.4,
-     83.4,
-     82.8,
-     83.8,
-     83.6,
-     86.1,
-     71.9,
-     80.5,
-     105.5,
-     111.3,
-     85.9
+     90.2,
+     93.0,
+     77.7,
+     86.7,
+     114.1,
+     120.3,
+     93.8
     ],
     "total_call_oi": 55175,
     "total_put_oi": 25069,
@@ -8530,7 +8530,7 @@
     "pcr_vol": 0.46,
     "max_pain": 14.0,
     "atm_strike": 13.5,
-    "atm_iv": 83.8,
+    "atm_iv": 90.5,
     "label": "2026-12-31"
    },
    {
@@ -8586,24 +8586,24 @@
      7.0
     ],
     "call_iv": [
-     133.2,
-     140.8,
-     105.3,
-     93.8,
-     93.8,
-     93.6,
-     97.5,
-     100.8
+     137.9,
+     145.7,
+     109.0,
+     97.1,
+     97.1,
+     96.9,
+     101.0,
+     104.3
     ],
     "put_iv": [
-     105.5,
-     98.8,
-     93.8,
+     109.0,
+     102.3,
+     96.9,
+     95.5,
+     96.1,
      92.4,
-     92.8,
-     89.3,
-     84.6,
-     89.8
+     87.5,
+     93.0
     ],
     "total_call_oi": 18648,
     "total_put_oi": 8118,
@@ -8613,7 +8613,7 @@
     "pcr_vol": 0.38,
     "max_pain": 13.0,
     "atm_strike": 14.0,
-    "atm_iv": 93.3,
+    "atm_iv": 96.6,
     "label": "2027-01-08"
    },
    {
@@ -8669,24 +8669,24 @@
      64.0
     ],
     "call_iv": [
-     118.4,
-     119.1,
-     102.5,
-     105.2,
-     99.3,
-     99.8,
-     100.3,
-     102.5
+     121.1,
+     121.9,
+     104.9,
+     107.6,
+     101.7,
+     102.1,
+     102.6,
+     105.1
     ],
     "put_iv": [
-     104.7,
-     102.7,
-     99.8,
-     98.0,
-     96.7,
-     96.4,
-     95.7,
-     94.1
+     107.0,
+     105.1,
+     102.1,
+     100.4,
+     99.0,
+     98.6,
+     97.9,
+     96.5
     ],
     "total_call_oi": 781890,
     "total_put_oi": 367343,
@@ -8696,7 +8696,7 @@
     "pcr_vol": 0.47,
     "max_pain": 22.0,
     "atm_strike": 14.0,
-    "atm_iv": 98.0,
+    "atm_iv": 100.3,
     "label": "2027-01-15"
    },
    {
@@ -8752,24 +8752,24 @@
      3.0
     ],
     "call_iv": [
-     122.1,
-     108.6,
-     104.3,
-     100.9,
-     98.2,
-     97.9,
-     98.4,
-     99.0
+     124.2,
+     110.5,
+     106.3,
+     102.6,
+     99.9,
+     99.6,
+     100.2,
+     100.8
     ],
     "put_iv": [
-     105.1,
-     101.4,
-     98.4,
-     95.7,
-     95.3,
-     94.9,
-     94.5,
-     90.6
+     107.0,
+     103.1,
+     100.2,
+     97.5,
+     97.0,
+     96.6,
+     96.3,
+     92.2
     ],
     "total_call_oi": 4592,
     "total_put_oi": 4518,
@@ -8779,7 +8779,7 @@
     "pcr_vol": 0.4,
     "max_pain": 13.0,
     "atm_strike": 14.0,
-    "atm_iv": 96.8,
+    "atm_iv": 98.4,
     "label": "2027-01-22"
    },
    {
@@ -8835,24 +8835,24 @@
      6.0
     ],
     "call_iv": [
-     117.4,
-     111.9,
-     103.3,
-     103.1,
-     102.7,
-     100.2,
-     100.8,
-     100.6
+     118.9,
+     113.5,
+     104.8,
+     104.6,
+     104.1,
+     101.6,
+     102.2,
+     102.0
     ],
     "put_iv": [
-     107.0,
-     102.9,
-     101.0,
-     99.1,
-     98.0,
-     95.5,
-     97.1,
-     93.8
+     108.4,
+     104.3,
+     102.3,
+     100.6,
+     99.4,
+     96.9,
+     98.4,
+     95.1
     ],
     "total_call_oi": 3907,
     "total_put_oi": 6085,
@@ -8862,7 +8862,7 @@
     "pcr_vol": 0.63,
     "max_pain": 13.0,
     "atm_strike": 14.0,
-    "atm_iv": 100.4,
+    "atm_iv": 101.8,
     "label": "2027-01-29"
    },
    {
@@ -8918,24 +8918,24 @@
      3.0
     ],
     "call_iv": [
-     122.7,
-     112.1,
-     115.8,
-     112.8,
-     112.4,
-     112.9,
-     114.2,
-     112.4
+     123.6,
+     113.1,
+     116.9,
+     113.8,
+     113.4,
+     113.9,
+     115.1,
+     113.4
     ],
     "put_iv": [
-     115.2,
-     112.1,
-     110.5,
-     106.2,
-     108.2,
-     106.4,
-     105.8,
-     105.0
+     116.3,
+     113.1,
+     111.5,
+     107.1,
+     109.2,
+     107.4,
+     106.7,
+     106.0
     ],
     "total_call_oi": 158541,
     "total_put_oi": 90165,
@@ -8945,7 +8945,7 @@
     "pcr_vol": 0.38,
     "max_pain": 20.0,
     "atm_strike": 14.0,
-    "atm_iv": 110.3,
+    "atm_iv": 111.3,
     "label": "2027-02-19"
    }
   ]
@@ -8962,28 +8962,22 @@
      "published": "2026-12-24T20:17:19+00:00"
     },
     {
-     "title": "아이렌, 화요일 주가 8.5% 하락한 이유는?",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPX2pCNVIzNmRRU2Y1YmFWellYOFN4bzE4RVd3UEp2eUUxc1hBaFE3aFN6ckh2TG5ENWozRV92aF8wOUFqbzlwV19LR3Y1Vlh6RTU5OXhzenRVRFNieENLc3JyQTdjZG12aXFmX3dudlhPRnJOQlV5T1BMZmxWZlFoby0yYlhYZFhVc1FSSGlLbWZNdXp6U0NDeUFyM3VVRkxFTFk5N2ExNnZ6MEEyVGswNXZScmdLMmVXYXV2aVZxa3JtZXd4NkhrMkpoOU14akRKUUItMjlpclV1VHRXUzZuTU5mSzMyNjFrcWMzZnI2Y1ViUThPSjNUaURVcFJoaEpuelJ2UjNsUQ?oc=5",
-     "source": "Benzinga",
-     "published": "2026-12-23T01:00:16+00:00"
-    },
-    {
-     "title": "아이렌·코히런트, 美 개장 초 3%대 하락",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LMk9NZHJrSmF4dmRHUlBnYU1mbVlvZkFuZGU3LVRibk1Rd3ZZYmNhRmpjSEdMc3JaaUY4MVpwalNrM0NrNjRSME92VkVJbjAtYjM1Tm1B0gFbQVVfeXFMTmtDWGlwMmJIX0hzaG9SV2xETE1qUXhiODk2ODA2d0dXWm42RkJKWDQ3RVVxbjlLVDZ1bFhUamVYZGNYT3RCWTVDNndaM2ZCQjZxZG0zTndiZk9xWQ?oc=5",
+     "title": "아이스먼 “코어위브 파산 가능성”…아이렌 25조원 자본지출 약정",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HMkMxYWJLWWliZmlobUltN2JBSVc4aGQwYTZsRkZNbVZ2NFhZRlBKRlN4RnhiUGxlOVl6NGZzLTlwS1hOVWpqVUEybjVJdzJ40gFWQVVfeXFMT0xMaVBvVVBGR3ZaVWJYNjRhWV9RTU9qYVFwZTB5RlNSNWJZSGxJTnZLYVdjVlhuNkxOb2IxVVlGZVFwUGxSMnhhQkpyM3YwTFBXS0VNNWc?oc=5",
      "source": "토큰포스트",
-     "published": "2026-12-23T14:58:50+00:00"
-    },
-    {
-     "title": "美 수출통제 불똥, AI 데이터센터 관련주 강타",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lRGhqbHE3U2Y4di1mNHBzYnVpMHZjQVMyUC1iRGQ1Z2lHVktGQnhnVkk2SVplZG9hY2pEVU9obklhbVpLWHRxWklVZkFxdTVQeDZNUG5nQjJyNlItUHNiQ9IBYEFVX3lxTE5lRGhqbHE3U2Y4di1mNHBzYnVpMHZjQVMyUC1iRGQ1Z2lHVktGQnhnVkk2SVplZG9hY2pEVU9obklhbVpLWHRxWklVZkFxdTVQeDZNUG5nQjJyNlItUHNiQw?oc=5",
-     "source": "연합뉴스",
-     "published": "2026-12-22T21:37:31+00:00"
+     "published": "2026-12-22T15:40:29+00:00"
     },
     {
      "title": "빅테크 반등에도 데이터센터주 약세… 네비우스 6.4% 급락",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xZUprWE1ydWlZM3lqQWUwY3J5MXR1OVNyQld4c19GdF9YNjBhYWEtZXVxLWJobXZIVF8xaFh2dkJqTmdzOGdjcXAxUlNTYVJsdUNXWTNmMHcxZ3F4VFluRi1HZTZINHhYNnJYSnd3NlDSAXRBVV95cUxNY0JGZWl2aFdNcS1kMTRUUmJhOHl2ajNXdWh3WUF5WS0tWVRlLTdtaFJHaExjZDRnWHNLdWMxSmtQQVZ5MG5meENjZEJ2Szhfc0tTY1B6cFNzOEY1c25FMldKdHEwakVyMHZvcEFlaGNmZ3pjTw?oc=5",
      "source": "IT조선",
      "published": "2026-12-21T21:59:13+00:00"
+    },
+    {
+     "title": "美 수출통제 불똥, AI 데이터센터 관련주 강타",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lRGhqbHE3U2Y4di1mNHBzYnVpMHZjQVMyUC1iRGQ1Z2lHVktGQnhnVkk2SVplZG9hY2pEVU9obklhbVpLWHRxWklVZkFxdTVQeDZNUG5nQjJyNlItUHNiQ9IBYEFVX3lxTE5lRGhqbHE3U2Y4di1mNHBzYnVpMHZjQVMyUC1iRGQ1Z2lHVktGQnhnVkk2SVplZG9hY2pEVU9obklhbVpLWHRxWklVZkFxdTVQeDZNUG5nQjJyNlItUHNiQw?oc=5",
+     "source": "연합뉴스",
+     "published": "2026-12-22T21:37:31+00:00"
     },
     {
      "title": "'8.6조→2.5조' 서학개미 코인주 순매수 1년새 71% 급감",
@@ -8998,12 +8992,6 @@
      "published": "2026-12-21T22:08:22+00:00"
     },
     {
-     "title": "아이스먼 “코어위브 파산 가능성”…아이렌 25조원 자본지출 약정",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HMkMxYWJLWWliZmlobUltN2JBSVc4aGQwYTZsRkZNbVZ2NFhZRlBKRlN4RnhiUGxlOVl6NGZzLTlwS1hOVWpqVUEybjVJdzJ40gFWQVVfeXFMT0xMaVBvVVBGR3ZaVWJYNjRhWV9RTU9qYVFwZTB5RlNSNWJZSGxJTnZLYVdjVlhuNkxOb2IxVVlGZVFwUGxSMnhhQkpyM3YwTFBXS0VNNWc?oc=5",
-     "source": "토큰포스트",
-     "published": "2026-12-22T15:40:29+00:00"
-    },
-    {
      "title": "美 대중 수출통제 충격 확산…AI 데이터센터 관련주 줄줄이 급락",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ybGk4eFRyRDFENlhaZmxhTVFjcDZLWWNzUnpmaVRrYnlyOE1qVUliZzM1OUNsSUdXYVJLS0JydjVCcm1uRm9oS2F5dGJHV0lzbjlaamZB?oc=5",
      "source": "헤럴드경제",
@@ -9014,6 +9002,12 @@
      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNWUtrQVBWdUoybFNJdUJSSF93V25RRDQ2WmIzVDZoNnBDZzJrMV9BQU93LWV6VmNqbmNRMkJjam4xVlVHZXYtbkFuU21jUWF5Qm1iTDY4bnlKWXFCcG1uYWZFZmd1OXFKcC0zQWpVWWhPOU96Y2gxYkc2NnFEcDdnVm1KT3g1aV83RG13OHJLbEdGYWQzOXlJdUlMdGpjUzBOMmpKZExFTC0teDR4OHlwVW9Xbm94M2NLZExoLTMzWnZyaTdJbGxmZnZOdUFYb0ROck41UmpQdk5jT2FYWDRtQmN0d255X3VkU0llMnRTeUFoc0JxMjF1NEM5d2tFYVNZYmo3RkhaTkphZUlMTGcyNndWUjVRRWh2Q0cwN0wtTGdDelJNWjNQTl9OZWhTUlZJNDhqZVczdHRtRFZQazdRMU9B?oc=5",
      "source": "Benzinga",
      "published": "2026-12-23T01:00:16+00:00"
+    },
+    {
+     "title": "CoreWeave’s Capacity Is “3x More Than Every Neocloud Combined,” Cantor Says. Scale Should Help It Win the Financing Squeeze",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWGtUSjV3em1DN1VDN2hkM0RqNWVJem94QnRUUTN1dE1kbmNTdWMxdXdyQ0tWal9jUTBWa3FLR2FLUUM0anZQWXJQWHJwTnRGOEZFbG1sbTBvdk9PODl1WG1hM0dmZGNLaG1UTWdBTFJzYVgyQzFQUnBiSVZJUVV2enBFUlZHZlZmbWozYXpWRWlEOGhMbE9QbEdKRFRrX1h6TnNOV0NuMWtTSzNXU2NlQllSZVJEdnFqUHZFWnFaMTh1ZW5ZT2RCV284b2N6MUhxejdyV1lpRE5RektxaEV6aDJn?oc=5",
+     "source": "TIKR.com",
+     "published": "2026-12-25T23:53:41+00:00"
     },
     {
      "title": "샌디스크 주가 6% 급락···미 의회 AI 반도체 수출 규제 법안 통과 여파",
@@ -9029,15 +9023,9 @@
    "items": [
     {
      "title": "IREN Limited (IREN) stock price, news, quote and history",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wOGNBVEtpVy1BWm1pejVnVU8zVXJsa2gwT1pJMHhnNHNLa25waUxVSmpGMWRxZGplYWdPZlRfOWlobWhHVFZ2VF9Hck81MlJCMlE?oc=5",
-     "source": "Yahoo Finance UK",
-     "published": "2026-12-23T00:41:41+00:00"
-    },
-    {
-     "title": "IREN Limited (IREN) stock price, news, quote and history",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMcnRxYjFYeDlfdUtNb2xvdmx5WGtMUDNaVjFQN0ktXzQ5YWNXVERPVWNRMUhxNjBpcTFuSkxVOHNyM0lkME9MNUVvRHh4bEx2ZWc?oc=5",
-     "source": "Yahoo Finance Singapore",
-     "published": "2026-12-22T15:49:48+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jaXRxZ0RuejlLRWIwWTRRU2RSSTVELWlmZWgycjJlMTM2WVlWVzlLQ0RpZTVqY3RmMjNsNlJ5aG1uREJ1WXdvU29SeDRPZHRKRFE?oc=5",
+     "source": "Yahoo Finance Australia",
+     "published": "2026-12-24T00:05:36+00:00"
     },
     {
      "title": "IREN Limited climbs 8% as it hopes to extend its gain (IREN)",
@@ -9052,10 +9040,10 @@
      "published": "2026-12-21T15:12:36+00:00"
     },
     {
-     "title": "IREN Limited Market Cap – FWB:F8P",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aeWJhYUxOd2VyZmcxWnNhSERSYjRRSXZ4QjhILUpoNWl5bzhFYjJDR213c2llUGtKWE9DZWQ3QXlNVjhRNS03WjRSTDV3M0x3c2g3QnlBSXVDXzV5Q25fTWktcHFJUVd4ZnI4ZUdCLWhrMEJB?oc=5",
+     "title": "IREN Limited Market Cap – NASDAQ:IREN",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBib2E5ZTVrbktBZDVMd29SdXBMcnpBdFhYYW9NcEllOUtXb295RWZ1M1ZNM09zSll6ZlRFN3RzeXZnWXNqODV3YW9RcUJrOUUyMkpSd1AyTnp1c3dKQlN1a2QyMEZTRnFaVHgydXlQbWpidF8yb2tHZjdR?oc=5",
      "source": "TradingView",
-     "published": "2026-12-23T04:16:46+00:00"
+     "published": "2026-12-25T18:09:43+00:00"
     },
     {
      "title": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
@@ -9070,16 +9058,16 @@
      "published": "2026-12-22T21:30:00+00:00"
     },
     {
+     "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNUVOd0lLVHJiemVEcG16Y0xJYUV2ajNwVG9TX0xQc3BBRElGMHVhNlExS1gybEtnd0tqSzVWeFBydkxwcEFtUUZraC1ZSGNUVW9seTdMenh1YkVyUFJQaTUydUtudTA2WkVFSnFvYnBmeFZvYUVPaGVHOU5CQWpLc0pGZ1ZIX2lZOEpYMFdXVUI3cnhNQVZHYQ?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-25T11:41:37+00:00"
+    },
+    {
      "title": "Cantor Fitzgerald's Brett Knoblauch Slashed His IREN Target to $24 From $47 but Calls the AI Sell-Off an Entry Point. Still, IREN Is Down 63% This Year",
      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOTHNEMFZfRldlZm5rcmhMcU43bHZ3aUJUN2t4X2E0UGhZQ19sZHpMaEZiT3RrUUx4czdnZkItRGdXUE5WYU40TlJDZTdNNG9aTGUxZlZnSHI3emNpREZKT0RoeGh2TEo4WTY4cDZnZXN6LTl3LU55eUxVeDQ4VktzQzVQZzQ2VjhpaUtjUEUwWXZSVkJSNV9teDAybFlvaTVqMnJLVzJiNGdyTWt6c2ZEbEE2WjV0ZEV4eWRkOTRqb1ZqeUhCNnNSUjJHSEJlMGZVTmR2RTNNelFqWmplQ01aQ2dqV0xRazljV2hvQmlqZkZLbXJoM21ITDZDcEdwLW1FRFRMWnE1Rm5NV1dDZUpkLXlfZ3lEQXVP?oc=5",
      "source": "24/7 Wall St.",
      "published": "2026-12-21T17:06:00+00:00"
-    },
-    {
-     "title": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2FFcHRKNENuQ2pFTGpMMVpDTFpRc1RwYlBtLUc2VXJ6YUw0OElycVQtTmNNMG9tM1RJdVdlTVhpY00tX0xpaFdENHNFbVJ6UjBDRndkQ1kzOWRUNlhxd2phMENRVnN5MmVVX1VxMDZIazBHOHpkQzhoeUpGWmdiT2haY0czd1NMTGEtNFlKYVpaU00wX056Mw?oc=5",
-     "source": "Yahoo Finance",
-     "published": "2026-12-24T17:53:29+00:00"
     },
     {
      "title": "IREN: AI Revenue Is Scaling, But Cash Flow Is The Real Test (Rating Downgrade)",
@@ -9088,10 +9076,10 @@
      "published": "2026-12-24T11:40:59+00:00"
     },
     {
-     "title": "IREN Limited (IREN) options chain – Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGV6cWlzTHJVZ1p6Y29IQmxXU19YTDF0UHg4QkRqMG9DUTBTM09OMWZtVVFVRnBpUTlFUFF2c2djX1VUdzFEZ3c2QlI1SEZReXd6cGdDQUozVVk4c0liWEIwcUJROFFMWUtmT1VtaUgtMkJvZDVMRjlKREdGSnlPTk1tTDRWTkQtOHNRVFdJVkZfZw?oc=5",
-     "source": "Yahoo Finance Singapore",
-     "published": "2026-12-20T00:52:08+00:00"
+     "title": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2FFcHRKNENuQ2pFTGpMMVpDTFpRc1RwYlBtLUc2VXJ6YUw0OElycVQtTmNNMG9tM1RJdVdlTVhpY00tX0xpaFdENHNFbVJ6UjBDRndkQ1kzOWRUNlhxd2phMENRVnN5MmVVX1VxMDZIazBHOHpkQzhoeUpGWmdiT2haY0czd1NMTGEtNFlKYVpaU00wX056Mw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-24T17:53:29+00:00"
     },
     {
      "title": "IREN drops 10% amid weakness in technology shares (IREN)",
@@ -9118,16 +9106,22 @@
      "published": "2026-12-23T15:40:42+00:00"
     },
     {
+     "title": "IREN vs. CIFR: Which Stock Could Lead the 2027 AI Infrastructure Race?",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGpqU0c4MjMyY2w1NlY5MXEzY2xEWGEyMXpNMlh5aXE0WnhTa0JUdWluLUZJNzJxZWVzSEpoeWtTWnZTMUpDaDdoZHZNNENHVnhkSG9iX1o2bUpkT1FTbE45aHUyYzQ1S0xoak10dUthVDk0TVNHZVpRbHJNeUVSeUV3QXNkb1Z2QTNKZTRpMlYtcnM?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-21T14:14:00+00:00"
+    },
+    {
      "title": "Iren Is Down Over 80% From Its High. Here's What Has to Happen for the Stock to Double in 2027.",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTWNNT1cxMjZXX25FdU51bTFKSFpIaFNuTlJPMDZQSnppREVBN29tOFk4RFlJT0luX0V6RzRBUi1xaUlKdmJyNnJaQzRhWWRqVlU0SGhMNmFtVFIwNGF0aXRxOTFsOUtqTm9jVTMyd1B4SkwtNXJpLW1qQjRiSl9IVUV3VXVuS3pwYkhyWnR3aHE?oc=5",
      "source": "Yahoo Finance",
      "published": "2026-12-23T14:58:01+00:00"
     },
     {
-     "title": "IREN vs. CIFR: Which Stock Could Lead the 2027 AI Infrastructure Race?",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGpqU0c4MjMyY2w1NlY5MXEzY2xEWGEyMXpNMlh5aXE0WnhTa0JUdWluLUZJNzJxZWVzSEpoeWtTWnZTMUpDaDdoZHZNNENHVnhkSG9iX1o2bUpkT1FTbE45aHUyYzQ1S0xoak10dUthVDk0TVNHZVpRbHJNeUVSeUV3QXNkb1Z2QTNKZTRpMlYtcnM?oc=5",
+     "title": "IREN Posts 86% AI Cloud Margin: Can It Sustain This Level?",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFMyb3pKMkpYX3ZOQy16RVZkRjZDVmx4VWtYWXZUbmVkQW1WQ0lMUzZjRWlXUVM1ZzY4eVJlS0NueEI1dHk1MnFBV1NRWWl6Q2VOanl2SXRKVDBDNTBJV1NDcmtsbUJXUVVrTUxWdTFSaVNqajFWbk9pUWZpRXk3ZW1jSnFnZFlZX2RLemxQRQ?oc=5",
      "source": "Yahoo Finance",
-     "published": "2026-12-21T14:14:00+00:00"
+     "published": "2026-12-22T13:50:00+00:00"
     },
     {
      "title": "IREN Emerges as a Top 2027 Pick Despite Jim Cramer’s Skepticism",
@@ -9136,16 +9130,16 @@
      "published": "2026-12-24T12:46:23+00:00"
     },
     {
+     "title": "Daily Short Sale Tracking: IREN Ltd's Short Volume Increased by 4 Million, With a Short Sale Ratio of 15%",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVBWVFpqcXNJN0J6T0RYbDBvNGMwU1k3X3lqWkg2LXU1NGxLV1RudWpHX3lmVGl3UUhNYUNzdXJXNmFGVTVDZW02UHdVNE1FalFTNWp2QlRNUmpQQ0pzNkxiRkYzdjU2aHhZRVRONWFuSy1TTmZ5YmppSTE3bHJydENRLURMR0dtdDZPMUg0bDZKc05CWWFxR0lEUGRpOGxGTVVmQVZB?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-25T14:51:03+00:00"
+    },
+    {
      "title": "Unusual Options Activity: IREN Ltd up 9.1%. The Most Active Call Contract Surges 130%, With 3,510 Contracts Traded.",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdnphQVI5ZnFjaTB2SU1vQzAzb0dqWXZNeWRIYUxxUFhoVFN3WFZzY3dETmN0THg3bGY4VWJCMmlOTEJ5V0laWktyMWM4ZnhiSDY1TFBtd2syZFpPeW1Kb2lQbmJaeDgtVzYyV0ZhaW9oUXNBaUJmelRoY2IyUTRHRmV0Tnl5c0ExLVdHMW1hUldwVk5RdjNiWA?oc=5",
      "source": "Moomoo",
      "published": "2026-12-24T17:46:08+00:00"
-    },
-    {
-     "title": "IREN Stock Jumps 7.5% as 3.2 GW of Texas Projects Get Base Load Status",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcU9DWkMtT3RHbU1mbXN0UVJSZmFjUm1TZWFLaFdyNFBneHBFeUtZT3FPR3VwbXg1OGR0MWU3UTB6akljVVZlUUtxWERZZVdJZ1Rfc1hLNHNnbzU2Y1Z3ZmpYV0xGOVZneU5MTTdSdFBKM0k3ejNacmU4WDN1Um5Fd3ZxSGdZVzVEOEF0Vkg2WkMzUEg4clBDWkxvRWNRdzNSZXBiNVYzVmdxNW1vUlBzQUJRdw?oc=5",
-     "source": "24/7 Wall St.",
-     "published": "2026-12-20T16:42:00+00:00"
     }
    ]
   },
@@ -9166,12 +9160,6 @@
      "published": "2026-12-21T04:46:00+00:00"
     },
     {
-     "title": "텍사스, 비트코인 채굴사에 새 전력 요금 체계 부과",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mS3d4RTBJOUxaVFdiWGJic0JLZ0NabmszejNOZVhEcmdFQWU4Y21MMnBLRHR0U2pGbllERExnSTNrUzNwaXZSUGJXZHhaU2Iw?oc=5",
-     "source": "블루밍비트",
-     "published": "2026-12-18T21:54:24+00:00"
-    },
-    {
      "title": "비트디어 테크놀로지스 그룹(BTDR), 3개월 만에 주가 70% 증발...월가 잇단 눈높이 하향",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpdU80aFh6RU1QMi1jRXlVZ1M2YzhrMnpwNG1EZEtGelB5NU1EMUs4YXBPQThMLWR3VjdhR2VYYVUwS0VHbzl5MXJuRWRab0JOSGdsb2hUSkhZeFM2dEwwVXM4RWlENmZjUUUxTU1VMzI4cmUwb1E?oc=5",
      "source": "인포스탁데일리",
@@ -9182,6 +9170,12 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NWUJ0aWhmZ1l2X1c1QzlHeldpeHk1RFB2WDc1Z29IN2w3dDZZb2Zod3RtM0VrVkRuYzIycmJIZFJWRUJLWHdTVnh6NDhGeTZSVng2YUtGNVpiOERBVjE4VHJBSEozMmVFYXBIRll3?oc=5",
      "source": "아시아투데이",
      "published": "2026-12-21T02:28:32+00:00"
+    },
+    {
+     "title": "채굴사 AI 용량 1.5GW 가동…라이엇은 계약 1,151MW 중 25MW만 임대료 낸다",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XN2duazhLRkJCVE9GcFVrT2xZM1hjelYtV2dmZmtLVXZlZnFzUllSc25NS2N2S0t6X21Va2tydC1wTGJjOFgtS290LUJpb1NaYU96VzFR?oc=5",
+     "source": "위키트리",
+     "published": "2026-12-25T17:04:00+00:00"
     },
     {
      "title": "비트코인 매입 열풍 탔던 국내 비트맥스…보유 BTC 전량 매각 계획에 주가 30% 급등",
@@ -9196,10 +9190,16 @@
      "published": "2026-12-19T19:30:49+00:00"
     },
     {
-     "title": "EU, 러시아 비트코인 채굴 인프라 겨냥…GIS마이닝 등 7개 기업과 직간접 거래 금지",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ucFV5WkJNUkZtNktzSElJbTRoQXBVQkxnVjdrZXpPODVtdXRXNGdvTGM5M3VKZGRQTm1RdHZaN0kxQi12T0FFa1FRVGNwcjM3ZkloREZB?oc=5",
-     "source": "위키트리",
-     "published": "2026-12-20T13:01:00+00:00"
+     "title": "비트코인 채굴·수탁사 AI 전력 용량 1.5GW 집계…매출 연계 1108MW",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94MVRwbzAyaFVTN2gwZk9sUzQ5clVOZmtUampkQ3JjOUJTVEJxV3Bnd0xnSzJYZThubTdMNXl5WWRXYk9BQks2NWh3SFg5cENB0gFWQVVfeXFMUHBfRU1kUy02amZxOWU5UVZYQVpfd2RBTUVwM21YZEx5bFduVjhLY0dIX3hVMjZmUF9MQ3NhSGx3c0pGZXJRa2ZvVUV4clJSX0VWUUcyWXc?oc=5",
+     "source": "토큰포스트",
+     "published": "2026-12-25T16:23:24+00:00"
+    },
+    {
+     "title": "비트코인 채굴사, 해시프라이스 리스크를 빅테크 AI 리스 리스크로 교환",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tUlNJSUxNSWNLMndrQWVHMHR6NWZMVjFpbWd6aFo1LVBfZzhBbTh1UmozXzNEVzY4UXByVjBZS01lTjBITEpOMUtyMXJyUWNMSWtDcXNzbXdyQ0Fkd1lBR2EwVnk3N3A2cm1VaDZ1S1FxX1g1STZF?oc=5",
+     "source": "FinanceFeeds",
+     "published": "2026-12-24T11:11:19+00:00"
     },
     {
      "title": "[데일리픽] 반에크가 본 2027년 비트코인…앤트로픽, 데이터센터 확보 총력",
@@ -9208,16 +9208,16 @@
      "published": "2026-12-21T08:05:00+00:00"
     },
     {
+     "title": "AI는 비트코인의 내러티브를 빼앗았지만, 암호화폐 최대 사용자가 될 수 있다",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5T05BanVMTUpVQ2p1TFl5ckQzZ3ZEenJQdTQ4aEJPeHdlT3pmMVdnOTRNdmJ4WjNtcUw3THhRWVJIXzZZZjdxUk9tTUV1a3J5LUQ2Z01KNTJVSTU0MWtDS19hOVNlRGNxWlZ1SVZ6dVpiMlljb0VxU1ZkYVFNVnM?oc=5",
+     "source": "PANews",
+     "published": "2026-12-25T09:14:32+00:00"
+    },
+    {
      "title": "미국 채굴업체들 AI 인프라로 사업 확장…삼성전자·SK하이닉스에도 기회",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtMi0xcnE3bERpYWRnc09QVk9Ia0IyaGZnNmp3ZW1sdk9KaUpScEZzaXhIeEpXeXNNcTBaMG5MMmQwU3BDcU10NFFhMWo1N1REN2RPREc1OWlhM1NaeXoyX0ticURLQXpfVnEwQUFldEVIRmfSAXdBVV95cUxObTZKV3N1cjZyMDJUT1Jjd0poc2FJQ0hlM0JmSmtzYTNJN2VQQkFPMmNkQm5DUVhHc1BBYi1uRk9OdnY1ZDA3bTF0ajhBUjhuWFRLYjVrZC1lbkRrQUhsWnhjY3pPZFpMZFlMS3pjUU11SVJqdWF0bw?oc=5",
      "source": "핀포인트뉴스",
      "published": "2026-12-23T22:15:37+00:00"
-    },
-    {
-     "title": "라이트코인(LTC), 실물 구리 토큰 'CuTT' 도입 추진…채굴 수익 원자재 전환 길 연다",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mUjNzVjVQMXlObHgxaGpqejA0VzdzTWZxQ0tFNExZNDRXd1djV2lvU2xsMzN0WVJjamJEU2JMZGpEMHlrUnIxQnFxX216QUtMQnVJa2VQSm5tcUV3aUxSdTl2TWg1T0k?oc=5",
-     "source": "제민일보",
-     "published": "2026-12-18T05:50:23+00:00"
     },
     {
      "title": "비트코인 채굴사 아이오닉디지털, BTC 전량 매도 이유?",
@@ -9226,16 +9226,10 @@
      "published": "2026-12-23T14:16:13+00:00"
     },
     {
-     "title": "마라톤디지털($MARA), ‘중립’ 하향…채굴 의존·부채 부담",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiRHNQQ0VxUHA3bUdHOUxaaVJzbDZqUGUwMjNPU1hPbmlhcXdXRzB5ZlBLTU1QdnJ1REZlaFhucnFSS3pHQ0pBYTRidnJ3dF9BTHpQYTJB0gFbQVVfeXFMT0lYZjRYN2VLWC1lUEtYU2Y3TENqRmVWSWhmdXB2SHRua3BfeU8yUGZZVFIzVHJPd2M0cnFoa3MyVmZCX2ZjTE5sWXoxRkNTOFRqNHpiWERIdkh1NA?oc=5",
-     "source": "토큰포스트",
-     "published": "2026-12-22T03:56:49+00:00"
-    },
-    {
-     "title": "테라울프, 켄터키 가구 전기료 1억 달러 깎아주겠다지만…고지서 감소폭은 전력회사도 모른다",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUVlFVGVTc0c4a0VyTGJ5aml3Nl9IdUtSczAxSWpuWEtyM01HTjRHbkYwOHA1YmFGOW5yNlpSMGdpbWVNTmpLSFNSc2tPbFRhZHpTSU5B?oc=5",
+     "title": "EU, 러시아 비트코인 채굴 인프라 겨냥…GIS마이닝 등 7개 기업과 직간접 거래 금지",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ucFV5WkJNUkZtNktzSElJbTRoQXBVQkxnVjdrZXpPODVtdXRXNGdvTGM5M3VKZGRQTm1RdHZaN0kxQi12T0FFa1FRVGNwcjM3ZkloREZB?oc=5",
      "source": "위키트리",
-     "published": "2026-12-19T17:03:00+00:00"
+     "published": "2026-12-20T13:01:00+00:00"
     },
     {
      "title": "비트코인 채굴장 우주로 간다…태양광 위성 기반 채굴 특허 공개",
@@ -9250,6 +9244,12 @@
      "published": "2026-12-23T09:35:36+00:00"
     },
     {
+     "title": "테라울프, 켄터키 가구 전기료 1억 달러 깎아주겠다지만…고지서 감소폭은 전력회사도 모른다",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUVlFVGVTc0c4a0VyTGJ5aml3Nl9IdUtSczAxSWpuWEtyM01HTjRHbkYwOHA1YmFGOW5yNlpSMGdpbWVNTmpLSFNSc2tPbFRhZHpTSU5B?oc=5",
+     "source": "위키트리",
+     "published": "2026-12-19T17:03:00+00:00"
+    },
+    {
      "title": "비트코인 반토막에도 2배 껑충…올해 20% 이상 오른 암호화폐株 5선",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yX29pU1JFWlhrQzVCbnhGbk9JZjhFUV8zRU1WV0tNUFVXay14eXZ6S2xsZks4RFNRM1M4QXduNzk5bnl1dEh5ek5FMWlRNE1zcGRyS1ExN1lub1JIUFhhY0RVMktPMWR3Ny05RUhHUGE0U2c?oc=5",
      "source": "디지털투데이",
@@ -9260,12 +9260,6 @@
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KNjNvQmExbF9IX1BHcUlMRktCQUNrbU83cklWMnN3bnl1VHRncENLbUNRMG1LN3dKdjZ2aVNYS0tzVkwxOEZCd19EV29jWHZMTG5vVmFn?oc=5",
      "source": "위키트리",
      "published": "2026-12-19T11:31:00+00:00"
-    },
-    {
-     "title": "[데일리픽] 비트코인 채굴업계 수익성 '빨간불'…앤트로픽 음성 기능 '퀵 라이트' 공개",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kMXE2OE9hMjlHd1ZjU1A3ZmYtcDQwVk1LRXZyRVA1anFZUjhVaVg0ZTNIV0ZXcVJRQWtrS2FLSlo2QjZYQl9BWW9EVXBKZlZydFRDN0NLZ3hha2dYcmZBbjhiQTZnTkpSX1RFSGFOVk5sRkE?oc=5",
-     "source": "디지털투데이",
-     "published": "2026-12-18T08:00:00+00:00"
     },
     {
      "title": "[데일리픽] 나홀로 1492% 오른 코인…'모두의 AI' 관심 이어질까",
@@ -10356,7 +10350,7 @@
    "name": "경제지표 (Yahoo)",
    "level": "ok",
    "detail": "19/19개",
-   "last": "2026-12-25"
+   "last": "2026-12-26"
   },
   {
    "name": "경제지표 (FRED)",
@@ -10409,26 +10403,11 @@
   {
    "name": "뉴스 (Google News)",
    "level": "ok",
-   "detail": "기본 키워드 3개 · 51건",
+   "detail": "기본 키워드 3개 · 50건",
    "last": null
   }
  ],
  "events": [
-  {
-   "tone": "down",
-   "text": "IRE 시장가가 NAV 대비 +16.80%",
-   "cat": "괴리"
-  },
-  {
-   "tone": "down",
-   "text": "IREG 시장가가 NAV 대비 +16.74%",
-   "cat": "괴리"
-  },
-  {
-   "tone": "down",
-   "text": "IREX 시장가가 NAV 대비 +17.23%",
-   "cat": "괴리"
-  },
   {
    "tone": "up",
    "text": "근월물(2026-12-31) 풋콜비율 0.45",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 12:24 KST",
+ "generated_at": "2026-12-26 12:22 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -1760,12 +1760,12 @@
     86.93,
     86.89,
     85.05,
-    82.7331
+    82.73
    ],
-   "last": 82.7331,
+   "last": 82.73,
    "last_date": "2026-12-24",
-   "chg_1d": -2.3169,
-   "chg_1d_pct": -2.72,
+   "chg_1d": -2.32,
+   "chg_1d_pct": -2.73,
    "corr60": -0.39
   },
   {
@@ -3336,11 +3336,11 @@
     27897.9199,
     27528.2598,
     27865.0391,
-    28003.5117
+    28003.5098
    ],
-   "last": 28003.5117,
+   "last": 28003.5098,
    "last_date": "2026-12-24",
-   "chg_1d": 138.4727,
+   "chg_1d": 138.4707,
    "chg_1d_pct": 0.5,
    "corr60": 0.54
   },
@@ -3533,11 +3533,11 @@
     10125.6201,
     9662.6396,
     9831.2695,
-    9743.2529
+    9743.25
    ],
-   "last": 9743.2529,
+   "last": 9743.25,
    "last_date": "2026-12-24",
-   "chg_1d": -88.0166,
+   "chg_1d": -88.0195,
    "chg_1d_pct": -0.9,
    "corr60": 0.5
   },
@@ -3927,11 +3927,11 @@
     106.16,
     106.11,
     106.37,
-    106.064
+    106.06
    ],
-   "last": 106.064,
+   "last": 106.06,
    "last_date": "2026-12-24",
-   "chg_1d": -0.306,
+   "chg_1d": -0.31,
    "chg_1d_pct": -0.29,
    "corr60": 0.11
   },
@@ -3943,6 +3943,7 @@
    "symbol": "JPY=X",
    "kind": "price",
    "dates": [
+    "2026-08-21",
     "2026-08-24",
     "2026-08-25",
     "2026-08-26",
@@ -4031,10 +4032,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24",
-    "2026-12-25"
+    "2026-12-24"
    ],
    "values": [
+    158.883,
     158.904,
     159.139,
     159.223,
@@ -4123,13 +4124,12 @@
     161.691,
     161.692,
     161.609,
-    161.809,
-    161.879
+    161.809
    ],
-   "last": 161.879,
-   "last_date": "2026-12-25",
-   "chg_1d": 0.07,
-   "chg_1d_pct": 0.04,
+   "last": 161.809,
+   "last_date": "2026-12-24",
+   "chg_1d": 0.2,
+   "chg_1d_pct": 0.12,
    "corr60": 0.02
   },
   {
@@ -4534,7 +4534,6 @@
    "symbol": "BTC-USD",
    "kind": "price",
    "dates": [
-    "2026-09-26",
     "2026-09-27",
     "2026-09-28",
     "2026-09-29",
@@ -4623,10 +4622,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-25"
+    "2026-12-24",
+    "2026-12-26"
    ],
    "values": [
-    84406.4531,
     84458.0859,
     83502.6094,
     83622.4297,
@@ -4715,13 +4714,14 @@
     44984.3203,
     47983.5195,
     46998.7852,
-    49302.7812
+    49187.4961,
+    49452.3008
    ],
-   "last": 49302.7812,
-   "last_date": "2026-12-25",
-   "chg_1d": 2303.9961,
-   "chg_1d_pct": 4.9,
-   "corr60": 0.23
+   "last": 49452.3008,
+   "last_date": "2026-12-26",
+   "chg_1d": 264.8047,
+   "chg_1d_pct": 0.54,
+   "corr60": 0.22
   },
   {
    "key": "ETH",
@@ -4731,7 +4731,6 @@
    "symbol": "ETH-USD",
    "kind": "price",
    "dates": [
-    "2026-09-26",
     "2026-09-27",
     "2026-09-28",
     "2026-09-29",
@@ -4820,10 +4819,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-25"
+    "2026-12-24",
+    "2026-12-26"
    ],
    "values": [
-    2695.2131,
     2686.9268,
     2688.6687,
     2676.7222,
@@ -4912,13 +4911,14 @@
     1485.674,
     1545.0103,
     1524.1122,
-    1562.09
+    1559.9957,
+    1571.58
    ],
-   "last": 1562.09,
-   "last_date": "2026-12-25",
-   "chg_1d": 37.9778,
-   "chg_1d_pct": 2.49,
-   "corr60": 0.25
+   "last": 1571.58,
+   "last_date": "2026-12-26",
+   "chg_1d": 11.5842,
+   "chg_1d_pct": 0.74,
+   "corr60": 0.24
   },
   {
    "key": "XBI",
@@ -5806,7 +5806,7 @@
      9.19
     ],
     "q_ret": [
-     -7.86,
+     -7.87,
      -0.17,
      7.35
     ]
@@ -5851,7 +5851,7 @@
   "notes": [],
   "ensemble": {
    "q_ret": [
-    -7.3,
+    -7.31,
     -0.15,
     6.93
    ],
@@ -7143,20 +7143,20 @@
      1.0
     ],
     "call_iv": [
-     100.8,
-     92.6,
-     79.7,
-     88.5,
-     88.7,
-     93.4
+     103.1,
+     94.9,
+     81.6,
+     90.6,
+     90.8,
+     95.3
     ],
     "put_iv": [
-     114.8,
-     122.3,
-     75.0,
-     108.2,
-     104.7,
-     109.4
+     117.2,
+     125.0,
+     77.0,
+     110.7,
+     107.2,
+     111.9
     ],
     "total_call_oi": 30539,
     "total_put_oi": 21220,
@@ -7166,7 +7166,7 @@
     "pcr_vol": 1.46,
     "max_pain": 7.0,
     "atm_strike": 9.0,
-    "atm_iv": 98.3,
+    "atm_iv": 100.7,
     "label": "2027-01-15"
    },
    {
@@ -7212,20 +7212,20 @@
      30.0
     ],
     "call_iv": [
-     103.5,
-     94.1,
-     89.5,
-     93.9,
-     93.6,
-     96.1
+     104.3,
+     95.1,
+     90.2,
+     94.8,
+     94.3,
+     96.9
     ],
     "put_iv": [
-     91.8,
-     83.4,
-     86.7,
-     85.8,
-     87.1,
-     95.2
+     92.6,
+     84.2,
+     87.5,
+     86.6,
+     87.8,
+     96.1
     ],
     "total_call_oi": 6924,
     "total_put_oi": 1059,
@@ -7235,7 +7235,7 @@
     "pcr_vol": 0.84,
     "max_pain": 8.0,
     "atm_strike": 9.0,
-    "atm_iv": 89.9,
+    "atm_iv": 90.7,
     "label": "2027-02-19"
    },
    {
@@ -7281,19 +7281,19 @@
      null
     ],
     "call_iv": [
-     107.0,
-     105.6,
-     106.4,
-     99.1,
-     105.6,
-     104.9
+     107.3,
+     105.9,
+     106.8,
+     99.5,
+     106.0,
+     105.3
     ],
     "put_iv": [
-     104.7,
-     103.6,
-     101.0,
-     99.9,
-     99.4,
+     105.0,
+     103.9,
+     101.3,
+     100.2,
+     99.7,
      null
     ],
     "total_call_oi": 7803,
@@ -7304,7 +7304,7 @@
     "pcr_vol": 0.3,
     "max_pain": 8.0,
     "atm_strike": 9.0,
-    "atm_iv": 99.5,
+    "atm_iv": 99.9,
     "label": "2027-05-21"
    },
    {
@@ -7342,12 +7342,12 @@
     "call_iv": [
      null,
      null,
-     102.1,
-     105.7
+     102.4,
+     106.0
     ],
     "put_iv": [
-     108.4,
-     103.3,
+     108.8,
+     103.6,
      null,
      null
     ],
@@ -7359,7 +7359,7 @@
     "pcr_vol": 0.56,
     "max_pain": 2.0,
     "atm_strike": 9.0,
-    "atm_iv": 102.1,
+    "atm_iv": 102.4,
     "label": "2027-06-17"
    },
    {
@@ -7380,7 +7380,7 @@
      null
     ],
     "call_iv": [
-     119.3
+     119.6
     ],
     "put_iv": [
      null
@@ -7393,7 +7393,7 @@
     "pcr_vol": 0.0,
     "max_pain": 2.0,
     "atm_strike": 8.0,
-    "atm_iv": 119.3,
+    "atm_iv": 119.6,
     "label": "2027-07-16"
    },
    {
@@ -7419,12 +7419,12 @@
      166.0
     ],
     "call_iv": [
-     126.4,
-     108.2
+     126.6,
+     108.4
     ],
     "put_iv": [
-     86.2,
-     98.8
+     86.3,
+     98.9
     ],
     "total_call_oi": 20307,
     "total_put_oi": 1270,
@@ -7434,7 +7434,7 @@
     "pcr_vol": 2.81,
     "max_pain": 3.0,
     "atm_strike": 10.0,
-    "atm_iv": 103.5,
+    "atm_iv": 103.6,
     "label": "2028-01-21"
    }
   ]
@@ -7451,16 +7451,16 @@
      "published": "2026-12-21T13:00:00+00:00"
     },
     {
-     "title": "Cathie Wood's Ark Invest weekly update: loads up Absci, cuts Nvidia stake (ARKK)",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWdyMUhCcE9LMVFBZkhZdzhLZWo1bzl0OTZpN1A0dWRGVk1ReU5qMjNzR1Y2eWIwYXNVaEFFaEw2dmU5QzdZdDhSYS1QLUR5MXBVcDZ3ZTRrT0s0bTlabENqWHEyb3FKZGpsNUU5QjF3bWNrOGZWQkJoYjdnNVBJaGo0WGtlekVIQV9XR05ha0xsNHZhVjlQamVWd0R6YW1hSlBrMk9mT19BLUc3?oc=5",
-     "source": "Seeking Alpha",
-     "published": "2026-12-21T12:10:08+00:00"
-    },
-    {
      "title": "Absci Corporation reports phase 2a data for pattern hair loss",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzJQOHVSMDRmWVgxQmt3RUJsdXQ3YzQ4V1hlTi1iazcxODdxRmVYMnJPNlhqQ08yWVk0dnNENk1BZjh4NEVjZW03clJsdWc0d3lkNEdTbER0S0xPcW5MUXE2aUplZ3VfUC1ETlNEdWZqQUppYjFJeWQ2RGlBeUxqQmtESFVVSU0xSjI5SDBwcVFqb3VIdWpZbA?oc=5",
      "source": "PMLiVE",
      "published": "2026-12-22T11:30:14+00:00"
+    },
+    {
+     "title": "Cathie Wood's Ark Invest weekly update: loads up Absci, cuts Nvidia stake (ARKK)",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWdyMUhCcE9LMVFBZkhZdzhLZWo1bzl0OTZpN1A0dWRGVk1ReU5qMjNzR1Y2eWIwYXNVaEFFaEw2dmU5QzdZdDhSYS1QLUR5MXBVcDZ3ZTRrT0s0bTlabENqWHEyb3FKZGpsNUU5QjF3bWNrOGZWQkJoYjdnNVBJaGo0WGtlekVIQV9XR05ha0xsNHZhVjlQamVWd0R6YW1hSlBrMk9mT19BLUc3?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-21T12:10:08+00:00"
     },
     {
      "title": "Cathie Wood's Ark Invest weekly update: loads up Absci, cuts Nvidia stake",
@@ -7469,16 +7469,16 @@
      "published": "2026-12-21T12:10:08+00:00"
     },
     {
-     "title": "Absci to Participate in the J.P. Morgan 2027 Healthcare Conference",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVRmeFQ5amRjSWFEdmFNZWtnMWhtTXVVM1R5NlRwMTJWbDYzQ09GVTFKV05jdnhuT1lKOXBPNjItWC1sYUN3S0RrNlExNkNrNnNrS293TGQ2Q0M1TlNoa2toOHAyOW9TZV9Ceml1cUZHcnhrNVFDc0xac3R2NmFLZmZPN0toZ0M4OUZOdUo4STBhWmUzTTY4aUxaMFhoeXBsb1JPTWNneVFzcGtVSW9yRlA0VVNwSGlEdmc?oc=5",
-     "source": "www.marketscreener.com",
-     "published": "2026-12-21T13:00:05+00:00"
-    },
-    {
      "title": "Executive Insights: ABS-201 and the Case for Regenerative Hair Restoration",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYkJmdzFnemJPQjJobndBbE85QXp6Qm05STlyczI4UXlRa1E4V0R3M1dFb0x2MTF2ZTNBZi1tTGhLSXdUOVFMNkozbmx6VmwwTnhVemNqR0oyWjY0YVlVcnZrSDUtbmZjZ2l5TG5VcC1CZmNwRjVKTWN3ZXpfSVVQMVNXNHAyVEtjNzlKam5JMW94cnBxdUFxNk1EemdFUy1p?oc=5",
      "source": "Dermatology Times",
      "published": "2026-12-22T14:01:40+00:00"
+    },
+    {
+     "title": "Absci to Participate in the J.P. Morgan 2027 Healthcare Conference",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVRmeFQ5amRjSWFEdmFNZWtnMWhtTXVVM1R5NlRwMTJWbDYzQ09GVTFKV05jdnhuT1lKOXBPNjItWC1sYUN3S0RrNlExNkNrNnNrS293TGQ2Q0M1TlNoa2toOHAyOW9TZV9Ceml1cUZHcnhrNVFDc0xac3R2NmFLZmZPN0toZ0M4OUZOdUo4STBhWmUzTTY4aUxaMFhoeXBsb1JPTWNneVFzcGtVSW9yRlA0VVNwSGlEdmc?oc=5",
+     "source": "www.marketscreener.com",
+     "published": "2026-12-21T13:00:05+00:00"
     },
     {
      "title": "Absci Corp. (ABSI) Rockets 143% YTD on Optimism for Experimental Drug",
@@ -7499,16 +7499,16 @@
      "published": "2026-12-21T11:00:00+00:00"
     },
     {
-     "title": "What's Happening in Small-Cap Stocks: Wendy’s Outlook, Kodak Fights Hackers, Puma’s Losses",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORi1PdmJfT2pESklVQ0t1eVRrTVM2TzVYRlhtSlB2VTNLV3VHV1M0eWV4dUdac2doelN4QUwzNVZuQlB1WVFHa0t6UnNFX2w4ODNmVDl2cWVmVlVrTjVmdzNNOWp1TzB0RVh5cTAzbHAxeGNRM2FTN0l5SFp2X1gyNWF4RzVhNmEyNzVZMlNjUk1reFJ6ZnRmM2JRczkxclRSVkFYY2VhUGkxcXNZb3gwTmlJWFlNamN2Tlc0?oc=5",
-     "source": "Oninvest",
-     "published": "2026-12-19T12:01:00+00:00"
-    },
-    {
      "title": "Monday 12/21 Insider Buying Report: ABSI, TLSI",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcFBYdWFmYjByWmpTMm1XUTFJMDQ1RmZPSTRxa0g4c2xONWpYMVdZZTc0eUNBRzhXTzhxQVJaWUQ0QlFSWXJGSUVNaWhldDBiVlZreExLV3BabTZGdU9nMmZXcC1jamctRHhUSDUwWWYzOXNZMkdvTFJoZFNDdFBONWNR?oc=5",
      "source": "Nasdaq",
      "published": "2026-12-21T18:33:00+00:00"
+    },
+    {
+     "title": "What's Happening in Small-Cap Stocks: Wendy’s Outlook, Kodak Fights Hackers, Puma’s Losses",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORi1PdmJfT2pESklVQ0t1eVRrTVM2TzVYRlhtSlB2VTNLV3VHV1M0eWV4dUdac2doelN4QUwzNVZuQlB1WVFHa0t6UnNFX2w4ODNmVDl2cWVmVlVrTjVmdzNNOWp1TzB0RVh5cTAzbHAxeGNRM2FTN0l5SFp2X1gyNWF4RzVhNmEyNzVZMlNjUk1reFJ6ZnRmM2JRczkxclRSVkFYY2VhUGkxcXNZb3gwTmlJWFlNamN2Tlc0?oc=5",
+     "source": "Oninvest",
+     "published": "2026-12-19T12:01:00+00:00"
     },
     {
      "title": "Absci will present at the J.P. Morgan 2027 Heal...",
@@ -7564,46 +7564,16 @@
      "published": "2026-12-24T03:17:33+00:00"
     },
     {
-     "title": "빅파마, AI 신약에 수조원씩 베팅… 국내는 기술접목·공동연구",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QUmFXUXdqQVJIY1JzOGdfWllaWjc1LW5ySmtmcU1ZSDZYOUMxa3JRSm9SdlZNNWhsVGVBaU82OUQ2NnhDQU5TcW9TX1pyeEFmLXI0WUxBVWctUFFTWi1tT2pZU2hjdXp4bFRr?oc=5",
-     "source": "히트뉴스",
-     "published": "2026-12-20T21:03:00+00:00"
+     "title": "질병 없는 세상 예고한 AI, 신약 개발 전문가들의 반론",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBVnpCOVFxOEI3NWtfZ1BTc1QzbkxKaEx5NmlnRjdPcmExMnZTZWZGRXZ6bDI3WjNiSEdQd0FQVHloRXRvaHBuOGJuWWNTRmZWNUVzRjhncWZENkFRdVpoTXVNQlAxNnhBaWVBdDFlYUpTZ9IBdkFVX3lxTE4xZVFBa3dNU0JpR002RmZNNnNETlZ2Y2FkQ2FZRkhGMDVZZjhCbTZfN3k0X25kc2VadzlyQnZpSWJLVXNrN3liVmRENkQ3MGhUcHFPSXRvZ0lsQmhJcjNsdlIwZFQxRExqODQ1ZllYbnNUX1poQ1E?oc=5",
+     "source": "포춘코리아",
+     "published": "2026-12-21T09:48:47+00:00"
     },
     {
-     "title": "AI 신약개발 인재 함께 키운다…제약바이오협회·이화여대 협약",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hdFlTQkthTTJOYkdma3hCZEdKaDE1R3dFbDFtcFI1RFlNNzhwcmExUW1NaEgzNWdZdUZaWW1JTXNjY3JGbUdLTGVnbVloNE5wS01LMFBMMXMyZUdRVzhMUjlBcElCRUJsdkpmWFA4dkjSAXRBVV95cUxPYkVwNTlaR1p0TURzVXlURkdJeFlBdVUwa05aTko3WlRsazQzRHFXeUlvNW5hbUFBT3Y2RkRRdmhSQ05JSEctWldEMGNGdXoxSXF3WTdTcHhlT25UMlUyUFQwM3FlRVNuYTNlcFZFZUJGV1FnMA?oc=5",
-     "source": "청년의사",
-     "published": "2026-12-18T07:56:22+00:00"
-    },
-    {
-     "title": "“신약개발 격차 더 벌어질 수도”…AI 실패가 더 중요한 이유",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CMFhyemJrSnVGbjBsdGFnbURWcTF2NGhkeGF0cmFyaEhTanozYjV2N0dDYVhTak9mR05hMFFid1dYaDlhTXhBQ1haOWxTZEpTZHZuSFlHbTUyLUR5NURjZjVkZ2o5YWxiVWFDQlRB?oc=5",
-     "source": "팜이데일리",
-     "published": "2026-12-20T22:05:05+00:00"
-    },
-    {
-     "title": "AI 신약개발 테레이, 1.57억 달러 시리즈C 투자유치…엔비디아·제인 스트리트 참여",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43VUZVR3VSMW9PLUpodV9CbVNEQTdzRXk1bWJsdGJ2Vk5QNG5xSFpJUjFNSnlvOUNlQlplUWJpUm9WcTFxck5GRzJSOE92TkU?oc=5",
-     "source": "와우테일",
-     "published": "2026-12-21T15:23:37+00:00"
-    },
-    {
-     "title": "[특징주] 지니너스, AI 신약 개발·기술이전 기대감에 30%↑",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YWEZKaExVZ0VWOE9ESjI3WVlISWFBUlo3Tkh4QWZqOGFTYTMwMWNSb0FQUHpuVHYzb0U3MDM1M1l3TTZWM3B1dDdRa28yb1VDMFZVWU5UMThrVTFz?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-21T01:16:00+00:00"
-    },
-    {
-     "title": "동아에스티, 릴리 AI 신약 개발 플랫폼 ‘튠랩’ 참여…신약 후보물질 발굴 가속화",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fdXdDZUNaVjlSSTBSdDhJdldOUFlVWkhUMl9vX1ByQmItZGt4Y3BqM05ZZ0wwRWF1YWdMajM0X1JUaDVvN19fNm5DY0tyMzdhYk5DTjRPNVFnbGNtMkZxdEs5WTBwSUpXUnhXctIBcEFVX3lxTE1LampDM0FYenc2VEFOY1JqOUpXZ3cwbV81LW1OMDIzZFdKbERVZmctVHNhcHg1SEVsRDloS0EtTF9KSjZTeXRtV2ZPcFp4aGEtUGpOdXlURnRVRDZSLVJCNUhNQ2NMYzhheEtCS2VxSkQ?oc=5",
-     "source": "더바이오",
-     "published": "2026-12-24T05:05:05+00:00"
-    },
-    {
-     "title": "AI 신약·질병 진단 기술 개발에 내년 8천736억 투자",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iSkFVMHJCOEpYc1gzeVBTUjhmcllkRWl2ZTN6N1h0alBzZzRQS2RXaGw5TTJiOE9CZHRuZHJwNWhTMDJnNGk1X2tLcnU4b2M2ZS1FNElvQVliZ1XSAWBBVV95cUxOMkZsYk1xZmhCdmhTRnBuRzdEVWhDUE5JRXJoeDhUY01tbmp1ZlBLQ0xtNi1GdXVCRzNMbHBuVDMxNGlmaHcwYVN3eWhOSUktdXRZdHJreHBKc1hfbFdTa2U?oc=5",
-     "source": "연합뉴스",
-     "published": "2026-12-23T03:00:54+00:00"
+     "title": "동아에스티, 일라이 릴리 AI 신약 개발 플랫폼 '튠랩' 참여",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50emJ1WDZiSDFKMkpyN3hJbUJaM1ZzQzNVeHVPa0hCVmVoZ3JCa24yRDNUQ2ZMWWx2ckZXVW5TdHR2aTJNYWFJUDl4dEstNE05RTBMeHRtaFZJeFF1MU96d2Iwb3c3N3kwRkpNVQ?oc=5",
+     "source": "팜뉴스",
+     "published": "2026-12-24T04:18:26+00:00"
     },
     {
      "title": "제약바이오協·이화여대 “AI 신약개발 인재 육성”",
@@ -7612,16 +7582,58 @@
      "published": "2026-12-21T04:56:00+00:00"
     },
     {
+     "title": "빅파마, AI 신약에 수조원씩 베팅… 국내는 기술접목·공동연구",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QUmFXUXdqQVJIY1JzOGdfWllaWjc1LW5ySmtmcU1ZSDZYOUMxa3JRSm9SdlZNNWhsVGVBaU82OUQ2NnhDQU5TcW9TX1pyeEFmLXI0WUxBVWctUFFTWi1tT2pZU2hjdXp4bFRr?oc=5",
+     "source": "히트뉴스",
+     "published": "2026-12-20T21:03:00+00:00"
+    },
+    {
+     "title": "AI 신약개발 시장 연 30% 성장…“바이오벤처 지원 확대해야”",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQdmdwV3JlN25ReXVWMG1aZkRSWnRZTGhLeUYwbDB2R0ptMWNEa3d6NUhQS0xNcXEzUC1ETkdDT3ZGNDRYTXBtTUxnbWRoVnhxSWxtRWktMVh5SFNkdWdkdGctZk0?oc=5",
+     "source": "서울경제TV",
+     "published": "2026-12-26T03:03:55+00:00"
+    },
+    {
+     "title": "동아에스티, 릴리 AI 신약개발 플랫폼 ‘TuneLab’ 참여…후보물질 발굴 효율 높인다",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0taTZ0TlBtcy1ld01YX005M1pvUF93QXlTU0RlNHBTR2Zmbld1dDFtT2VacmliNVYtVUJGT2xwZmFwcjlKdW1NQ1hWSkxNdUxZWTNxeG9pWG5zdmZ4UFVrcTVHMThXTnZ5d3NVWA?oc=5",
+     "source": "바이오타임즈",
+     "published": "2026-12-24T03:58:29+00:00"
+    },
+    {
+     "title": "연 30% 성장하는 신약개발AI 시장…\"바이오·AI시대, 韓에 기회\"",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TZFJ2eTM1UTVtT05nWExtUGhpbm84VFFvSkdncVdBR3R6bnk1RzBLalhPelRwWTFJSERVcmxyZ3FVc3RIMlhZYUlDUkRmTE5CNzQ4Q01Tb3ZkdDjSAWBBVV95cUxQanJwRnZuQmNCZnFGdWtEVzctTmNTY3M1S2RYRjBvaEd3NmF6MWJtNFNHSm5mZF9MbzVEVXRtQ3VpMzZBa3YtcEFiajZTTTVYUzBvOHdRNEI0ek1JT09idDY?oc=5",
+     "source": "연합뉴스",
+     "published": "2026-12-24T07:45:00+00:00"
+    },
+    {
+     "title": "“신약개발 격차 더 벌어질 수도”…AI 실패가 더 중요한 이유",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CMFhyemJrSnVGbjBsdGFnbURWcTF2NGhkeGF0cmFyaEhTanozYjV2N0dDYVhTak9mR05hMFFid1dYaDlhTXhBQ1haOWxTZEpTZHZuSFlHbTUyLUR5NURjZjVkZ2o5YWxiVWFDQlRB?oc=5",
+     "source": "팜이데일리",
+     "published": "2026-12-20T22:05:05+00:00"
+    },
+    {
+     "title": "[특징주] 지니너스, AI 신약 개발·기술이전 기대감에 30%↑",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YWEZKaExVZ0VWOE9ESjI3WVlISWFBUlo3Tkh4QWZqOGFTYTMwMWNSb0FQUHpuVHYzb0U3MDM1M1l3TTZWM3B1dDdRa28yb1VDMFZVWU5UMThrVTFz?oc=5",
+     "source": "뉴스핌",
+     "published": "2026-12-21T01:16:00+00:00"
+    },
+    {
+     "title": "릴리 AI 신약 생태계 확장…국내 제약바이오 7곳 '튠랩' 합류",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NSHpTaFU5bUswNk1XaGpnX29iNzk1cXdJbTdCUndrQm9hYjQtRTBDN2ltY1dTUFJQV2Q0Vmx5TFNlZngtM2xwVU9KM2I5a3YzbVZ3Z0hR?oc=5",
+     "source": "데일리팜",
+     "published": "2026-12-26T01:05:32+00:00"
+    },
+    {
+     "title": "동아에스티, 릴리 AI 신약 개발 플랫폼 ‘튠랩’ 참여…신약 후보물질 발굴 가속화",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fdXdDZUNaVjlSSTBSdDhJdldOUFlVWkhUMl9vX1ByQmItZGt4Y3BqM05ZZ0wwRWF1YWdMajM0X1JUaDVvN19fNm5DY0tyMzdhYk5DTjRPNVFnbGNtMkZxdEs5WTBwSUpXUnhXctIBcEFVX3lxTE1LampDM0FYenc2VEFOY1JqOUpXZ3cwbV81LW1OMDIzZFdKbERVZmctVHNhcHg1SEVsRDloS0EtTF9KSjZTeXRtV2ZPcFp4aGEtUGpOdXlURnRVRDZSLVJCNUhNQ2NMYzhheEtCS2VxSkQ?oc=5",
+     "source": "더바이오",
+     "published": "2026-12-24T05:05:05+00:00"
+    },
+    {
      "title": "아이엠바이오로직스, 일라이릴리 AI 신약개발 플랫폼 공식 참여",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PQXk0MzdNVU5WR1ZvZENYOXpXX0tIdUlkR1NnNEM3X19YeWNhbUZEVjJPeFNCS1BmckFHWS1oWkdFSjI4b29XMlpfVHZuVnNYX01Tc1I2LUNodw?oc=5",
      "source": "한국경제",
      "published": "2026-12-21T01:24:30+00:00"
-    },
-    {
-     "title": "동아에스티, 일라이 릴리 AI 신약 개발 플랫폼 '튠랩' 참여",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50emJ1WDZiSDFKMkpyN3hJbUJaM1ZzQzNVeHVPa0hCVmVoZ3JCa24yRDNUQ2ZMWWx2ckZXVW5TdHR2aTJNYWFJUDl4dEstNE05RTBMeHRtaFZJeFF1MU96d2Iwb3c3N3kwRkpNVQ?oc=5",
-     "source": "팜뉴스",
-     "published": "2026-12-24T04:18:26+00:00"
     },
     {
      "title": "정부, 미래 바이오 기술 선점에 8736억원 투입…AI 신약부터 뇌-컴퓨터 인터페이스까지",
@@ -7636,22 +7648,16 @@
      "published": "2026-12-22T01:29:17+00:00"
     },
     {
-     "title": "동아에스티, 릴리 AI 신약개발 플랫폼 합류…후보물질 발굴 효율 높인다",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ENG1WWk4xQi11bWpfNVdOTmM3VWpTRDl0RkdJYkVPTk40SWlUNlZkTmhNcTQxd2NNQ1M4bUdEcWVaa3BUY3BZNW01dmYwT2JvcWkzWDNSTHY1OUpsbXhTbkxjWlduSmJmRTEySmtR?oc=5",
-     "source": "아시아투데이",
-     "published": "2026-12-24T07:28:24+00:00"
-    },
-    {
-     "title": "동아에스티, 릴리 AI 신약개발 플랫폼 '튠랩' 참여",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uZUJ6TlBZaG54Y0wxT19oMDRLOFk5emlyZE45RFpSSThMb2xfbUR6bVJKTUhxYnQtYXNZLUNrc254REZZY2VIZEc1ajRBZG1GbkxqajZB?oc=5",
-     "source": "MEDI:GATE NEWS",
-     "published": "2026-12-24T11:01:23+00:00"
-    },
-    {
      "title": "동아에스티, 릴리와 AI 신약개발 협업···'튠랩' 참여",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10YUZuaDNUWEtYVktJVFp4Vmh2T0tJenJWVDBfYVV6eGhuYV9mRGRZQlFIUVdyOXhrRXZsRkJoMzlpdTIyOFpzVUFoSlhtNWRZZHJ6d3FIZnRRUzRKRVl6VXNXUnYxazNmQXBN?oc=5",
      "source": "메디칼업저버",
      "published": "2026-12-24T04:53:11+00:00"
+    },
+    {
+     "title": "AI 신약·질병 진단 기술 개발에 내년 8천736억 투자",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iSkFVMHJCOEpYc1gzeVBTUjhmcllkRWl2ZTN6N1h0alBzZzRQS2RXaGw5TTJiOE9CZHRuZHJwNWhTMDJnNGk1X2tLcnU4b2M2ZS1FNElvQVliZ1XSAWBBVV95cUxOMkZsYk1xZmhCdmhTRnBuRzdEVWhDUE5JRXJoeDhUY01tbmp1ZlBLQ0xtNi1GdXVCRzNMbHBuVDMxNGlmaHcwYVN3eWhOSUktdXRZdHJreHBKc1hfbFdTa2U?oc=5",
+     "source": "연합뉴스",
+     "published": "2026-12-23T03:00:54+00:00"
     },
     {
      "title": "제약바이오협-이화여대, AI 신약개발 및 전문인력 양성 협력 강화",
@@ -7664,12 +7670,6 @@
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aUl8xVjlJT0V1OWloMG1ZcWZKNlRybEgtMEhMLWdNOW5CZkR4VjQ0ZVhMX0M4WldISTRFRVFMTDBxSHNfV0lkNE1QTVU5VWFQYU1EeE1DS0poSDVQUnFfR1U3c0k2MHFucEFqeNIBcEFVX3lxTE9OaXhzTTRjbS10M0o2MGh6c1Y4QUhaaTVLMzA5c1pHcUJQR0Rkb2pVV2JSeE84cjV2Z3hvY0pteDZrdUZsTUJrV25nMjVrSjB5ZURYa3ZlbW1wcXVSNGliS0tpeHBMa3VOZmtGYVlJQWw?oc=5",
      "source": "더바이오",
      "published": "2026-12-20T23:59:39+00:00"
-    },
-    {
-     "title": "[글로벌 특징주] 생명과학 장비주, AI 신약 개발 기대에 8개월 새 '급등'",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQM0VCWGpIZ3RkQmhLeFRkZS1xZWt2ZG9SOVpUVFU2OUNZRWtScUFTZXZtOTl3Ylh3VjNKampocUYyWkluOURiZHNGdFluTkk1cWZFTWZYMFVsdVhx?oc=5",
-     "source": "뉴스핌",
-     "published": "2026-12-23T23:22:00+00:00"
     }
    ]
   }
@@ -7968,7 +7968,7 @@
    "name": "경제지표 (Yahoo)",
    "level": "ok",
    "detail": "19/19개",
-   "last": "2026-12-25"
+   "last": "2026-12-26"
   },
   {
    "name": "경제지표 (FRED)",
