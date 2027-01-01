@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 12:54 KST",
+ "generated_at": "2027-01-01 13:02 KST",
  "demo": false,
  "stocks": [
   {
@@ -7,10 +7,10 @@
    "label": "IREN",
    "name": "IREN LIMITED",
    "mode": "leverage",
-   "close": 13.04,
-   "chg_pct": -7.65,
-   "events": 3,
-   "date": "2026-12-30",
+   "close": 12.63,
+   "chg_pct": -3.14,
+   "events": 7,
+   "date": "2026-12-31",
    "warn": 0
   },
   {
@@ -18,10 +18,10 @@
    "label": "Absci",
    "name": "Absci Corporation",
    "mode": "single",
-   "close": 7.69,
-   "chg_pct": -2.66,
-   "events": 0,
-   "date": "2026-12-30",
+   "close": 7.8,
+   "chg_pct": 1.43,
+   "events": 3,
+   "date": "2026-12-31",
    "warn": 0
   },
   {
@@ -29,10 +29,10 @@
    "label": "Quantinuum",
    "name": "Quantinuum Inc.",
    "mode": "single",
-   "close": 59.54,
-   "chg_pct": 1.47,
-   "events": 1,
-   "date": "2026-12-30",
+   "close": 57.79,
+   "chg_pct": -2.94,
+   "events": 5,
+   "date": "2026-12-31",
    "warn": 0
   }
  ]
