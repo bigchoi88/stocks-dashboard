@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 13:02 KST",
+ "generated_at": "2027-01-02 12:43 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -1760,12 +1760,12 @@
     88.69,
     89.14,
     88.64,
-    100.2939
+    100.29
    ],
-   "last": 100.2939,
+   "last": 100.29,
    "last_date": "2026-12-31",
-   "chg_1d": 11.6539,
-   "chg_1d_pct": 13.15,
+   "chg_1d": 11.65,
+   "chg_1d_pct": 13.14,
    "corr60": -0.4
   },
   {
@@ -3336,11 +3336,11 @@
     27924.6309,
     27755.7695,
     27555.1797,
-    27264.3613
+    27264.3594
    ],
-   "last": 27264.3613,
+   "last": 27264.3594,
    "last_date": "2026-12-31",
-   "chg_1d": -290.8184,
+   "chg_1d": -290.8203,
    "chg_1d_pct": -1.06,
    "corr60": 0.55
   },
@@ -3533,11 +3533,11 @@
     9825.0703,
     9634.7998,
     9491.3496,
-    9339.9209
+    9339.9199
    ],
-   "last": 9339.9209,
+   "last": 9339.9199,
    "last_date": "2026-12-31",
-   "chg_1d": -151.4287,
+   "chg_1d": -151.4297,
    "chg_1d_pct": -1.6,
    "corr60": 0.5
   },
@@ -3644,49 +3644,49 @@
     106778.4844,
     108545.1328,
     104612.125,
-    105401.6797,
-    106304.75,
+    105401.6875,
+    106304.7422,
     107711.1562,
     105781.6562,
     106210.9844,
-    106477.4609,
+    106477.4688,
     102149.6719,
-    102258.2344,
+    102258.2422,
     104340.7109,
     109374.1719,
     108895.5,
     110637.4688,
     110405.5391,
     108071.3906,
-    104034.75,
+    104034.7578,
     102914.5625,
     104977.2969,
     104893.3984,
-    107859.1953,
-    110242.6953,
+    107859.2031,
+    110242.6875,
     110420.3438,
-    111668.8438,
+    111668.8359,
     108071.3906,
     108555.0,
     108115.8047,
     110065.0391,
-    110597.9922,
+    110598.0,
     109300.1484,
     107133.7891,
     104271.625,
-    100279.3984,
-    94007.3125,
-    93568.1172,
+    100279.3906,
+    94007.3047,
+    93568.1094,
     85889.6172,
     87592.1172,
-    88756.7188,
-    85623.1406,
+    88756.7109,
+    85623.1328,
     88554.3906,
     85396.1406,
     85938.9609,
     84873.0547,
-    87745.0859,
-    94402.0938,
+    87745.0938,
+    94402.0859,
     93365.3047,
     89742.9688,
     91863.0,
@@ -3927,12 +3927,12 @@
     106.4,
     106.81,
     107.0,
-    107.447
+    107.44
    ],
-   "last": 107.447,
+   "last": 107.44,
    "last_date": "2026-12-31",
-   "chg_1d": 0.447,
-   "chg_1d_pct": 0.42,
+   "chg_1d": 0.44,
+   "chg_1d_pct": 0.41,
    "corr60": 0.08
   },
   {
@@ -3943,6 +3943,7 @@
    "symbol": "JPY=X",
    "kind": "price",
    "dates": [
+    "2026-08-27",
     "2026-08-28",
     "2026-08-31",
     "2026-09-01",
@@ -4031,10 +4032,10 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
+    "2026-12-31"
    ],
    "values": [
+    159.255,
     159.321,
     160.122,
     159.747,
@@ -4123,13 +4124,12 @@
     161.907,
     162.583,
     162.736,
-    162.427,
-    162.864
+    162.427
    ],
-   "last": 162.864,
-   "last_date": "2027-01-01",
-   "chg_1d": 0.437,
-   "chg_1d_pct": 0.27,
+   "last": 162.427,
+   "last_date": "2026-12-31",
+   "chg_1d": -0.309,
+   "chg_1d_pct": -0.19,
    "corr60": 0.02
   },
   {
@@ -4321,12 +4321,12 @@
     3603.1001,
     3564.2,
     3533.6001,
-    3588.8999
+    3596.7
    ],
-   "last": 3588.8999,
+   "last": 3596.7,
    "last_date": "2026-12-31",
-   "chg_1d": 55.2998,
-   "chg_1d_pct": 1.56,
+   "chg_1d": 63.0999,
+   "chg_1d_pct": 1.79,
    "corr60": 0.19
   },
   {
@@ -4518,12 +4518,12 @@
     79.89,
     78.93,
     76.36,
-    80.64
+    80.87
    ],
-   "last": 80.64,
+   "last": 80.87,
    "last_date": "2026-12-31",
-   "chg_1d": 4.28,
-   "chg_1d_pct": 5.61,
+   "chg_1d": 4.51,
+   "chg_1d_pct": 5.91,
    "corr60": 0.02
   },
   {
@@ -4534,7 +4534,6 @@
    "symbol": "BTC-USD",
    "kind": "price",
    "dates": [
-    "2026-10-03",
     "2026-10-04",
     "2026-10-05",
     "2026-10-06",
@@ -4623,10 +4622,10 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2027-01-01"
+    "2026-12-31",
+    "2027-01-02"
    ],
    "values": [
-    84763.5781,
     86480.3047,
     85786.5938,
     85557.5625,
@@ -4715,13 +4714,14 @@
     48965.0312,
     48033.0781,
     49938.2031,
-    49151.3203
+    49323.1875,
+    47286.4688
    ],
-   "last": 49151.3203,
-   "last_date": "2027-01-01",
-   "chg_1d": -786.8828,
-   "chg_1d_pct": -1.58,
-   "corr60": 0.21
+   "last": 47286.4688,
+   "last_date": "2027-01-02",
+   "chg_1d": -2036.7188,
+   "chg_1d_pct": -4.13,
+   "corr60": 0.22
   },
   {
    "key": "ETH",
@@ -4731,7 +4731,6 @@
    "symbol": "ETH-USD",
    "kind": "price",
    "dates": [
-    "2026-10-03",
     "2026-10-04",
     "2026-10-05",
     "2026-10-06",
@@ -4820,10 +4819,10 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2027-01-01"
+    "2026-12-31",
+    "2027-01-02"
    ],
    "values": [
-    2687.2554,
     2726.509,
     2711.0315,
     2697.5164,
@@ -4912,13 +4911,14 @@
     1572.8896,
     1536.2314,
     1594.5569,
-    1590.75
+    1597.6094,
+    1544.96
    ],
-   "last": 1590.75,
-   "last_date": "2027-01-01",
-   "chg_1d": -3.8069,
-   "chg_1d_pct": -0.24,
-   "corr60": 0.23
+   "last": 1544.96,
+   "last_date": "2027-01-02",
+   "chg_1d": -52.6494,
+   "chg_1d_pct": -3.3,
+   "corr60": 0.24
   },
   {
    "key": "XBI",
@@ -5806,7 +5806,7 @@
      8.37
     ],
     "q_ret": [
-     -7.14,
+     -7.13,
      -0.03,
      7.07
     ]
@@ -5851,7 +5851,7 @@
   "notes": [],
   "ensemble": {
    "q_ret": [
-    -6.84,
+    -6.83,
     -0.08,
     6.68
    ],
@@ -7223,18 +7223,18 @@
      11.0
     ],
     "call_iv": [
-     104.7,
-     94.1,
-     73.4,
-     124.6,
-     108.6
+     108.6,
+     97.3,
+     75.8,
+     128.9,
+     112.5
     ],
     "put_iv": [
-     114.1,
-     127.3,
-     93.4,
-     111.3,
-     137.5
+     118.0,
+     131.6,
+     96.5,
+     115.2,
+     142.2
     ],
     "total_call_oi": 30217,
     "total_put_oi": 21224,
@@ -7244,7 +7244,7 @@
     "pcr_vol": 0.3,
     "max_pain": 7.0,
     "atm_strike": 8.0,
-    "atm_iv": 83.4,
+    "atm_iv": 86.1,
     "label": "2027-01-15"
    },
    {
@@ -7285,18 +7285,18 @@
      10.0
     ],
     "call_iv": [
-     96.3,
-     94.5,
-     107.6,
-     91.2,
-     72.5
+     97.3,
+     95.3,
+     108.8,
+     92.2,
+     73.0
     ],
     "put_iv": [
-     102.7,
-     84.6,
-     94.5,
-     86.7,
-     96.5
+     103.9,
+     85.5,
+     95.5,
+     87.7,
+     97.5
     ],
     "total_call_oi": 6941,
     "total_put_oi": 1316,
@@ -7306,7 +7306,7 @@
     "pcr_vol": 1.15,
     "max_pain": 8.0,
     "atm_strike": 8.0,
-    "atm_iv": 101.1,
+    "atm_iv": 102.1,
     "label": "2027-02-19"
    },
    {
@@ -7347,18 +7347,18 @@
      2.0
     ],
     "call_iv": [
-     108.4,
-     102.5,
-     102.4,
-     98.6,
-     96.8
+     108.8,
+     102.8,
+     102.8,
+     98.9,
+     97.2
     ],
     "put_iv": [
-     110.1,
-     102.5,
-     98.4,
-     97.3,
-     95.5
+     110.4,
+     102.8,
+     98.8,
+     97.7,
+     95.9
     ],
     "total_call_oi": 8398,
     "total_put_oi": 1731,
@@ -7368,7 +7368,7 @@
     "pcr_vol": 0.04,
     "max_pain": 7.0,
     "atm_strike": 8.0,
-    "atm_iv": 100.4,
+    "atm_iv": 100.8,
     "label": "2027-05-21"
    },
    {
@@ -7406,12 +7406,12 @@
     "call_iv": [
      null,
      null,
-     104.6,
-     105.3
+     105.0,
+     105.6
     ],
     "put_iv": [
-     111.6,
-     98.8,
+     111.9,
+     99.1,
      null,
      null
     ],
@@ -7423,7 +7423,7 @@
     "pcr_vol": 0.16,
     "max_pain": 8.0,
     "atm_strike": 8.0,
-    "atm_iv": 98.8,
+    "atm_iv": 99.1,
     "label": "2027-06-17"
    },
    {
@@ -7455,13 +7455,13 @@
     ],
     "call_iv": [
      null,
-     110.9,
-     108.9
+     111.2,
+     109.2
     ],
     "put_iv": [
-     101.7,
+     102.0,
      null,
-     100.0
+     100.2
     ],
     "total_call_oi": 3833,
     "total_put_oi": 0,
@@ -7471,7 +7471,7 @@
     "pcr_vol": 0.0,
     "max_pain": 2.0,
     "atm_strike": 8.0,
-    "atm_iv": 110.9,
+    "atm_iv": 111.2,
     "label": "2027-07-16"
    },
    {
@@ -7501,8 +7501,8 @@
      null
     ],
     "put_iv": [
-     137.7,
-     95.8
+     138.0,
+     96.0
     ],
     "total_call_oi": 85,
     "total_put_oi": 4,
@@ -7512,7 +7512,7 @@
     "pcr_vol": null,
     "max_pain": 8.0,
     "atm_strike": 8.0,
-    "atm_iv": 95.8,
+    "atm_iv": 96.0,
     "label": "2027-08-20"
    }
   ]
@@ -7522,6 +7522,12 @@
    "q": "Absci",
    "lang": "en",
    "items": [
+    {
+     "title": "Absci (ABSI) Stock Could Be 29% Undervalued As Cash Flow Improves",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSkt6OUpYWHRNTXRnWm1xdWU5SE1BVVd2T1NxWmEyeHIwU3ZUbElpLTFrRXZtY0p6eGlaSWxYa3lvcTZ5VzNETW02LXNmRFg3RUtoM2hsdVhNR28xWGZOSFRnRDlmNlZyeVNoSlBTSjVPV0pLb0VPV0RBYktEZHIxaWNuX0o0c2JQdnhwSXpidW9tVnZ0?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2027-01-01T04:21:00+00:00"
+    },
     {
      "title": "Absci Takes the Shelf Down in the First Quarter, Before the 26-Week Number",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUNvaXVEUThnTzFCR1kzZTVFb210T1VUM0U4VkI5QTgtOVBZVjR3VUU5cEZxMHAza0tmTEsxZDR2dGFlTG9iaFlkcjFOT3BabnZaVzhZcTh5UjJ5S3B2M1NLaHd2R1d2SExGTHF5eGxsSExhRjlhRVh0b2R0aU1wZllZRmdKeWJIcXNnRDJnZmR1dmUxN3VSR09GQmNBUmQ2Vm1Nc0hZMzUtdUJY?oc=5",
@@ -7541,16 +7547,22 @@
      "published": "2026-12-31T18:31:34+00:00"
     },
     {
-     "title": "Oregon chip company doubled in value during 2026, leading all regional stocks",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYWRSQXhWSm5BV2FwbFJOVGdkTmtrd1N1bmdHbDNjUjNLNW4xRTRzY2g4dnZYY3lVSmVMM19WSjNqdWIyYVpYUVA0cVZwQ3AzY19pZEdqYmtWY1NZcTdST1hoT3VSZlV3MnpWQXZ0TG0ybFFVVHJERXN3RW52VVF6R0xCNXNTUGR5bUQ2WGdMYXBXZHFENG54bnphQzk0SDFCZ0RibjN1TG0wNm5sa2lsQUxia2JtTlhqc1NCS2k5NERReEXSAdcBQVVfeXFMT0dCczRaYzlaQV9KM0UyREtJY1IweW16WWdwbHV2LXNhaFNHd0wwQmhmZldZZExSdWY2N0RiMkc1WEFIaEVJRFdRVi1IQWJYNXA0N3JteGZ0TUtFV1lacFNFWnRNUWFwOUVwOE5kRWZUNERGRW9hTlp2ZzZRZE1peHRJZDh6WE9GeTlGb2xLblZtRktwVkVvM0dEOTF0Skp2VlRZOURTN1dKY2NfX0RvZF9LcEJ2SEZJczlObm9kRThGdmtFeEZVTUF2aTFSQjBocVYzVnFBVDQ?oc=5",
-     "source": "OregonLive.com",
-     "published": "2026-12-31T21:42:00+00:00"
-    },
-    {
      "title": "Absci fields questions on interim Phase 1/2a hair-loss antibody data",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUlZVeHp4Z1dmb0NsRXNreDEtNkgxV3U3QmxhUmFfRTU2Q0tkTVBCNmUzV3NfWXJKUl9Sallxak5uQ0ZtRlU1MDdmdWl0cDBVOVZnNWltcWg0S3djYklZTVRNSzFEYWZoTDZrWjRrVkJReXRiemFqMXpJTkNNalhicldObmR2ZzQ?oc=5",
      "source": "Traders Union",
      "published": "2026-12-30T17:37:11+00:00"
+    },
+    {
+     "title": "ABSI Stock Eyes Biggest Single-Day Loss On Record After Hair Loss Trial Results Fail To Impress Retail Investors",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQWN6ckhwcDRRd1NFMURFRTNnV3hOV0xndUhNanBPMEphMVZRX1MzeHZtenhyTlUtV0I3TmNoZFlCbFJkWklhOGlCbUJSNXNKdHVydHRnWmdQdGZ6b0RZUnBIWDJWR0dHRTFYN1pHVFJjTGdLNlF4NENiVVZRdnM1d08tMUtoRjdXNExaLWhrOWtpSTVOd0VpMFh3ZXJqcVlHS2dPTkZCMDl0ZGZWdzRwV0twdlJSYklhM1NHeFZ6ZDBXQzAzMmZjZzNSRzRsYzhPaDYtQTl3eEhYaTlwbUVnWmlCUW55NzJhd2Z2WkMyZkNMR1dEMElQWWIzbHFMSWxya3lsSHN2SQ?oc=5",
+     "source": "Stocktwits",
+     "published": "2027-01-01T01:22:50+00:00"
+    },
+    {
+     "title": "Absci (NASDAQ:ABSI) Stock Falls 5.8% - Here's What Happened",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWTh0QnpJbUdfU1JIcU55S2l4ZEhpaVZuMm1RcHppUm1QSFVVcGNady1kVVNxWjFlUzZWbVhqLXVDaTFNSGFabDFubTF6Qk43S2lKdVpmZ3MxRjZycU13Y2lGbW84NmVzbHpqdmY2TzRtWXZka053eF94a1VwYzV4WDJCc3dHcFMwRFdieDFJSE1obDRsNWdfRGQwbXRWLURhMG1KbTRndU5zeEFHZjI4bGxn?oc=5",
+     "source": "MarketBeat",
+     "published": "2026-12-28T17:05:51+00:00"
     },
     {
      "title": "Absci eyes endometriosis study launch alongside more hair-loss data",
@@ -7562,13 +7574,7 @@
      "title": "Up to 243 participants planned for Absci hair-loss study",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16UEp0UGE4V2UweHA0TGdxYnFaWS1WMEk2WjdsbFBCYktXUnZYZEpKLXJObHphRWRXT0ctR0VXSnJBakdOWFFQYWUySVpUdTVleFlvZm1JSGZsVlY0cEp1VV9rOXlpUVVWX3BJMExfNWp6TW5RckI1aDVmQTlvQQ?oc=5",
      "source": "Traders Union",
-     "published": "2026-12-28T14:41:08+00:00"
-    },
-    {
-     "title": "Anthropic Files Patents on Eight Claude Biology Ideas",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93anRBbVRRakVDSUxCNDBUdkwwUDdiVDBfd1NJN2tyUHU1OERCS1cxT1ZqZ3doZHdxQnpSSEdzLWE2NHQ1WkUtVmZ1Wl9QUUNDVjhDNGNfcHRRNC1aelVDVnFSczZmYXk5LVIzZ20tSlJPTlR0Vl84d004dw?oc=5",
-     "source": "BeritaJejaring.co.id",
-     "published": "2026-12-26T17:12:00+00:00"
+     "published": "2026-12-28T14:36:23+00:00"
     }
    ]
   },
@@ -7581,6 +7587,12 @@
    "q": "AI 신약개발",
    "lang": "ko",
    "items": [
+    {
+     "title": "[2027 신년특집]AI 신약개발 속도에 규제도 진화",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05eUFsS0NyVUVKTkpEQmxlWjUwZWVWWEVpQ3RfejVkSHRtVkxOSC14b0phSnZXdWNFaUpmZzVybVdvb0hxSHFzWE1rdHNZbUlNS0N4ZFZyYk9XYWNoekpGTEtzQ3hIWVQtcGc?oc=5",
+     "source": "의학신문",
+     "published": "2026-12-31T21:00:00+00:00"
+    },
     {
      "title": "\"AI로 신약개발 설계\"… 공모전에 2000여명 도전장",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QUE5DemtSWUs3bHhkUDZEejkzMnYweHpraDlrbG9SdURUNGNrbnhlSHlWV21ET29wTjM5VG9MRzI3S2ZHeVhGTElSTDVUUHNxdDJaOTh5MnhVZVVjYlppT2RRTHVMbk9oOGFN?oc=5",
@@ -7606,10 +7618,10 @@
      "published": "2026-12-28T10:41:00+00:00"
     },
     {
-     "title": "[2027 신년특집]국내 제약바이오기업, AI 신약개발 협력 가속",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wQTE3ZkNLck9zc083NUo4MVB3S3N0NlVuT2FxM05tdEtWSTNtRDcwa21PLTRvMmZoel8tSDl5SXAwcl9tRFd6QzJtY3J4bVp5REhJRl9pZ19KMEpZeDBmNTFIMDZQeHFwb2c?oc=5",
-     "source": "의학신문",
-     "published": "2026-12-31T21:00:00+00:00"
+     "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 구축 진행",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YbkVyVlRtNUFJMV9OMmxDSm9HSjc2cnpQVFhIamJRZHF0S2FkODYydDh0UWxFYnBqUi1oeWZfejJEdjhTNl9MdkJQM0ZqM3JNaVpfck1CRQ?oc=5",
+     "source": "MEDI:GATE NEWS",
+     "published": "2026-12-30T07:20:00+00:00"
     },
     {
      "title": "유한양행, AI 신약개발 플랫폼 유니버스 내년 상반기 완성 추진",
@@ -7618,10 +7630,10 @@
      "published": "2026-12-30T02:38:16+00:00"
     },
     {
-     "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 구축 진행",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YbkVyVlRtNUFJMV9OMmxDSm9HSjc2cnpQVFhIamJRZHF0S2FkODYydDh0UWxFYnBqUi1oeWZfejJEdjhTNl9MdkJQM0ZqM3JNaVpfck1CRQ?oc=5",
-     "source": "MEDI:GATE NEWS",
-     "published": "2026-12-30T07:20:00+00:00"
+     "title": "[AI 넥스트 ㊦] EU가 던진 화두…한국도 AI 신약개발 정책 새판 짜야",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QTjh2VHlxYjh1d0djT2pEU01YVGE4aXhJRFBWaGFqV092cEFvYlU2R3Y0UkdzZ2lEMFBYOG5xRHF4MlRpUEdHN1NJRWpSZ0FGWjN0bDIzbFN5bHJFczk2cktwWS1zSnlEd1Rr?oc=5",
+     "source": "메디파나뉴스",
+     "published": "2026-12-30T03:00:00+00:00"
     },
     {
      "title": "유한양행, 내년 상반기 자체 AI 신약개발 플랫폼 가동",
@@ -7642,10 +7654,10 @@
      "published": "2026-12-30T00:56:27+00:00"
     },
     {
-     "title": "[AI 넥스트 ㊦] EU가 던진 화두…한국도 AI 신약개발 정책 새판 짜야",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QTjh2VHlxYjh1d0djT2pEU01YVGE4aXhJRFBWaGFqV092cEFvYlU2R3Y0UkdzZ2lEMFBYOG5xRHF4MlRpUEdHN1NJRWpSZ0FGWjN0bDIzbFN5bHJFczk2cktwWS1zSnlEd1Rr?oc=5",
-     "source": "메디파나뉴스",
-     "published": "2026-12-30T03:00:00+00:00"
+     "title": "유한양행 “AI 신약개발 플랫폼, 유니버스 구축 순항” 外",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44NkJuT0NPSGVkUzYySkw0X2J6WkdQOHBXYWlKOVJnQXZkblVUZThSN3dXQWNkTHd3U1Y1VmNtbmJfcDNramVFX3NvTE9mSWVxeTdTbTdPRDJEVW8zcGgyY1Z1QTFkM29T?oc=5",
+     "source": "의약뉴스",
+     "published": "2026-12-30T10:59:38+00:00"
     },
     {
      "title": "유한양행, 내년 상반기까지 AI 신약 개발 체계 구축",
@@ -7666,26 +7678,20 @@
      "published": "2026-12-30T01:03:23+00:00"
     },
     {
-     "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 구축 순항",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jZG9GeHdaR0dUMlVoTkpDQTdsSHhfUUZjWFIzVW95VjVTUDJQNHd0VnVaem10dnllNkNGaUpNRzNiZXlhRmNsU2txSXNfVHhoLVRuZTQ2eTNuaXR3UXR5bGFlM2JmWUk?oc=5",
-     "source": "메드월드뉴스",
-     "published": "2026-12-30T01:03:57+00:00"
-    },
-    {
      "title": "유한양행, AI 신약개발 플랫폼 '유니버스' 내년 상반기 구축 완료 목표",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1g2bmdYNzdiODR6dk5ZUWFfaU5CRTlobXNxT3BCOWgzOHJxSE9XamhrdV9xbWxIVkRlQVhWUU9pNTVLOTR5U0V4MjFfNjBaeFcwaUR0akhvdjdON05sQlNQcnpMX0tMeEdvZlZuandIUkZSdVFRYlVVU0RWSjRuTUxjeUo?oc=5",
      "source": "팜이데일리",
      "published": "2026-12-30T01:03:50+00:00"
     },
     {
-     "title": "동아ST, 자체 플랫폼 구축 이어 릴리와 협업까지…AI 신약개발 속도",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mT2prRDJfbi1OZmhBY1htdEFQTWdoNUk5R181UzhiOUxMY0xyRlJiMl8yY3JGT0g1V1pxc0F5cVA4enplSkVrOUxNWUhQWDJJTk8zSk5FcHNRUktMZjB2RzN6SzMwdWY2?oc=5",
-     "source": "CEO스코어데일리",
-     "published": "2026-12-28T08:10:07+00:00"
+     "title": "AI 신약개발 경쟁 본격화⋯국내 제약사 저마다 다른 승부수",
+     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9oQ0tRcl9ORTdHWmFOekR3OEFVbHptZnAyQ3hJTWFIa0N1TUdMOERoVk13Z1phV2M1c1dnakQ1Ni11dw?oc=5",
+     "source": "코메디닷컴",
+     "published": "2026-12-31T07:04:00+00:00"
     },
     {
-     "title": "[2027 신년특집]AI 신약개발 속도에 규제도 진화",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05eUFsS0NyVUVKTkpEQmxlWjUwZWVWWEVpQ3RfejVkSHRtVkxOSC14b0phSnZXdWNFaUpmZzVybVdvb0hxSHFzWE1rdHNZbUlNS0N4ZFZyYk9XYWNoekpGTEtzQ3hIWVQtcGc?oc=5",
+     "title": "[2027 신년특집]국내 제약바이오기업, AI 신약개발 협력 가속",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wQTE3ZkNLck9zc083NUo4MVB3S3N0NlVuT2FxM05tdEtWSTNtRDcwa21PLTRvMmZoel8tSDl5SXAwcl9tRFd6QzJtY3J4bVp5REhJRl9pZ19KMEpZeDBmNTFIMDZQeHFwb2c?oc=5",
      "source": "의학신문",
      "published": "2026-12-31T21:00:00+00:00"
     },
@@ -7998,7 +8004,7 @@
    "name": "경제지표 (Yahoo)",
    "level": "ok",
    "detail": "19/19개",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   {
    "name": "경제지표 (FRED)",
@@ -8051,7 +8057,7 @@
   {
    "name": "뉴스 (Google News)",
    "level": "ok",
-   "detail": "기본 키워드 3개 · 28건",
+   "detail": "기본 키워드 3개 · 29건",
    "last": null
   }
  ],

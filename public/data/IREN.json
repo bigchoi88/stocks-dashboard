@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 13:01 KST",
+ "generated_at": "2027-01-02 12:43 KST",
  "demo": false,
  "window": 30,
  "underlying": {
@@ -29,9 +29,9 @@
    "profile": {
     "expense_pct": 1.35,
     "aum": 56560704,
-    "avg_volume": 757493,
-    "nav": 16.0673,
-    "premium_pct": -6.14,
+    "avg_volume": 768336,
+    "nav": 15.0624,
+    "premium_pct": 0.12,
     "inception": "2025-10-20"
    }
   },
@@ -56,9 +56,9 @@
    "profile": {
     "expense_pct": 0.75,
     "aum": 11538856,
-    "avg_volume": 306170,
-    "nav": 7.1214,
-    "premium_pct": -6.02,
+    "avg_volume": 310748,
+    "nav": 6.6721,
+    "premium_pct": 0.31,
     "inception": "2025-12-15"
    }
   },
@@ -83,9 +83,9 @@
    "profile": {
     "expense_pct": 1.3,
     "aum": 15342351,
-    "avg_volume": 744132,
-    "nav": 9.8519,
-    "premium_pct": -6.06,
+    "avg_volume": 757886,
+    "nav": 9.2254,
+    "premium_pct": 0.32,
     "inception": "2025-10-22"
    }
   }
@@ -1219,12 +1219,12 @@
   "ret_1m_pct": -20.0,
   "ret_3m_pct": -68.9,
   "analyst": {
-   "target_mean": 47.67,
+   "target_mean": 46.32,
    "target_high": 80.0,
-   "target_low": 20.0,
-   "n": 21,
+   "target_low": 18.0,
+   "n": 22,
    "recommendation": "buy",
-   "upside_pct": 277.4
+   "upside_pct": 266.8
   },
   "signals": [
    {
@@ -1241,7 +1241,7 @@
    },
    {
     "tone": "up",
-    "text": "애널리스트 평균 목표가 47.67 (현재가 대비 +277.4%, 21명, 의견: buy)"
+    "text": "애널리스트 평균 목표가 46.32 (현재가 대비 +266.8%, 22명, 의견: buy)"
    }
   ],
   "history": {
@@ -2950,12 +2950,12 @@
     88.69,
     89.14,
     88.64,
-    100.2939
+    100.29
    ],
-   "last": 100.2939,
+   "last": 100.29,
    "last_date": "2026-12-31",
-   "chg_1d": 11.6539,
-   "chg_1d_pct": 13.15,
+   "chg_1d": 11.65,
+   "chg_1d_pct": 13.14,
    "corr60": -0.42
   },
   {
@@ -4526,11 +4526,11 @@
     27924.6309,
     27755.7695,
     27555.1797,
-    27264.3613
+    27264.3594
    ],
-   "last": 27264.3613,
+   "last": 27264.3594,
    "last_date": "2026-12-31",
-   "chg_1d": -290.8184,
+   "chg_1d": -290.8203,
    "chg_1d_pct": -1.06,
    "corr60": 0.77
   },
@@ -4723,11 +4723,11 @@
     9825.0703,
     9634.7998,
     9491.3496,
-    9339.9209
+    9339.9199
    ],
-   "last": 9339.9209,
+   "last": 9339.9199,
    "last_date": "2026-12-31",
-   "chg_1d": -151.4287,
+   "chg_1d": -151.4297,
    "chg_1d_pct": -1.6,
    "corr60": 0.79
   },
@@ -4834,49 +4834,49 @@
     106778.4844,
     108545.1328,
     104612.125,
-    105401.6797,
-    106304.75,
+    105401.6875,
+    106304.7422,
     107711.1562,
     105781.6562,
     106210.9844,
-    106477.4609,
+    106477.4688,
     102149.6719,
-    102258.2344,
+    102258.2422,
     104340.7109,
     109374.1719,
     108895.5,
     110637.4688,
     110405.5391,
     108071.3906,
-    104034.75,
+    104034.7578,
     102914.5625,
     104977.2969,
     104893.3984,
-    107859.1953,
-    110242.6953,
+    107859.2031,
+    110242.6875,
     110420.3438,
-    111668.8438,
+    111668.8359,
     108071.3906,
     108555.0,
     108115.8047,
     110065.0391,
-    110597.9922,
+    110598.0,
     109300.1484,
     107133.7891,
     104271.625,
-    100279.3984,
-    94007.3125,
-    93568.1172,
+    100279.3906,
+    94007.3047,
+    93568.1094,
     85889.6172,
     87592.1172,
-    88756.7188,
-    85623.1406,
+    88756.7109,
+    85623.1328,
     88554.3906,
     85396.1406,
     85938.9609,
     84873.0547,
-    87745.0859,
-    94402.0938,
+    87745.0938,
+    94402.0859,
     93365.3047,
     89742.9688,
     91863.0,
@@ -5117,12 +5117,12 @@
     106.4,
     106.81,
     107.0,
-    107.447
+    107.44
    ],
-   "last": 107.447,
+   "last": 107.44,
    "last_date": "2026-12-31",
-   "chg_1d": 0.447,
-   "chg_1d_pct": 0.42,
+   "chg_1d": 0.44,
+   "chg_1d_pct": 0.41,
    "corr60": 0.31
   },
   {
@@ -5133,6 +5133,7 @@
    "symbol": "JPY=X",
    "kind": "price",
    "dates": [
+    "2026-08-27",
     "2026-08-28",
     "2026-08-31",
     "2026-09-01",
@@ -5221,10 +5222,10 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31",
-    "2027-01-01"
+    "2026-12-31"
    ],
    "values": [
+    159.255,
     159.321,
     160.122,
     159.747,
@@ -5313,13 +5314,12 @@
     161.907,
     162.583,
     162.736,
-    162.427,
-    162.864
+    162.427
    ],
-   "last": 162.864,
-   "last_date": "2027-01-01",
-   "chg_1d": 0.437,
-   "chg_1d_pct": 0.27,
+   "last": 162.427,
+   "last_date": "2026-12-31",
+   "chg_1d": -0.309,
+   "chg_1d_pct": -0.19,
    "corr60": -0.11
   },
   {
@@ -5511,12 +5511,12 @@
     3603.1001,
     3564.2,
     3533.6001,
-    3588.8999
+    3596.7
    ],
-   "last": 3588.8999,
+   "last": 3596.7,
    "last_date": "2026-12-31",
-   "chg_1d": 55.2998,
-   "chg_1d_pct": 1.56,
+   "chg_1d": 63.0999,
+   "chg_1d_pct": 1.79,
    "corr60": 0.34
   },
   {
@@ -5708,12 +5708,12 @@
     79.89,
     78.93,
     76.36,
-    80.64
+    80.87
    ],
-   "last": 80.64,
+   "last": 80.87,
    "last_date": "2026-12-31",
-   "chg_1d": 4.28,
-   "chg_1d_pct": 5.61,
+   "chg_1d": 4.51,
+   "chg_1d_pct": 5.91,
    "corr60": -0.02
   },
   {
@@ -5724,7 +5724,6 @@
    "symbol": "BTC-USD",
    "kind": "price",
    "dates": [
-    "2026-10-03",
     "2026-10-04",
     "2026-10-05",
     "2026-10-06",
@@ -5813,10 +5812,10 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2027-01-01"
+    "2026-12-31",
+    "2027-01-02"
    ],
    "values": [
-    84763.5781,
     86480.3047,
     85786.5938,
     85557.5625,
@@ -5905,13 +5904,14 @@
     48965.0312,
     48033.0781,
     49938.2031,
-    49151.3203
+    49323.1875,
+    47286.4688
    ],
-   "last": 49151.3203,
-   "last_date": "2027-01-01",
-   "chg_1d": -786.8828,
-   "chg_1d_pct": -1.58,
-   "corr60": 0.33
+   "last": 47286.4688,
+   "last_date": "2027-01-02",
+   "chg_1d": -2036.7188,
+   "chg_1d_pct": -4.13,
+   "corr60": 0.32
   },
   {
    "key": "ETH",
@@ -5921,7 +5921,6 @@
    "symbol": "ETH-USD",
    "kind": "price",
    "dates": [
-    "2026-10-03",
     "2026-10-04",
     "2026-10-05",
     "2026-10-06",
@@ -6010,10 +6009,10 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2027-01-01"
+    "2026-12-31",
+    "2027-01-02"
    ],
    "values": [
-    2687.2554,
     2726.509,
     2711.0315,
     2697.5164,
@@ -6102,12 +6101,13 @@
     1572.8896,
     1536.2314,
     1594.5569,
-    1590.75
+    1597.6094,
+    1544.96
    ],
-   "last": 1590.75,
-   "last_date": "2027-01-01",
-   "chg_1d": -3.8069,
-   "chg_1d_pct": -0.24,
+   "last": 1544.96,
+   "last_date": "2027-01-02",
+   "chg_1d": -52.6494,
+   "chg_1d_pct": -3.3,
    "corr60": 0.42
   },
   {
@@ -7056,7 +7056,7 @@
    ]
   },
   "direction": {
-   "p_up": 49.1,
+   "p_up": 48.5,
    "metrics": {
     "hit": 48.3,
     "base_up": 40.0,
@@ -8061,7 +8061,7 @@
      13.69,
      null
     ],
-    "p_up": 49.1,
+    "p_up": 48.5,
     "dir_hit": null
    },
    {
@@ -8567,38 +8567,38 @@
      16.0
     ],
     "call_iv": [
-     118.8,
-     241.8,
-     181.6,
-     156.3,
-     108.6,
-     102.7,
-     103.1,
-     100.8,
-     101.2,
-     101.2,
-     102.0,
-     103.1,
-     105.1,
+     128.1,
+     258.2,
+     194.1,
+     167.2,
+     116.4,
+     109.8,
+     110.2,
      107.8,
-     107.8
+     108.2,
+     108.2,
+     109.0,
+     110.2,
+     112.5,
+     115.2,
+     115.6
     ],
     "put_iv": [
-     132.0,
-     155.5,
-     113.3,
-     103.9,
-     103.5,
-     100.8,
-     101.6,
-     97.7,
-     102.0,
-     98.8,
-     98.0,
-     101.2,
-     129.3,
-     92.2,
-     111.7
+     140.6,
+     166.4,
+     121.1,
+     111.3,
+     110.5,
+     107.8,
+     108.6,
+     104.3,
+     109.0,
+     105.9,
+     104.7,
+     108.2,
+     138.3,
+     98.4,
+     119.5
     ],
     "total_call_oi": 31103,
     "total_put_oi": 16070,
@@ -8608,7 +8608,7 @@
     "pcr_vol": 0.69,
     "max_pain": 13.0,
     "atm_strike": 12.5,
-    "atm_iv": 99.2,
+    "atm_iv": 106.1,
     "label": "2027-01-08"
    },
    {
@@ -8699,38 +8699,38 @@
      35.0
     ],
     "call_iv": [
-     145.7,
-     103.1,
-     110.2,
-     121.5,
-     109.0,
-     123.0,
-     111.3,
-     108.4,
-     107.4,
-     105.9,
-     109.4,
-     109.2,
-     110.4,
-     111.7,
-     113.3
+     150.8,
+     106.3,
+     113.7,
+     125.8,
+     112.9,
+     127.3,
+     115.2,
+     112.1,
+     111.1,
+     109.6,
+     113.3,
+     113.1,
+     114.3,
+     115.6,
+     117.2
     ],
     "put_iv": [
-     127.0,
+     131.3,
+     114.8,
+     114.1,
+     115.0,
+     114.1,
+     113.5,
      110.9,
-     110.2,
+     109.6,
+     109.0,
      111.1,
      110.2,
-     109.6,
-     107.2,
-     105.9,
-     105.5,
-     107.4,
-     106.3,
-     117.6,
-     112.1,
-     99.8,
-     50.0
+     121.7,
+     116.2,
+     103.3,
+     53.1
     ],
     "total_call_oi": 797990,
     "total_put_oi": 347685,
@@ -8740,7 +8740,7 @@
     "pcr_vol": 0.42,
     "max_pain": 20.0,
     "atm_strike": 12.5,
-    "atm_iv": 107.1,
+    "atm_iv": 110.8,
     "label": "2027-01-15"
    },
    {
@@ -8796,24 +8796,24 @@
      15.0
     ],
     "call_iv": [
-     133.4,
-     112.9,
-     107.4,
+     136.5,
+     115.6,
      110.0,
-     106.4,
-     106.8,
-     107.4,
-     108.8
+     112.5,
+     109.0,
+     109.4,
+     110.0,
+     111.3
     ],
     "put_iv": [
-     116.4,
-     112.1,
-     110.0,
-     101.8,
-     106.1,
-     104.4,
-     111.1,
-     105.1
+     119.1,
+     114.8,
+     112.5,
+     104.1,
+     108.6,
+     106.8,
+     113.9,
+     107.4
     ],
     "total_call_oi": 9651,
     "total_put_oi": 7065,
@@ -8823,7 +8823,7 @@
     "pcr_vol": 0.25,
     "max_pain": 14.0,
     "atm_strike": 13.0,
-    "atm_iv": 106.3,
+    "atm_iv": 108.8,
     "label": "2027-01-22"
    },
    {
@@ -8879,24 +8879,24 @@
      18.0
     ],
     "call_iv": [
-     112.5,
-     139.1,
-     109.9,
-     109.4,
-     108.9,
-     109.0,
-     108.5,
-     110.4
+     114.5,
+     141.4,
+     111.8,
+     111.3,
+     110.8,
+     110.9,
+     110.4,
+     112.3
     ],
     "put_iv": [
-     116.8,
-     113.1,
-     111.5,
-     109.1,
-     108.2,
-     105.8,
-     105.9,
-     107.3
+     119.1,
+     115.0,
+     113.5,
+     110.9,
+     110.2,
+     107.6,
+     107.7,
+     109.2
     ],
     "total_call_oi": 8421,
     "total_put_oi": 8690,
@@ -8906,7 +8906,7 @@
     "pcr_vol": 0.55,
     "max_pain": 13.0,
     "atm_strike": 13.0,
-    "atm_iv": 108.5,
+    "atm_iv": 110.5,
     "label": "2027-01-29"
    },
    {
@@ -8962,23 +8962,23 @@
      null
     ],
     "call_iv": [
-     141.0,
+     143.0,
      null,
      null,
      null,
+     117.2,
+     116.0,
      115.4,
-     114.5,
-     113.9,
-     115.4
+     117.0
     ],
     "put_iv": [
-     125.6,
-     114.3,
+     127.3,
      115.8,
-     113.9,
-     110.2,
-     110.5,
-     111.2,
+     117.5,
+     115.4,
+     111.7,
+     112.1,
+     112.8,
      null
     ],
     "total_call_oi": 340,
@@ -8989,7 +8989,7 @@
     "pcr_vol": 3.89,
     "max_pain": 14.0,
     "atm_strike": 13.0,
-    "atm_iv": 112.8,
+    "atm_iv": 114.5,
     "label": "2027-02-05"
    },
    {
@@ -9045,24 +9045,24 @@
      9.0
     ],
     "call_iv": [
-     126.2,
-     127.6,
+     127.3,
+     128.9,
+     125.6,
      124.4,
-     123.2,
-     121.8,
-     119.9,
-     119.5,
-     119.6
+     123.0,
+     121.1,
+     120.7,
+     120.9
     ],
     "put_iv": [
-     126.2,
-     122.5,
-     117.9,
-     117.8,
-     117.8,
-     116.2,
-     113.8,
-     112.0
+     127.3,
+     123.6,
+     119.1,
+     119.0,
+     118.9,
+     117.4,
+     114.9,
+     113.1
     ],
     "total_call_oi": 161477,
     "total_put_oi": 94029,
@@ -9072,7 +9072,7 @@
     "pcr_vol": 0.68,
     "max_pain": 18.0,
     "atm_strike": 13.0,
-    "atm_iv": 119.8,
+    "atm_iv": 121.0,
     "label": "2027-02-19"
    }
   ]
@@ -9101,12 +9101,6 @@
      "published": "2026-12-29T15:00:00+00:00"
     },
     {
-     "title": "아이렌, 수요일 주가 7% 이상 하락한 이유는?",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNM1F4UTg4NTdmNVdRNGdFYXRPY3AwTGZBaWUxelVraTk3bldXbmEzSTduQjQzaTdQRmlPRGtVeTJQQlVXOEtPRGxZcjYwUHQwN0Y0aTB3X2JybVpUeExpUlNrNmJHRl9haGlQVHlQd3hIcjJwUnpySVN3OGZDVlZrT3YwWGdHNHJvTjhMWUVmcFRwWjFlZG0yVTVueS1pRWE2Rm1KUC00enE2em83NXBNWTg3UDlaT3N6dkJRLVJHLUFNNTNZMUxiekpJZVF0ZlM2RXFXamdJeUpnZklvZmNKbEZfNXZzc2JFYnBoSmpzakg5MXZuaU5GMmFZZGtSVlVSWExLTG1DMmJScGdrZkRReUhVWlFrdnV6N1JMVWZ3?oc=5",
-     "source": "Benzinga",
-     "published": "2026-12-31T00:35:44+00:00"
-    },
-    {
      "title": "아이렌 분석",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0VRN0tyek85ajRNakRSRFo3Mk4tQnhrVTdUQnRMejMtelByS0NmWHBXbXh6OUJqMjJlRmtEQ3pBdkJET3JsTlNLVFZxRk5xdHBmMk5PalZ0cmg3eklYS3lfWEpxQzJxSEZ1T1VldUlzeUNzRlFkUFVRdGVlM2k3NXBZQUhobWlhRVdaMl9DMGV3X0xIcTZN?oc=5",
      "source": "네이버 프리미엄콘텐츠",
@@ -9125,12 +9119,6 @@
      "published": "2026-12-30T15:55:55+00:00"
     },
     {
-     "title": "CoreWeave’s Capacity Is “3x More Than Every Neocloud Combined,” Cantor Says. Scale Should Help It Win the Financing Squeeze",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWlFNRnZuZHRRbXlLLWZrWDBTN2xnNkJacDVUX2pmVGNxUjE3MHlkRlk5dHgydmQ5MFIxeDlTY085Q1hYaDRxLVZCMUFIbHV1QjIxNk9oY1lDMmZuRXFJMDkxVTM5bG96bEthLUNWM29uQ2dVbjVjSi15V29Wazd5YWNjeWxUMjVVbXhQcWRJSEhUd1dENjk0d3NhRG5YR1hGdnRTQXV2bEJrbmQ0OTMyQ2JvQWVzRTViQjVmbjg0NzFTYTY3akV3WWw1cnpxS0I2UUFxQzh4OTNIX09iU0NZZA?oc=5",
-     "source": "TIKR.com",
-     "published": "2026-12-25T23:53:41+00:00"
-    },
-    {
      "title": "구글 AI 해킹이 불붙인 보안주 랠리···옥타, 52주 신고가 돌파",
      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNellvVlh3TWV0NGRTc1V0LTFGTU9QVUNWZ3dwZHNFdWdYU0RUWUIwYl8td25ieFNES3Brc3FZNmlYVmROT3E4OElWcXVTcHVpSGZYajVuaUJrX09qbG9pa1dfMkVid3N2LVVTR2c4VndpbmY1SzhtdXhNX1JnX3Z2dk02Zkp6TEFoeVZ2Qjk3by1MTkRHTUxoRjhEcG94Wk5tazhteGNZZjhiUl9DaEVUU18wRGtqR1hrMGRkeS1kOUE4UGJidFBrYjZHTFNiLWtublV5ZEgwOEk0UEgzNmUyN1hqbE1FOUg2NDY1UDBGcG1NY1dzc1oxSjNVLUdFeWxvQnZYeWxOeG9zRVJxMElKdTBCMkJ3d2MzYUNkbnlpY09IYnJ4TzBHcnBMdE5MTFlQbHNMSXFmSEcxcVE?oc=5",
      "source": "Benzinga",
@@ -9147,7 +9135,128 @@
   {
    "q": "IREN Limited",
    "lang": "en",
-   "items": []
+   "items": [
+    {
+     "title": "IREN Limited (IREN) stock price, news, quote and history",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jaXRxZ0RuejlLRWIwWTRRU2RSSTVELWlmZWgycjJlMTM2WVlWVzlLQ0RpZTVqY3RmMjNsNlJ5aG1uREJ1WXdvU29SeDRPZHRKRFE?oc=5",
+     "source": "Yahoo Finance Australia",
+     "published": "2026-12-30T22:58:38+00:00"
+    },
+    {
+     "title": "Mining Company IREN Limited (IREN) Jumps 20% on $2.8 Billion AI Deal",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5INV9FRFhuU2JFMDIySVVFOFdVUS1LbktSeWFSUHhsTVF0SE9YVTF4ZTdfZXlRemU0UnAxMkl6QW51TFloTFpyMW1sanhoQjRvcE9MeWhWdXN4TEQwMmR2OGtZLWg?oc=5",
+     "source": "BeInCrypto",
+     "published": "2026-12-26T15:13:49+00:00"
+    },
+    {
+     "title": "IREN Limited Stock 12‑Month Price Target Raised to $48.3, Implies 242% Upside",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUmRxLXFiX2JDZ2h1SE9ZRWRUb3YxdV9BZG9WUkJINHJydnFtdEk3aGlmTjFIQzFQRkVDeVNYY3E0OEVlUE5JU3FHejFwcGdiVV8tall1RVl0alJMWlA5aVlqVTd5WnRxWDNyUlpXdnNkY3VVdWY1ZGVIMVY2OFhrSmVWN1pYRlR6SkQ1WXRVMzlwZ2xVR0s0OElzd3FoNHU2UmNUeWtydkZnVGR1RlZFRjdDU3NhR1pWZkwxT0szc0NhNmJwbGRDMTFWeEd4QUltaXc?oc=5",
+     "source": "TradingView",
+     "published": "2026-12-30T07:20:00+00:00"
+    },
+    {
+     "title": "IREN Ltd (IREN) Stock Forum and Discussion",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2U0dXblFVZ0s0QTNHVHQ3LXQ3UDRSTjNLY3RHR25fUXNXNXB6RWZ0YU9XSXRxMlJfNzktRlV5MlZjUHF5X2R2SXBUQkJPQXNlMllSZnh4TGxmUQ?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-31T23:39:13+00:00"
+    },
+    {
+     "title": "IREN Is Sliding 6% Today and Has Lost 65% This Year as Cipher and Other Data Center Stocks Fall. Can IREN Hit $20 by 2028?",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNHZ5a1pnZzFaeFBiSG9QRnhfaEk3d0toZno2LWUyelRjek9ZOFRjSlpDWUZMMmU5SWJMMWgzVHUyWndnZ0ZwLWgwaml4RjB3SmNOR2F1RU5xTGFTeF9xMTVzMHk4aUNVX2xPeXk0ZEpxVXhlaHVzb3VDSHdGa0R0c1lkOXpQZHllcWREbmRHRk1sQktxV1RuVGxaZjJleUJqa3lDaENvQWgzYURRQXJBaXI4a2FBZDdKTXRIVC1JZTdMMlZQLWd1dGQ3NkdKNmcyQXktTldaQnBpaXJCWEZMV3JoMm56YmxUTnFiVEgyTjlweDA?oc=5",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-30T17:53:00+00:00"
+    },
+    {
+     "title": "IREN Stock Cracks In Early Trade After $2B Private Offering – Why Is JPMorgan Not Sold On Nvidia Deal?",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjhzTlp0MjBIUlU4UXdpczJRUjBhRWk0cjg1SmFjVkZlVzBKMDF6eUlxM1hLNjhFTEl1RkY4aU5JcDhUZUhEYTJoMktiOTR5Y2JVb3hlRER6eUcteGhNMmpKWWFjaldVR2cxUlFKOER1cVh0Ykk3TjR1LTh5TGxmTWpCc0syQjJLMWRhNXNreS1GdTl2OHlVZzZIRGpOSlQxZWlrY084MFQtU1c0eG9Z?oc=5",
+     "source": "Stocktwits",
+     "published": "2026-12-31T20:11:58+00:00"
+    },
+    {
+     "title": "IREN: A Top AI Turnaround Bet For 2027 (IREN)",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU19TN0JST3kxWFVlNjMwYTllbkVmQ3EyZEVwSTl2a0t4YnhmSHBjTnYtMWcwc2lKZXJNSkxoRmM4ZmRsNXAyWS13LTVKelFJWmNpN0F2OFNNX3hNV2FKN1VtZzF3WE5Sd216OFV5NVotRjV0VGVzekdwN0l2dFljcTc0WDQ?oc=5",
+     "source": "Seeking Alpha",
+     "published": "2026-12-28T15:41:22+00:00"
+    },
+    {
+     "title": "What to Know About the Texas Grid Dispute Pressuring IREN Stock Heading into 2027",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWHZoOFNxX1lmV29fUENTcWloUUE5cEJaSzlHd1o4SGNhRDU4eFFlcWN4SjMwNUM1YWpRZWxGNm0tZ19samp6R01GalMyLVRtTEYtUjliLUs1R2t4TXVDZEdSQkZrSXh5aG1haUNOdm9nMDhMcW9DZllhRHFkTmtJWTJKaHBrUnQ4aXM0SVdHTk82eXZzcUNEWHZNTDlvekFLQUNwZHFGTWFxMzFGRExFT3RUR19UcHdjcE5RT2R1YmNQdmM?oc=5",
+     "source": "Barchart.com",
+     "published": "2026-12-31T20:04:19+00:00"
+    },
+    {
+     "title": "What's Going on With IREN Stock on Wednesday?",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzVQbHN4ei1hZmNRQTMyOHRBRHpXeGk1NUJ1akhfZnpMVFZLTVdEcmZ1aWNhNnFzMURzYVBJVEFVRHRuRXFYa1RQUWI4b05GRVM1UEF5c0RBeDVNaERGa1ZfVGFKR0hYd0F4STZucjRIbWk3ZmxMeXVBUWxwNl9SRmY4Y0pidUZEdi1heFJCM25HVzlKYldXNkVUQjJDbEYxNVZZZGpaZw?oc=5",
+     "source": "Benzinga",
+     "published": "2026-12-30T15:39:24+00:00"
+    },
+    {
+     "title": "IREN Ltd Options Spot-On: On December 30th, 216.28K Contracts Were Traded, With 3.88 Million Open Interest",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFdRVjZOYVl3N3NKbm9HVHMwX3ljeVJ5Z1Jyam1pM1BpYmNlSmxSMlQ2MkpXaE5NZ2cwZnlxRmhxV3RKS2stejhhbVVWdTNBV0tmMkxQY3o4RnBFai1LZFg3M0ZNdEpxUkVEZUNYZXhKY2dCUmtxZ1NnXy1MeGZITFVSYmZCd3ctZl9FUFdXdjdxYUhERzF4dQ?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-30T23:28:45+00:00"
+    },
+    {
+     "title": "IREN Is Sliding 6% Today and Has Lost 65% This Year as Cipher and Other Data Center Stocks Fall. Can IREN Hit $20 by 2028?",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOWXYyTDhndGFvdmE0UXNXUThHV0Z1LU1QcXZWSFVTVWx3WjB4WlI1VDR1YzFxUURPa3pJVWhfVjI5c0V4T3NfcGZYazI2NURERGJXMXk1THBKMXRudF9uckQ3RklxMkRIaDBiSVRXUlQ4UFVHZTJ0UlU0aHJwc2V5MG0ydl93eHd0UDktQTl6QUV3NzdWYWdOejJKZGdnekY3dWY2TEVob0g0MEtKNGY5R2FINHBHMVZ6V1VkVFhDR3VsSnB1ekpnZGZwbTExWmxhSTNzZ3JFYk9IRE9NT2ZlTTd4dWk1Mlo3SzNHd05KTExXY0RsT2R5TEFnUTR4ZHF1aVVTRklUQ1pXaU92WTRXMFlIZ1VLeWUzeS1vT0lWT0RNUQ?oc=5",
+     "source": "24/7 Wall St.",
+     "published": "2026-12-30T17:53:00+00:00"
+    },
+    {
+     "title": "What's Going On With IREN Stock Tuesday?",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaS1fZmoybURGTGpDMVl5cmR0eUVqZU01Qzg3aFhYN3JqMWJMNHltaHVLVmlxR0lYVnhxOVBINGNIZGVCZnBYUzhHbDFaYUFqOUpwWmhKLU02cER3d19zTklndU9sdXE4NXo4a01fY1JaVVZZSVZ1U0NpNS1xMGh4a1JfZExOTHNwS3Z3SHNPTVo1LWp6SGFFY003WXh5OXJWVUc4?oc=5",
+     "source": "Benzinga",
+     "published": "2026-12-28T08:00:00+00:00"
+    },
+    {
+     "title": "$IREN Ltd (IREN.US)$",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE56VlZ0allkcllZM2RvLUJJRDAyXzBzRnFxYzVyNTRPaVNKNXZRdnBwRVdKNWFHZ04wNUpTTTFYVXhrSEJFY0RKVzlnTWlDd3hZTjdzMWRwdk5OTF9tU2NPWGl6QXlXRTFLR21sRjB0U2FySVV1RVo4bWxR?oc=5",
+     "source": "Moomoo",
+     "published": "2026-12-30T14:24:48+00:00"
+    },
+    {
+     "title": "IREN Limited (F8P.F) Stock Price, News, Quote & History",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52V3pfUk90YnVMQTJUUFlKbDFsX2ozMVpwVi1TV2tLNEx2VUZ5cUlXRVRMOEJ4VG8yUXpVWWRKa2xOdnhpUUhtT3AxOExRY2ppQ0ww?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "published": "2026-12-30T02:03:32+00:00"
+    },
+    {
+     "title": "IREN Limited (F8P.F) stock price, news, quote and history",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NTWMxVlJlNTEtT3BuVjR1LXl5UU5ZZ3ZlaVVhUWZSclowTzFQcmVsSllRVElTU0t2dFFDWHUwZHoyQ0pFMkxNOW1RME0zSG95M21B?oc=5",
+     "source": "Yahoo Finance Singapore",
+     "published": "2026-12-30T12:17:39+00:00"
+    },
+    {
+     "title": "IREN Limited (IREN) Options Chain - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT1o2NFQ0WkFVTzEzelVSN21tNHlJMkItNW44RWVKSWVsNEpYTkU3YXN3S3ZJX2NPa09nUEhMWGhTcVZYVkNtbDJBSFpDNzJScFZDYU0xU1NyVVR1T1V1c181aU9CSkdJTEhlaFpHOXBRUm1vM2lIQUs2YlFrNUpydzlFT2ZkUU4tRFB6eWRJZ3dHUQ?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "published": "2026-12-30T16:27:30+00:00"
+    },
+    {
+     "title": "IREN Builds on Managed AI Services: Can It Scale Further?",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDI3OE5uY1FTZVoxSDNTc05raUNOTDN0OHZKbXFWRlRGekR3UGI1WFJSQW55TDZLVVctRUY0RnZRbEhVcUVnQll5MTJrQXo2NDBTSkFMWUF4SUtmVW5KazBHWkFyLWRJdVFaNml3TFZycnZtS1dFUjktVkU2LWVUaENSR18xZFNWSkR5UlV3Z0xEaXJPcko5TEtWaw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-28T13:00:00+00:00"
+    },
+    {
+     "title": "Why Is IREN (IREN) Building A 1.2 GW AI Campus In Texas?",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEY1MjFWNWRHVkh2LVZ1dlUyY05LcEFobmVtd3F6c1RWMjVhOXl4LUxnUTZYSUZlX1B1a2w0S01mMVZNODl2REU1RHJrQU9JLThvcUNfdVRZWEpiMHRpZkxTRm5ZUkZia0NESS11ZGdmWFZmb1g4aE5hd09wZHpGMG9KTW5LbXUzVzBWN3BPaVBOdw?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-29T17:07:51+00:00"
+    },
+    {
+     "title": "IREN Stock Keeps Sliding: Why Grant Cardone And Retail Traders Are Asking What’s Next",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY3VEWEtaclB3Z1c2LU5LV0NheWFCUHNzUnVFdVF4b1RGSzhWbWJrZ3gwMl94N0xMdzMwSGlNeFF6aFowaXI0X3BLcU9mZ3BxTDJ1SkRvSEJ1MWdEbEhQczF6dFRjV25fRWlVYUgtdEphNllZaXRYc2g1bVplRW9MSl9hRHJWWUlpeGxtUTE4UTBFeTZaem5iQUZ2TjVId2xyUUJ4NFhEQWdzM1QxRWZSWXpQa0M2Qnk4NFlvT1N1WnVwd243VWJtcWpZdEpxY3RNMHVTTUphQkRxaWV0d0xj?oc=5",
+     "source": "Stocktwits",
+     "published": "2026-12-31T23:46:33+00:00"
+    },
+    {
+     "title": "What to Know About the M&A Rumors Impacting IREN Stock Today",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOblR5ZVV4eXp5VEItWHFoQWZncExkbzhIV19OVExyYVJ0LUJrNGxDcVdOYUQyUkNfT0hlMzRLdW11RGp6Zk1nX29fdGxMVzF6ODdzelJzQVRFREVydFNmdWhqSW52QUZpdTloTlBvWTIyTjlpY2Y1NW9kUlhYcVVpMzA5UG8xUkN0SXRDOFVnNHNKb0JkSGVpNg?oc=5",
+     "source": "Yahoo Finance",
+     "published": "2026-12-30T21:26:40+00:00"
+    }
+   ]
   },
   {
    "q": "비트코인 채굴 AI 데이터센터",
@@ -9166,12 +9275,6 @@
      "published": "2026-12-31T07:39:06+00:00"
     },
     {
-     "title": "비트코인 채굴할수록 손해…2027년 AI 데이터센터 전환 가속화되나",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81c05aUnYtSUo1N3lKZGdhbUVzbng2bWpPWWxPVjlvUENsUjNlR1BCSk5CMjJLUnNGcU8zOHo1RjRBdmpTNk1iRm1R?oc=5",
-     "source": "코인리더스",
-     "published": "2026-12-26T11:47:00+00:00"
-    },
-    {
      "title": "가상자산 재무 기업들, 코인 팔고 AI 데이터센터로…주가 프리미엄 붕괴에 전략 전환",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90d0VjbGJmZDVkdXhzY0wxR3g3RWZJbDFnUmZWRWotQzFsczl4ckxqLV8tYWhsbUdWSnVDLUM1Yjd3UVktdndOZEtRSzg2dkFE?oc=5",
      "source": "블루밍비트",
@@ -9182,12 +9285,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ab05vMTFZSWFTa1gtTE16M0owczJvNzFZUVJpbVdRLUdxQjNZTHJ1UTJ1SzZIZ2ZDSk5rZjJER0ZXMEFQbWhLSjROcDNqdnR3UXNwV0Z3REpjUHpRaXJ1MFpUTDRmYWR2?oc=5",
      "source": "자본시장뉴스",
      "published": "2026-12-30T23:40:00+00:00"
-    },
-    {
-     "title": "비트코인 채굴 난이도 17년 만에 첫 연간 하락⋯채굴업체들 AI로 사업 전환 영향 (종합)",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83ZnVjdk81T0lvMEpMa3E4MDZVX3RDQVhYalpKRV9hcWNtaHNfRnJmTE5mb3k3S1dpUmd5NnFtMXpoRUQzVHZ6Qm9fY19ialFoYjRxbE5QdnY?oc=5",
-     "source": "블록미디어",
-     "published": "2026-12-28T02:45:36+00:00"
     },
     {
      "title": "비트코인 채굴 난이도…2009년 출범 이후 첫 연간 하락 전망",
@@ -9220,28 +9317,10 @@
      "published": "2026-12-29T19:05:38+00:00"
     },
     {
-     "title": "채굴사 AI 용량 1.5GW 가동…라이엇은 계약 1,151MW 중 25MW만 임대료 낸다",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XN2duazhLRkJCVE9GcFVrT2xZM1hjelYtV2dmZmtLVXZlZnFzUllSc25NS2N2S0t6X21Va2tydC1wTGJjOFgtS290LUJpb1NaYU96VzFR?oc=5",
-     "source": "위키트리",
-     "published": "2026-12-25T17:04:00+00:00"
-    },
-    {
-     "title": "MARA CEO “전력, 비트코인 채굴보다 AI가 훨씬 돈 된다”",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PaFV3STctTGtsSVYtZEEzOXdMZ2tjVEhkN3dyYWFfYm1rcWxDR0hZRGtOMVRVaFZod19renAxbC16OWpLVW9vOE55eGdkS1JHS2ZnREVfdDZqd2lvWjVyblZaSDJ1cFZrY0ZmaXowcmVIdnZQODNFSV9UVXcwRjg?oc=5",
-     "source": "FinanceFeeds",
-     "published": "2026-12-25T13:00:16+00:00"
-    },
-    {
      "title": "美 상장 비트코인(BTC) 채굴 3사, 9개월간 보유량 89% 처분",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43WEdvRmROeHdXMkQ5eDRoclFzRHhmbkd2VDNsWmtjOFFNTjNpX2ozV3ZadjJVYmYxS1Rydk5laDlzOFB1ajR6S2RUcndVQUI5RzZvQ0R6ejd3eFhpN010WU1sVmJobG8?oc=5",
      "source": "제민일보",
      "published": "2026-12-29T23:20:41+00:00"
-    },
-    {
-     "title": "2026년 비트코인 채굴 난이도 사상 첫 연간 하락 기록",
-     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQdnYzSEZPLVAxcG5LZ0xNbkhYUE8yUlk3UkZyV3NEM3hhWDluTVI4OTZjVUF2R3FmOWJHakI1dmJGcE5qaG5jcjZKT21wb0pjcDJMY2FQWHJfd2xVTXY5Um9pd2hsYlJ6MVV0OFBFejd0OUFheFFfUU95R05FOWZVb2JjLTdmYllQOENBSVVGYktJMzF0VVB3d2d3R1Y4enBxVnQycVFrOXA4RnRZbWtBbUFNZ2lBMHZHaGo3X2dIbjVsMVNnN2FTNzdvVlA4Y2dBaW1NZXZfWHZ4bzAzdWNZbF9jRlZYc2VGRHpCbjBYd1ZfeXZGUXJBYjBmanNMbU1tM3dEUW1GaFFhMUQyX2syOXRGZTRJTlVrYXd4ZzhGdXc2dWM4cWpneGIxNWZxYnE4cExlLWpMRjh3bk5sLV81eTc3OEtxOXpNNEhEbC1sUElSUzVDSDZr?oc=5",
-     "source": "IDNFinancials",
-     "published": "2026-12-28T15:30:00+00:00"
     },
     {
      "title": "HIVE의 비트코인 생산량 49% 급증했지만 채굴 수익은 여전히 감소",
@@ -9256,10 +9335,40 @@
      "published": "2026-12-31T02:48:25+00:00"
     },
     {
+     "title": "실적 발표: DMG Blockchain, 2026회계연도 4분기 매출 전망치 하회",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYU3VSZEpZdE12X1hWSVNYZTJGVTRYVGhwS1JYSS1iYkhDTk1iZzhXeEU4Tm1iVUVaTnFNSTVCVlJyVWJzN0Z2LTNQTW1xa25sQ0QtZDN6R19iYWFvM0VFTzBDYUtHZDdFcm9Zd2huZw?oc=5",
+     "source": "Investing.com 한국어",
+     "published": "2026-12-29T22:27:00+00:00"
+    },
+    {
+     "title": "비트코인 채굴 난이도, 사상 첫 연간 하락…AI 사업 전환에 해시레이트 회복도 불투명",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8tWTlRZjYzMjJMVnUzTllMS1lzX0xyNW5fQlZqbVc3TVpMUS13Nk9lSGU4WDJRRTI4bUFOS19zV2FmdkgtT09SbnRxeUN1QWkz?oc=5",
+     "source": "블루밍비트",
+     "published": "2027-01-01T16:41:22+00:00"
+    },
+    {
      "title": "비트코인 채굴 난이도, 17년 만에 첫 연간 하락",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xcFVpWUc5enRvanBicm1XV0VNRjlyVUloQUxmbjd6TzMzRm85dWp1YzVBWThlbHJMZUVET3l6bHNvcThRTzR3ZEJlV1JlOXNNMmRpUUpWS3ZEM0dxX1RHdURnSzhyN2FXOVR4cg?oc=5",
      "source": "경향게임스",
      "published": "2026-12-30T17:54:30+00:00"
+    },
+    {
+     "title": "아이렌, AI 클라우드 수주 203억 달러…2027년 사업 확장 본격화",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6enBLZjdxY1dzR0NHMjZscFAzcUc2eVdUTVN0SVdSZDBWMWE2c2ExUlJIU2pzNVZVNk92UjR4SmUwY0FkaWlwWFRBS095WGpLUlJsMzE5dF85WTBHOFcyaVhGWkk3eF9BS1B4Qjl1UVDSAXRBVV95cUxPREY2RmNPeWhES2VlejZzaWIxNUdDYi1JbUVjd1pnN002NnY2azdndE5uZ1dDUlpLb1BXM2VXdDFTS205elBFVktEWEJOMHNfWW1tTVpJMlBYRjFxbzVKNUdkTlVhMmNfRVlPSUtYejFPOU9USw?oc=5",
+     "source": "더페어",
+     "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+     "title": "올해 비트코인 최장 약세장…“비트코인, 18세 앞두고 중년의 위기”",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KaFY2N2h2TnhrSlZ6dDBRMFpvQWtRSUVOcm5kR242dDd2b2hIemxOb0R5ampTSWJiSzByLVZZeEVURU83bm9obUhtZC1JZ3FuU0ttdUpMMm0?oc=5",
+     "source": "블록미디어",
+     "published": "2026-12-30T19:07:40+00:00"
+    },
+    {
+     "title": "비트코인 창시자가 쓴 채굴기는 ‘플스3’?… 17년 만에 나온 단서",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBicE0wRHRtUkRYelFCTWlQYzY3WUN5WmVaWEw1SG4yNmRtVVFKa2FiVnVKbXlVSHg1Rkc0QjlsSGcxTmFyS2dDQ3NTTzZ5QzdWQmdJS2kxZlhWMkRKdC1BM3lOX29wbUwwU2JPMXB5Wk7SAXRBVV95cUxNODhpbm5pOXdGUzhBMGpJMjdfVVA4N0Q5ZTlfYXpOSXRQWlFwSDJkb1NzM3QxYndGcHRWR2NEMTRzOGF6dkZEbFJvNEc2T1dRUFZCOVNEUlhkTWYyZWJ3a1h3eUl2ZVJMZmV5a01MOW5sMzRsLQ?oc=5",
+     "source": "IT조선",
+     "published": "2026-12-31T11:10:46+00:00"
     },
     {
      "title": "[코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달러대로 급락",
@@ -10356,7 +10465,7 @@
    "name": "경제지표 (Yahoo)",
    "level": "ok",
    "detail": "19/19개",
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   {
    "name": "경제지표 (FRED)",
@@ -10409,7 +10518,7 @@
   {
    "name": "뉴스 (Google News)",
    "level": "ok",
-   "detail": "기본 키워드 3개 · 30건",
+   "detail": "기본 키워드 3개 · 48건",
    "last": null
   }
  ],
@@ -10418,21 +10527,6 @@
    "tone": "down",
    "text": "52주 신저가 부근 (52주 범위 2% 위치)",
    "cat": "가격"
-  },
-  {
-   "tone": "down",
-   "text": "IRE 시장가가 NAV 대비 -6.14%",
-   "cat": "괴리"
-  },
-  {
-   "tone": "down",
-   "text": "IREG 시장가가 NAV 대비 -6.02%",
-   "cat": "괴리"
-  },
-  {
-   "tone": "down",
-   "text": "IREX 시장가가 NAV 대비 -6.06%",
-   "cat": "괴리"
   },
   {
    "tone": "flat",

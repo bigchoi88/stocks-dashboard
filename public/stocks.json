@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 13:02 KST",
+ "generated_at": "2027-01-02 12:43 KST",
  "demo": false,
  "stocks": [
   {
@@ -9,7 +9,7 @@
    "mode": "leverage",
    "close": 12.63,
    "chg_pct": -3.14,
-   "events": 7,
+   "events": 4,
    "date": "2026-12-31",
    "warn": 0
   },
